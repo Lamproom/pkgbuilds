@@ -1,0 +1,29 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-switchyard-bin
+pkgver=0.9.0
+pkgrel=1
+pkgdesc="A dispatch board for the scripts you keep writing: builds, launches and deploys"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/switchyard"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
+optdepends=(
+  'libnotify: failure notifications'
+  'git: repo badges on the board'
+  'waybar: the bar the lamp lives in'
+)
+provides=("lamproom-switchyard=$pkgver")
+conflicts=('lamproom-switchyard')
+options=('!strip' '!debug')
+source_x86_64=("switchyard-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/switchyard-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("switchyard-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/switchyard-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('36761e3cab191f3b5941c4057ad26ed912fba253223bacb82f08fada5536a758')
+sha256sums_aarch64=('70e8b1a5724a0e86fa0a0606e33d452b967d377505661a98b784f8497e17d1e3')
+
+package() {
+  install -Dm755 yard yard-board -t "$pkgdir/usr/bin/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

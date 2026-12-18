@@ -1,0 +1,26 @@
+pkgbase = lamproom-switchyard-bin
+	pkgdesc = A dispatch board for the scripts you keep writing: builds, launches and deploys
+	pkgver = 0.9.0
+	pkgrel = 1
+	url = https://github.com/Lamproom/switchyard
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = glib2
+	depends = gcc-libs
+	depends = glibc
+	optdepends = libnotify: failure notifications
+	optdepends = git: repo badges on the board
+	optdepends = waybar: the bar the lamp lives in
+	provides = lamproom-switchyard=0.9.0
+	conflicts = lamproom-switchyard
+	options = !strip
+	options = !debug
+	source_x86_64 = switchyard-0.9.0-x86_64.tar.gz::https://github.com/Lamproom/switchyard/releases/download/v0.9.0/switchyard-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 36761e3cab191f3b5941c4057ad26ed912fba253223bacb82f08fada5536a758
+	source_aarch64 = switchyard-0.9.0-aarch64.tar.gz::https://github.com/Lamproom/switchyard/releases/download/v0.9.0/switchyard-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 70e8b1a5724a0e86fa0a0606e33d452b967d377505661a98b784f8497e17d1e3
+
+pkgname = lamproom-switchyard-bin

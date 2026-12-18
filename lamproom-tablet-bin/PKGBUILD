@@ -1,0 +1,32 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-tablet-bin
+pkgver=0.3.0
+pkgrel=1
+pkgdesc="A VPN lamp for waybar around openvpn3: a drawer, stale-tunnel checks and a doctor"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/tablet"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
+optdepends=('openvpn3: the VPN client it drives' 'waybar: the bar the lamp lives in')
+provides=("lamproom-tablet=$pkgver")
+conflicts=('lamproom-tablet')
+options=('!strip' '!debug')
+source_x86_64=("tablet-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tablet-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("tablet-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/tablet-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('4f1ac37e366663c2724378f32f5acf25319bee431efded0565c7253c8cec14a7')
+sha256sums_aarch64=('4c229a4bf7091276016718fcbf4e288157b1b50cf466e62576e5af237e7c4636')
+
+package() {
+  install -Dm755 tablet tablet-board -t "$pkgdir/usr/bin/"
+  install -Dm644 man/tablet.1 -t "$pkgdir/usr/share/man/man1/"
+  install -Dm644 completions/tablet.bash "$pkgdir/usr/share/bash-completion/completions/tablet"
+  install -Dm644 completions/_tablet -t "$pkgdir/usr/share/zsh/site-functions/"
+  install -Dm644 completions/tablet.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
+  install -Dm644 systemd/tablet.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 polkit/50-tablet.rules -t "$pkgdir/usr/share/doc/$pkgname/polkit/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

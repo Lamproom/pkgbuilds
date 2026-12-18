@@ -1,0 +1,28 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom
+pkgver=1
+pkgrel=1
+pkgdesc="Every Lamproom app: the lamps in a waybar and the drawers behind them"
+arch=('any')
+url="https://github.com/Lamproom"
+license=('MIT')
+depends=(
+  'lamproom-concourse'
+  'lamproom-coupler'
+  'lamproom-credential-broker'
+  'lamproom-daypress'
+  'lamproom-layover'
+  'lamproom-lineside'
+  'lamproom-logbook'
+  'lamproom-points'
+  'lamproom-roundhouse'
+  'lamproom-switchyard'
+  'lamproom-tablet'
+  'lamproom-tannoy'
+  'lamproom-telegraph'
+  'lamproom-tender'
+  'lamproom-timetable'
+  'lamproom-waybill'
+)

@@ -1,0 +1,82 @@
+{
+  "concourse": {
+    "version": "0.1.4",
+    "x86_64": "c685c564300755946df08dc6406879dbf8a9c947cd562dde9b12cf61ff384e24",
+    "aarch64": "e7ad35c65afea8b70dca6ea59471a8293d68920ad5b2619b808a1086a03cc8ba"
+  },
+  "coupler": {
+    "version": "0.1.0",
+    "x86_64": "c13cd8e508e3d51300f15741f964c28a0eb6c4c98418f6a06f4a7912daf57979",
+    "aarch64": "6362fc04e69f919c81c107c7efd9e063424758791c3666660b77b43997263e08"
+  },
+  "credential-broker": {
+    "version": "2.12.0",
+    "x86_64": "94a1d665b7e273c3adfd93ee2a7919e8855f61c952de7db15b1800c4f190fee1",
+    "aarch64": "b9be46e42ccad96ce38079f41e2c4d8c5f726372b8767d4646a1544873accb6a"
+  },
+  "daypress": {
+    "version": "0.3.0",
+    "x86_64": "0bc6ea14683ce9e24801a375c8cf83afad60f859d4d8fb823fdb481dce54427b",
+    "aarch64": "88255776ca8378cb5645ffae946c8ce161ae3d31b34bfbb6f1017087ebd82bd6"
+  },
+  "layover": {
+    "version": "0.3.0",
+    "x86_64": "b90a6775c1f6c94dbe42d7d36893dac2467a82a9802fed8f37ef7b1f668f1b54",
+    "aarch64": "557ee97bb1e1ae6c0cd288a105f9e02ff4722bded1bd7bb638be6a23564dee63"
+  },
+  "lineside": {
+    "version": "0.2.0",
+    "x86_64": "23faf8388012bc1eeee0e99a1001c56fe3c2ce3f8aaddc9d11764a0fbd7fa17d",
+    "aarch64": "e490025c2540b2cef53cd4cd16b28030f5180adb7993e3af754cdb23bd34cc00"
+  },
+  "logbook": {
+    "version": "0.5.0",
+    "x86_64": "1791a6125de4d1609deabe93a9e7ba9d7d389464a6607afd7cb74ac5dfffd665",
+    "aarch64": "8d25ddc873bd5c97a3b3f532d3893f201d2dc7c9445fb345fcb6081011fb3b1a"
+  },
+  "points": {
+    "version": "0.1.0",
+    "x86_64": "149681d44099ee55b24fb759cfda56e1a6067869d8b21d41f357fa114e8bcebe",
+    "aarch64": "a428ad90d9172ee2d9ff649e3fb6762afa19094e15179b51da4e711f00f8e0d9"
+  },
+  "roundhouse": {
+    "version": "0.8.0",
+    "x86_64": "cd6fdde219d5a09a3e83009773476efb0134115afd13150c13ba854dca48397f",
+    "aarch64": "8d8d363ada22326107325b138be30fe2e91ec794e6a209ad2c549c543388cfa7"
+  },
+  "switchyard": {
+    "version": "0.9.0",
+    "x86_64": "36761e3cab191f3b5941c4057ad26ed912fba253223bacb82f08fada5536a758",
+    "aarch64": "70e8b1a5724a0e86fa0a0606e33d452b967d377505661a98b784f8497e17d1e3"
+  },
+  "tablet": {
+    "version": "0.3.0",
+    "x86_64": "4f1ac37e366663c2724378f32f5acf25319bee431efded0565c7253c8cec14a7",
+    "aarch64": "4c229a4bf7091276016718fcbf4e288157b1b50cf466e62576e5af237e7c4636"
+  },
+  "tannoy": {
+    "version": "0.3.0",
+    "x86_64": "66735cfa144267ccb16a73ae6e6d7ede56dc7544e130b6aa797729c02e699d03",
+    "aarch64": "63fe08a5fcdbf75f6f2160d26147128601e31b17d382be67a23e394b832585ea"
+  },
+  "telegraph": {
+    "version": "0.1.0",
+    "x86_64": "83d81b0ea3dd1188b32e7bd46b62d6cfff185ad0b2ce592cabe539b29eb30784",
+    "aarch64": "012d9e6c7eaefb4434647252874c7948be0194774f61b891c27a1d7bc699eb90"
+  },
+  "tender": {
+    "version": "0.4.4",
+    "x86_64": "10afc0415c8ba01e2be99420e16446cbbb83cb8bea1daaed1e0e720c6a4a41f1",
+    "aarch64": "e8932a5d025757e9dd915973db82cfbea28934a36e71b4151fbd52ddb924c0aa"
+  },
+  "timetable": {
+    "version": "0.4.0",
+    "x86_64": "dc987a54c7ed97a8ef496cc2f3b8cd2aa6983c4673e46b0f3cade982b6dbd732",
+    "aarch64": "55d112e66533173b9f92a7dbddc801c19a53a39e62d23bb17d62388d2650e292"
+  },
+  "waybill": {
+    "version": "0.3.0",
+    "x86_64": "2dbcbbc4207637a5e899d56b76c10ec496b923e9e16c998fbb338066afde617a",
+    "aarch64": "7a6fefdd20b5a24ec0da82531faf0c045cdf0df15c3c88c1bf5b85028acebc3d"
+  }
+}

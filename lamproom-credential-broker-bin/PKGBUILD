@@ -1,0 +1,36 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-credential-broker-bin
+pkgver=2.12.0
+pkgrel=1
+pkgdesc="Local secret store for AI agents: agents run commands with secrets without seeing them"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/credential-broker"
+license=('MIT')
+depends=('gtk3' 'webkit2gtk-4.1' 'glib2' 'glibc')
+optdepends=(
+  'age: recover secrets without broker'
+  'age-plugin-yubikey: unlock with a YubiKey'
+  'pcsclite: talk to a YubiKey (enable pcscd.socket)'
+  'ccid: smart card driver for a YubiKey'
+  'yubikey-manager: set up a YubiKey'
+  'gtk4-layer-shell: the Signal Box panel (broker board)'
+  'webkitgtk-6.0: the Signal Box panel (broker board)'
+)
+provides=("lamproom-credential-broker=$pkgver")
+conflicts=('lamproom-credential-broker')
+options=('!strip' '!debug')
+source_x86_64=("credential-broker-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/broker_${pkgver}_linux_amd64.tar.gz")
+source_aarch64=("credential-broker-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/broker_${pkgver}_linux_arm64.tar.gz")
+sha256sums_x86_64=('94a1d665b7e273c3adfd93ee2a7919e8855f61c952de7db15b1800c4f190fee1')
+sha256sums_aarch64=('b9be46e42ccad96ce38079f41e2c4d8c5f726372b8767d4646a1544873accb6a')
+
+package() {
+  local _arch=amd64
+  [[ $CARCH == aarch64 ]] && _arch=arm64
+  cd broker_${pkgver}_linux_$_arch
+  install -Dm755 broker broker-dialog broker-board -t "$pkgdir/usr/bin/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

@@ -1,0 +1,31 @@
+pkgbase = lamproom-logbook-bin
+	pkgdesc = An On Air lamp for waybar: meetings, screen captures, dictation and transcripts
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://github.com/Lamproom/logbook
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = glib2
+	depends = gcc-libs
+	depends = glibc
+	depends = pipewire
+	depends = wf-recorder
+	depends = slurp
+	depends = ffmpeg
+	depends = wl-clipboard
+	optdepends = lamproom-lineside: pick the region to record
+	optdepends = lamproom-switchyard: queue transcripts behind your builds
+	optdepends = waybar: the bar the lamp lives in
+	provides = lamproom-logbook=0.5.0
+	conflicts = lamproom-logbook
+	options = !strip
+	options = !debug
+	source_x86_64 = logbook-0.5.0-x86_64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.5.0/logbook-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 1791a6125de4d1609deabe93a9e7ba9d7d389464a6607afd7cb74ac5dfffd665
+	source_aarch64 = logbook-0.5.0-aarch64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.5.0/logbook-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 8d25ddc873bd5c97a3b3f532d3893f201d2dc7c9445fb345fcb6081011fb3b1a
+
+pkgname = lamproom-logbook-bin

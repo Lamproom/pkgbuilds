@@ -1,0 +1,40 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-logbook-bin
+pkgver=0.5.0
+pkgrel=1
+pkgdesc="An On Air lamp for waybar: meetings, screen captures, dictation and transcripts"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/logbook"
+license=('MIT')
+depends=(
+  'gtk4'
+  'gtk4-layer-shell'
+  'glib2'
+  'gcc-libs'
+  'glibc'
+  'pipewire'
+  'wf-recorder'
+  'slurp'
+  'ffmpeg'
+  'wl-clipboard'
+)
+optdepends=(
+  'lamproom-lineside: pick the region to record'
+  'lamproom-switchyard: queue transcripts behind your builds'
+  'waybar: the bar the lamp lives in'
+)
+provides=("lamproom-logbook=$pkgver")
+conflicts=('lamproom-logbook')
+options=('!strip' '!debug')
+source_x86_64=("logbook-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/logbook-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("logbook-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/logbook-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('1791a6125de4d1609deabe93a9e7ba9d7d389464a6607afd7cb74ac5dfffd665')
+sha256sums_aarch64=('8d25ddc873bd5c97a3b3f532d3893f201d2dc7c9445fb345fcb6081011fb3b1a')
+
+package() {
+  install -Dm755 logbook logbook-board -t "$pkgdir/usr/bin/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

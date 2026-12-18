@@ -1,0 +1,27 @@
+pkgbase = lamproom-points-bin
+	pkgdesc = Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/Lamproom/points
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = glib2
+	depends = gcc-libs
+	depends = glibc
+	depends = pipewire
+	depends = wireplumber
+	optdepends = lamproom-coupler: follow the headset as it connects
+	optdepends = waybar: the bar the lamp lives in
+	provides = lamproom-points=0.1.0
+	conflicts = lamproom-points
+	options = !strip
+	options = !debug
+	source_x86_64 = points-0.1.0-x86_64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.1.0/points-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 149681d44099ee55b24fb759cfda56e1a6067869d8b21d41f357fa114e8bcebe
+	source_aarch64 = points-0.1.0-aarch64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.1.0/points-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = a428ad90d9172ee2d9ff649e3fb6762afa19094e15179b51da4e711f00f8e0d9
+
+pkgname = lamproom-points-bin

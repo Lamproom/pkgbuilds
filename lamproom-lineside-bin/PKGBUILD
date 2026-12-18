@@ -1,0 +1,35 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-lineside-bin
+pkgver=0.2.0
+pkgrel=1
+pkgdesc="Screenshots for waybar: a capture overlay, a searchable shelf and the screen-share picker"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/lineside"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'grim' 'wl-clipboard')
+optdepends=(
+  'hyprland: the compositor it captures'
+  'xdg-desktop-portal-hyprland: screen sharing, with Lineside as the picker'
+  'waybar: the bar the lamp lives in'
+)
+provides=("lamproom-lineside=$pkgver")
+conflicts=('lamproom-lineside')
+options=('!strip' '!debug')
+source_x86_64=("lineside-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/lineside-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("lineside-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/lineside-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('23faf8388012bc1eeee0e99a1001c56fe3c2ce3f8aaddc9d11764a0fbd7fa17d')
+sha256sums_aarch64=('e490025c2540b2cef53cd4cd16b28030f5180adb7993e3af754cdb23bd34cc00')
+
+package() {
+  install -Dm755 lineside lineside-board -t "$pkgdir/usr/bin/"
+  install -Dm644 man/lineside.1 -t "$pkgdir/usr/share/man/man1/"
+  install -Dm644 completions/lineside.bash "$pkgdir/usr/share/bash-completion/completions/lineside"
+  install -Dm644 completions/_lineside -t "$pkgdir/usr/share/zsh/site-functions/"
+  install -Dm644 completions/lineside.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
+  install -Dm644 systemd/lineside.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

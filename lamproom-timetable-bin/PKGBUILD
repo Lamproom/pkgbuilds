@@ -1,0 +1,28 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-timetable-bin
+pkgver=0.4.0
+pkgrel=1
+pkgdesc="Your calendar in the waybar clock: what's next, one-click join and three time zones"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/timetable"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'libnotify' 'xdg-utils')
+optdepends=(
+  'lamproom-credential-broker: keep the calendar'\''s address'
+  'waybar: the bar the clock lives in'
+)
+provides=("lamproom-timetable=$pkgver")
+conflicts=('lamproom-timetable')
+options=('!strip' '!debug')
+source_x86_64=("timetable-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/timetable-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("timetable-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/timetable-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('dc987a54c7ed97a8ef496cc2f3b8cd2aa6983c4673e46b0f3cade982b6dbd732')
+sha256sums_aarch64=('55d112e66533173b9f92a7dbddc801c19a53a39e62d23bb17d62388d2650e292')
+
+package() {
+  install -Dm755 timetable timetable-board -t "$pkgdir/usr/bin/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

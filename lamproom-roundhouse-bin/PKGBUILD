@@ -1,0 +1,32 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-roundhouse-bin
+pkgver=0.8.0
+pkgrel=1
+pkgdesc="One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and the build queue"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/roundhouse"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'hwdata')
+optdepends=(
+  'nvidia-utils: NVIDIA GPU readings through NVML'
+  'pipewire: quantum, DSP load and dropouts on the Machine tab'
+  'pacman-contrib: pending updates on the Updates tab'
+  'waybar: the bar the lamp lives in'
+)
+provides=("lamproom-roundhouse=$pkgver")
+conflicts=('lamproom-roundhouse')
+options=('!strip' '!debug')
+source_x86_64=("roundhouse-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/roundhouse-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("roundhouse-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/roundhouse-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('cd6fdde219d5a09a3e83009773476efb0134115afd13150c13ba854dca48397f')
+sha256sums_aarch64=('8d8d363ada22326107325b138be30fe2e91ec794e6a209ad2c549c543388cfa7')
+
+package() {
+  install -Dm755 rh rh-board -t "$pkgdir/usr/bin/"
+  sed -i 's|%h/.local/bin|/usr/bin|' roundhouse.service
+  install -Dm644 roundhouse.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

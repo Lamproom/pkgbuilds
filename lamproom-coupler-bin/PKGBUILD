@@ -1,0 +1,31 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-coupler-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Devices for waybar: the battery that runs out first, Bluetooth and key lights"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/coupler"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'bluez' 'upower')
+optdepends=('waybar: the bar the lamp lives in')
+provides=("lamproom-coupler=$pkgver")
+conflicts=('lamproom-coupler')
+options=('!strip' '!debug')
+source_x86_64=("coupler-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/coupler-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("coupler-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/coupler-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('c13cd8e508e3d51300f15741f964c28a0eb6c4c98418f6a06f4a7912daf57979')
+sha256sums_aarch64=('6362fc04e69f919c81c107c7efd9e063424758791c3666660b77b43997263e08')
+
+package() {
+  install -Dm755 coupler coupler-board -t "$pkgdir/usr/bin/"
+  install -Dm644 man/coupler.1 -t "$pkgdir/usr/share/man/man1/"
+  install -Dm644 completions/coupler.bash "$pkgdir/usr/share/bash-completion/completions/coupler"
+  install -Dm644 completions/_coupler -t "$pkgdir/usr/share/zsh/site-functions/"
+  install -Dm644 completions/coupler.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
+  install -Dm644 systemd/coupler.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

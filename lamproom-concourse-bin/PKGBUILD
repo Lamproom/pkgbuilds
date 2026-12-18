@@ -1,0 +1,39 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-concourse-bin
+pkgver=0.1.4
+pkgrel=1
+pkgdesc="A launcher for Hyprland: apps, binds, tasks, files, windows and clipboard history in one box"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/concourse"
+license=('MIT')
+depends=(
+  'gtk4'
+  'gtk4-layer-shell'
+  'glib2'
+  'gcc-libs'
+  'glibc'
+  'wl-clipboard'
+  'wtype'
+  'fd'
+)
+optdepends=(
+  'hyprland: the binds, the windows and the power screen'
+  'waybar: the clipboard lamp'
+)
+provides=("lamproom-concourse=$pkgver")
+conflicts=('lamproom-concourse')
+options=('!strip' '!debug')
+source_x86_64=("concourse-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/concourse-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("concourse-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/concourse-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('c685c564300755946df08dc6406879dbf8a9c947cd562dde9b12cf61ff384e24')
+sha256sums_aarch64=('e7ad35c65afea8b70dca6ea59471a8293d68920ad5b2619b808a1086a03cc8ba')
+
+package() {
+  install -Dm755 concourse concourse-board -t "$pkgdir/usr/bin/"
+  install -Dm644 systemd/concourse.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

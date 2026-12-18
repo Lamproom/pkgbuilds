@@ -1,0 +1,28 @@
+pkgbase = lamproom-roundhouse-bin
+	pkgdesc = One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and the build queue
+	pkgver = 0.8.0
+	pkgrel = 1
+	url = https://github.com/Lamproom/roundhouse
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = glib2
+	depends = gcc-libs
+	depends = glibc
+	depends = hwdata
+	optdepends = nvidia-utils: NVIDIA GPU readings through NVML
+	optdepends = pipewire: quantum, DSP load and dropouts on the Machine tab
+	optdepends = pacman-contrib: pending updates on the Updates tab
+	optdepends = waybar: the bar the lamp lives in
+	provides = lamproom-roundhouse=0.8.0
+	conflicts = lamproom-roundhouse
+	options = !strip
+	options = !debug
+	source_x86_64 = roundhouse-0.8.0-x86_64.tar.gz::https://github.com/Lamproom/roundhouse/releases/download/v0.8.0/roundhouse-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = cd6fdde219d5a09a3e83009773476efb0134115afd13150c13ba854dca48397f
+	source_aarch64 = roundhouse-0.8.0-aarch64.tar.gz::https://github.com/Lamproom/roundhouse/releases/download/v0.8.0/roundhouse-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 8d8d363ada22326107325b138be30fe2e91ec794e6a209ad2c549c543388cfa7
+
+pkgname = lamproom-roundhouse-bin

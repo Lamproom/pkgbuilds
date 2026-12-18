@@ -1,0 +1,6 @@
+# makepkg output, for a build inside a package folder
+/lamproom*/src/
+/lamproom*/pkg/
+/lamproom*/*.tar.gz
+/lamproom*/*.pkg.tar.*
+__pycache__/

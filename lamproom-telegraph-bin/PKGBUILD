@@ -1,0 +1,32 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-telegraph-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Notifications for waybar: a lamp colored by urgency, popups and 30 days of history"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/telegraph"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
+optdepends=('waybar: the bar the lamp lives in')
+provides=("lamproom-telegraph=$pkgver")
+conflicts=('lamproom-telegraph')
+options=('!strip' '!debug')
+source_x86_64=("telegraph-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/telegraph-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("telegraph-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/telegraph-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('83d81b0ea3dd1188b32e7bd46b62d6cfff185ad0b2ce592cabe539b29eb30784')
+sha256sums_aarch64=('012d9e6c7eaefb4434647252874c7948be0194774f61b891c27a1d7bc699eb90')
+
+package() {
+  install -Dm755 telegraph telegraph-board -t "$pkgdir/usr/bin/"
+  install -Dm644 man/telegraph.1 -t "$pkgdir/usr/share/man/man1/"
+  install -Dm644 completions/telegraph.bash "$pkgdir/usr/share/bash-completion/completions/telegraph"
+  install -Dm644 completions/_telegraph -t "$pkgdir/usr/share/zsh/site-functions/"
+  install -Dm644 completions/telegraph.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
+  install -Dm644 systemd/telegraph.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 dbus/org.freedesktop.Notifications.service "$pkgdir/usr/share/dbus-1/services/io.github.nathanielinman.Telegraph.service"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}

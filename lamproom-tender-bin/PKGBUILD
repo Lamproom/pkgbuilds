@@ -1,0 +1,28 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-tender-bin
+pkgver=0.4.4
+pkgrel=1
+pkgdesc="A fuel gauge in waybar for paid generation: quotas, spend and credits"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/tender"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
+optdepends=(
+  'lamproom-credential-broker: keep the API keys'
+  'waybar: the bar the lamp lives in'
+)
+provides=("lamproom-tender=$pkgver")
+conflicts=('lamproom-tender')
+options=('!strip' '!debug')
+source_x86_64=("tender-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tender-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("tender-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/tender-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('10afc0415c8ba01e2be99420e16446cbbb83cb8bea1daaed1e0e720c6a4a41f1')
+sha256sums_aarch64=('e8932a5d025757e9dd915973db82cfbea28934a36e71b4151fbd52ddb924c0aa')
+
+package() {
+  install -Dm755 tender tender-board -t "$pkgdir/usr/bin/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}
