@@ -1,6 +1,6 @@
 pkgbase = lamproom-logbook-bin
 	pkgdesc = An On Air lamp for waybar: meetings, screen captures, dictation and transcripts
-	pkgver = 0.5.0
+	pkgver = 0.6.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/logbook
 	arch = x86_64
@@ -19,13 +19,13 @@ pkgbase = lamproom-logbook-bin
 	optdepends = lamproom-lineside: pick the region to record
 	optdepends = lamproom-switchyard: queue transcripts behind your builds
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-logbook=0.5.0
+	provides = lamproom-logbook=0.6.0
 	conflicts = lamproom-logbook
 	options = !strip
 	options = !debug
-	source_x86_64 = logbook-0.5.0-x86_64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.5.0/logbook-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 1791a6125de4d1609deabe93a9e7ba9d7d389464a6607afd7cb74ac5dfffd665
-	source_aarch64 = logbook-0.5.0-aarch64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.5.0/logbook-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 8d25ddc873bd5c97a3b3f532d3893f201d2dc7c9445fb345fcb6081011fb3b1a
+	source_x86_64 = logbook-0.6.0-x86_64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.6.0/logbook-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 3ad8f716b01af3f9a39c92798092938602539a31687bcee051cc6dafdfd5070b
+	source_aarch64 = logbook-0.6.0-aarch64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.6.0/logbook-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 1f623e235b4cf698e7a11f1e816c08d342e2d454d06d01ebf92f510a64ff2753
 
 pkgname = lamproom-logbook-bin
