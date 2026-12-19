@@ -55,9 +55,9 @@
     "aarch64": "4c229a4bf7091276016718fcbf4e288157b1b50cf466e62576e5af237e7c4636"
   },
   "tannoy": {
-    "version": "0.4.0",
-    "x86_64": "2a37bd824b35b617deccdf2db84ad7af19ed8fca7e1e8092e03a5ffcda343ad4",
-    "aarch64": "d6cbc4af68a66fac947a27153bfa586b72889c93cb4ad7be7e5f0bbbf803044b"
+    "version": "0.5.0",
+    "x86_64": "edd34df88e7461bd85d9e0c46578dae3b63da4fda0949d97b88f592c5691f2e4",
+    "aarch64": "8addafc239f6476d07f1e0012d3db39a2eaef3ef640b78beb109faaa48cd2a86"
   },
   "telegraph": {
     "version": "0.2.0",
