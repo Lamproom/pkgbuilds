@@ -45,9 +45,9 @@
     "aarch64": "8d8d363ada22326107325b138be30fe2e91ec794e6a209ad2c549c543388cfa7"
   },
   "switchyard": {
-    "version": "0.9.0",
-    "x86_64": "36761e3cab191f3b5941c4057ad26ed912fba253223bacb82f08fada5536a758",
-    "aarch64": "70e8b1a5724a0e86fa0a0606e33d452b967d377505661a98b784f8497e17d1e3"
+    "version": "0.9.1",
+    "x86_64": "3c87aff99eb10edb18a5125c3744639acd5f32da23a409eab9eedfa9b71a367a",
+    "aarch64": "aa3cffcc2f6fe6b0bd3b56251fe1b4d31289b9afe374c64afe8d3badb7018c4d"
   },
   "tablet": {
     "version": "0.3.0",
