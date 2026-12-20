@@ -1,6 +1,6 @@
 pkgbase = lamproom-tender-bin
 	pkgdesc = A fuel gauge in waybar for paid generation: quotas, spend and credits
-	pkgver = 0.4.4
+	pkgver = 0.5.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/tender
 	arch = x86_64
@@ -13,13 +13,13 @@ pkgbase = lamproom-tender-bin
 	depends = glibc
 	optdepends = lamproom-credential-broker: keep the API keys
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-tender=0.4.4
+	provides = lamproom-tender=0.5.0
 	conflicts = lamproom-tender
 	options = !strip
 	options = !debug
-	source_x86_64 = tender-0.4.4-x86_64.tar.gz::https://github.com/Lamproom/tender/releases/download/v0.4.4/tender-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 10afc0415c8ba01e2be99420e16446cbbb83cb8bea1daaed1e0e720c6a4a41f1
-	source_aarch64 = tender-0.4.4-aarch64.tar.gz::https://github.com/Lamproom/tender/releases/download/v0.4.4/tender-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = e8932a5d025757e9dd915973db82cfbea28934a36e71b4151fbd52ddb924c0aa
+	source_x86_64 = tender-0.5.0-x86_64.tar.gz::https://github.com/Lamproom/tender/releases/download/v0.5.0/tender-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 874041b90c248a80461c5bdaced766111102c9d039e2cc9f29d0cbb66f14ad98
+	source_aarch64 = tender-0.5.0-aarch64.tar.gz::https://github.com/Lamproom/tender/releases/download/v0.5.0/tender-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 69075009a71bed5bf0b18e3ff3ff5cc1b63ea54a24ab905780e6f5f52acec6ee
 
 pkgname = lamproom-tender-bin

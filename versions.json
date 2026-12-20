@@ -65,9 +65,9 @@
     "aarch64": "31caba0d72e7dea6537b32b3bdc15a2a920c27543bb648302ca3e9f2396f390a"
   },
   "tender": {
-    "version": "0.4.4",
-    "x86_64": "10afc0415c8ba01e2be99420e16446cbbb83cb8bea1daaed1e0e720c6a4a41f1",
-    "aarch64": "e8932a5d025757e9dd915973db82cfbea28934a36e71b4151fbd52ddb924c0aa"
+    "version": "0.5.0",
+    "x86_64": "874041b90c248a80461c5bdaced766111102c9d039e2cc9f29d0cbb66f14ad98",
+    "aarch64": "69075009a71bed5bf0b18e3ff3ff5cc1b63ea54a24ab905780e6f5f52acec6ee"
   },
   "timetable": {
     "version": "0.4.0",
