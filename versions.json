@@ -1,8 +1,8 @@
 {
   "concourse": {
-    "version": "0.1.4",
-    "x86_64": "c685c564300755946df08dc6406879dbf8a9c947cd562dde9b12cf61ff384e24",
-    "aarch64": "e7ad35c65afea8b70dca6ea59471a8293d68920ad5b2619b808a1086a03cc8ba"
+    "version": "0.1.5",
+    "x86_64": "2c3998213de35232b55fb8129dfb4a3024d8819b780e72c8eb78bed21ee43b93",
+    "aarch64": "90c218c49429c3784f09ebb25563eee32df644c950a83746627475dfc20a4ea2"
   },
   "coupler": {
     "version": "0.1.0",
