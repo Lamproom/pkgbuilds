@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-roundhouse-bin
-pkgver=0.9.0
+pkgver=0.9.1
 pkgrel=1
 pkgdesc="One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and the build queue"
 arch=('x86_64' 'aarch64')
@@ -20,8 +20,8 @@ conflicts=('lamproom-roundhouse')
 options=('!strip' '!debug')
 source_x86_64=("roundhouse-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/roundhouse-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("roundhouse-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/roundhouse-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('ad72c4cb8ad5ff73d5584b1ac8b6244486a3bf660b9d23ea2ea891061d6709ad')
-sha256sums_aarch64=('bbc6ae86d4d8a260183a0cb339849029bafe8f730f45316f560c9650fb6a7bb7')
+sha256sums_x86_64=('22f693fd78c4bf32f992684d9412fc6accf353253b5e8bfc74f3c9eee87933d1')
+sha256sums_aarch64=('4bd30f8b64cf51977c4472bc3ea554cf40b6bdbc0f24ee5ee328b4a3c4bcdee9')
 
 package() {
   install -Dm755 rh rh-board -t "$pkgdir/usr/bin/"
