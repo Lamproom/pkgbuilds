@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-timetable-bin
-pkgver=0.4.0
+pkgver=0.5.0
 pkgrel=1
 pkgdesc="Your calendar in the waybar clock: what's next, one-click join and three time zones"
 arch=('x86_64' 'aarch64')
@@ -18,8 +18,8 @@ conflicts=('lamproom-timetable')
 options=('!strip' '!debug')
 source_x86_64=("timetable-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/timetable-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("timetable-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/timetable-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('dc987a54c7ed97a8ef496cc2f3b8cd2aa6983c4673e46b0f3cade982b6dbd732')
-sha256sums_aarch64=('55d112e66533173b9f92a7dbddc801c19a53a39e62d23bb17d62388d2650e292')
+sha256sums_x86_64=('3992fb191414b1d880d23c80f0d9e37a928ef746ab2305fa63f155b17c77aca1')
+sha256sums_aarch64=('b09ee0a3717f92fbeefa6b250b5fe10c4d75ec738732d577af3501e7d41bc3c7')
 
 package() {
   install -Dm755 timetable timetable-board -t "$pkgdir/usr/bin/"

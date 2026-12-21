@@ -1,6 +1,6 @@
 pkgbase = lamproom-timetable-bin
 	pkgdesc = Your calendar in the waybar clock: what's next, one-click join and three time zones
-	pkgver = 0.4.0
+	pkgver = 0.5.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/timetable
 	arch = x86_64
@@ -15,13 +15,13 @@ pkgbase = lamproom-timetable-bin
 	depends = xdg-utils
 	optdepends = lamproom-credential-broker: keep the calendar's address
 	optdepends = waybar: the bar the clock lives in
-	provides = lamproom-timetable=0.4.0
+	provides = lamproom-timetable=0.5.0
 	conflicts = lamproom-timetable
 	options = !strip
 	options = !debug
-	source_x86_64 = timetable-0.4.0-x86_64.tar.gz::https://github.com/Lamproom/timetable/releases/download/v0.4.0/timetable-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = dc987a54c7ed97a8ef496cc2f3b8cd2aa6983c4673e46b0f3cade982b6dbd732
-	source_aarch64 = timetable-0.4.0-aarch64.tar.gz::https://github.com/Lamproom/timetable/releases/download/v0.4.0/timetable-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 55d112e66533173b9f92a7dbddc801c19a53a39e62d23bb17d62388d2650e292
+	source_x86_64 = timetable-0.5.0-x86_64.tar.gz::https://github.com/Lamproom/timetable/releases/download/v0.5.0/timetable-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 3992fb191414b1d880d23c80f0d9e37a928ef746ab2305fa63f155b17c77aca1
+	source_aarch64 = timetable-0.5.0-aarch64.tar.gz::https://github.com/Lamproom/timetable/releases/download/v0.5.0/timetable-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = b09ee0a3717f92fbeefa6b250b5fe10c4d75ec738732d577af3501e7d41bc3c7
 
 pkgname = lamproom-timetable-bin

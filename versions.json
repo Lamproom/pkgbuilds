@@ -70,9 +70,9 @@
     "aarch64": "69075009a71bed5bf0b18e3ff3ff5cc1b63ea54a24ab905780e6f5f52acec6ee"
   },
   "timetable": {
-    "version": "0.4.0",
-    "x86_64": "dc987a54c7ed97a8ef496cc2f3b8cd2aa6983c4673e46b0f3cade982b6dbd732",
-    "aarch64": "55d112e66533173b9f92a7dbddc801c19a53a39e62d23bb17d62388d2650e292"
+    "version": "0.5.0",
+    "x86_64": "3992fb191414b1d880d23c80f0d9e37a928ef746ab2305fa63f155b17c77aca1",
+    "aarch64": "b09ee0a3717f92fbeefa6b250b5fe10c4d75ec738732d577af3501e7d41bc3c7"
   },
   "waybill": {
     "version": "0.3.0",
