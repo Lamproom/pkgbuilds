@@ -15,25 +15,66 @@ pkgs=("$@")
 ((${#pkgs[@]})) || pkgs=(lamproom*/)
 work="$(mktemp -d "${TMPDIR:-/tmp}/lamproom-build.XXXXXX")"
 trap 'rm -rf "$work"' EXIT
-export PKGDEST="$work/out" SRCDEST="$work/src"
-mkdir -p "$PKGDEST" "$SRCDEST"
+export PKGDEST="$work/out"
+mkdir -p "$PKGDEST"
 
 build() {
-  local p="${1%/}" log="$work/${1%/}.log"
+  local p="${1%/}" log="$work/${1%/}.log" src="$work/src-${1%/}" attempt
   cp -R "$p" "$work/$p"
+  mkdir -p "$src"
   cd "$work/$p"
   if ! makepkg --printsrcinfo | diff - .SRCINFO >"$log"; then
     echo "error: $p/.SRCINFO is not what makepkg prints" >>"$log"
     return 1
   fi
-  makepkg --nodeps --noconfirm >>"$log" 2>&1
+  # Arch/bash 5.3 can hit a process-substitution reaping race in
+  # /usr/share/makepkg/source/file.sh ("wait: pid ... is not a child of this shell")
+  # or a transient download error. Retry only those cases with an isolated SRCDEST.
+  for attempt in 1 2 3; do
+    : >"$log.attempt"
+    if SRCDEST="$src" makepkg --nodeps --noconfirm >>"$log.attempt" 2>&1; then
+      cat "$log.attempt" >>"$log"
+      rm -f "$log.attempt"
+      return 0
+    fi
+    cat "$log.attempt" >>"$log"
+    if ((attempt < 3)) && grep -Eq 'is not a child of this shell|Failure while downloading' "$log.attempt"; then
+      rm -f "$src"/*.part
+      sleep 2
+      continue
+    fi
+    rm -f "$log.attempt"
+    return 1
+  done
 }
-pids=()
-for p in "${pkgs[@]}"; do build "$p" & pids+=($!); done
+max_jobs="$(nproc 2>/dev/null || echo 4)"
+((max_jobs > 4)) && max_jobs=4
+declare -A pid_pkg=()
 bad=0
-for i in "${!pids[@]}"; do
-  p="${pkgs[$i]%/}"
-  if wait "${pids[$i]}"; then echo "built $p"; else echo "error: $p" >&2; tail -20 "$work/$p.log" >&2; bad=1; fi
+reap_one() {
+  local pid="" rc=0 p
+  wait -n -p pid || rc=$?
+  [[ -n $pid ]] || return 0
+  p="${pid_pkg[$pid]:-unknown}"
+  unset 'pid_pkg[$pid]'
+  if ((rc == 0)); then
+    echo "built $p"
+  else
+    echo "error: $p" >&2
+    tail -20 "$work/$p.log" >&2
+    bad=1
+  fi
+}
+for p in "${pkgs[@]}"; do
+  p="${p%/}"
+  while ((${#pid_pkg[@]} >= max_jobs)); do
+    reap_one
+  done
+  build "$p" &
+  pid_pkg[$!]="$p"
+done
+while ((${#pid_pkg[@]} > 0)); do
+  reap_one
 done
 ((bad == 0)) || exit 1
 
