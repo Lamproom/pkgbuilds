@@ -12,11 +12,11 @@ jobs:
   # Every package, built and installed together on a clean Arch.
   build:
     runs-on: ubuntu-24.04
-    container: archlinux:base-devel
+    container: quay.io/archlinux/archlinux:base-devel
     timeout-minutes: 20
     steps:
       - run: pacman -Syu --noconfirm --needed git python sudo
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - run: ./update.py --check
