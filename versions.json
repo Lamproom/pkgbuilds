@@ -40,9 +40,9 @@
     "aarch64": "a428ad90d9172ee2d9ff649e3fb6762afa19094e15179b51da4e711f00f8e0d9"
   },
   "roundhouse": {
-    "version": "0.8.0",
-    "x86_64": "cd6fdde219d5a09a3e83009773476efb0134115afd13150c13ba854dca48397f",
-    "aarch64": "8d8d363ada22326107325b138be30fe2e91ec794e6a209ad2c549c543388cfa7"
+    "version": "0.9.0",
+    "x86_64": "ad72c4cb8ad5ff73d5584b1ac8b6244486a3bf660b9d23ea2ea891061d6709ad",
+    "aarch64": "bbc6ae86d4d8a260183a0cb339849029bafe8f730f45316f560c9650fb6a7bb7"
   },
   "switchyard": {
     "version": "0.9.1",
