@@ -1,23 +1,23 @@
 {
   "concourse": {
-    "version": "0.1.5",
-    "x86_64": "2c3998213de35232b55fb8129dfb4a3024d8819b780e72c8eb78bed21ee43b93",
-    "aarch64": "90c218c49429c3784f09ebb25563eee32df644c950a83746627475dfc20a4ea2"
+    "version": "0.2.0",
+    "x86_64": "4e10e2a09294627ee9edfd88a2592c6948ccc21eafbd7a7bc82ce0e426661206",
+    "aarch64": "18eade9e8a2f4786295c137a7fc55cc2aebf41a43a538cbf80dbc0a048713387"
   },
   "coupler": {
-    "version": "0.1.0",
-    "x86_64": "c13cd8e508e3d51300f15741f964c28a0eb6c4c98418f6a06f4a7912daf57979",
-    "aarch64": "6362fc04e69f919c81c107c7efd9e063424758791c3666660b77b43997263e08"
+    "version": "0.3.0",
+    "x86_64": "c832657b52e12cfc74b2a0298ffdc10486417b5d88d93ba327e592a9b19e1053",
+    "aarch64": "3ff318ef334cb3efdcd8899a3aa5b86a2abeaca67762f35e32e9995443a08e33"
   },
   "credential-broker": {
-    "version": "2.12.0",
-    "x86_64": "94a1d665b7e273c3adfd93ee2a7919e8855f61c952de7db15b1800c4f190fee1",
-    "aarch64": "b9be46e42ccad96ce38079f41e2c4d8c5f726372b8767d4646a1544873accb6a"
+    "version": "2.13.0",
+    "x86_64": "4a84b87b9fa7fcdb7016961ea43e51d52dce87dba603fca20de88b547caf90b2",
+    "aarch64": "df7c6c084667997e153d8a38a877d0925be1d63668f21bd12f4a0a33d7ae18f2"
   },
   "daypress": {
-    "version": "0.4.0",
-    "x86_64": "c4808dd5b3818030d77810d31b2c6382bde7c4a0e7a706d76974ea67ceae5139",
-    "aarch64": "d32f25621625bbb4abea2b59271c4ae9774f5f82abe1d86b89b6543394c7d8e5"
+    "version": "0.5.0",
+    "x86_64": "29f6aa0e95a594414809d7df91e420c3b3722cce24241326617089c03f4621b6",
+    "aarch64": "eaebcd48d19753702721636fb2dadb741cef430a8b6f27932e0fbdde42578919"
   },
   "depot": {
     "version": "0.1.0",
@@ -25,9 +25,9 @@
     "aarch64": "8b97f5a6e2db43c43b53bdfd520d645d4d142ce9702586b3cf14b959e43e5412"
   },
   "gantry": {
-    "version": "0.1.1",
-    "x86_64": "17e9a9999c814cb652fbeaedd92d4b63411ea93112b46faa2024ae7010f4dd97",
-    "aarch64": "f4160aa2d10136777bc2c2a434f14e0331cfdb63c78d841edfb6ebb58953d4c9"
+    "version": "0.3.0",
+    "x86_64": "03a72f0a162e5053a288c5ed2ed514928a1ed8d2e8743750967e76fe9021fd28",
+    "aarch64": "2b6819bf6486153a5cdcf3d79b171879046cd7be9cd116932e02f661eece09fa"
   },
   "layover": {
     "version": "0.3.0",
@@ -35,9 +35,9 @@
     "aarch64": "557ee97bb1e1ae6c0cd288a105f9e02ff4722bded1bd7bb638be6a23564dee63"
   },
   "lineside": {
-    "version": "0.2.0",
-    "x86_64": "23faf8388012bc1eeee0e99a1001c56fe3c2ce3f8aaddc9d11764a0fbd7fa17d",
-    "aarch64": "e490025c2540b2cef53cd4cd16b28030f5180adb7993e3af754cdb23bd34cc00"
+    "version": "0.4.0",
+    "x86_64": "567078efcafab22ae4d010ef59e4f691094b1451dc2f55f518a97a45e20b2677",
+    "aarch64": "a14718d5f09112335f80c04e2e70f129854a228cffa8c3529227e4e03e832458"
   },
   "logbook": {
     "version": "0.6.0",
@@ -45,14 +45,14 @@
     "aarch64": "1f623e235b4cf698e7a11f1e816c08d342e2d454d06d01ebf92f510a64ff2753"
   },
   "points": {
-    "version": "0.1.0",
-    "x86_64": "149681d44099ee55b24fb759cfda56e1a6067869d8b21d41f357fa114e8bcebe",
-    "aarch64": "a428ad90d9172ee2d9ff649e3fb6762afa19094e15179b51da4e711f00f8e0d9"
+    "version": "0.3.0",
+    "x86_64": "0040d2ce9a10a9a054544f0fe79c27bd24d5b970bf11797a3c03a7b29c2377ba",
+    "aarch64": "a51f6574fc3af2091ee15c3a6f3ba3809acc22461ddd81757a630473db2f1ed8"
   },
   "roundhouse": {
-    "version": "0.9.2",
-    "x86_64": "f6d0892208f5906874a17728eeee2a703bc1a63e4c11a2d1874813243d7855cc",
-    "aarch64": "e04d1c4f9a041a3043c47f9c3ce6f5affaf755b41728501fe5ecb6e69bd00d4a"
+    "version": "0.10.0",
+    "x86_64": "c7eec6d3cc1b61b2601ec83d64df8632d957902d47f9e9a5f211773e029ee315",
+    "aarch64": "9587959c3faf94574f71a6ae088f8b419f9cf53183e984aaf25a9c0c79b1c869"
   },
   "switchyard": {
     "version": "0.10.0",
@@ -70,14 +70,14 @@
     "aarch64": "3414d0668e49aeb54198027ec8300f7f2925d984b63127b825eb9ca9f85c51bb"
   },
   "telegraph": {
-    "version": "0.2.0",
-    "x86_64": "266abba37d628d532597ebdf88b958d78a4513a9b45816ff8442e079c5cd8239",
-    "aarch64": "31caba0d72e7dea6537b32b3bdc15a2a920c27543bb648302ca3e9f2396f390a"
+    "version": "0.4.0",
+    "x86_64": "2f9236db0880e75687482155cb6ebc2b52323b7794153161c67055c08b808e40",
+    "aarch64": "f36cc554a93e55641b5dd66f903ec007c2298b02d3ec083a02c31fbbb797b027"
   },
   "tender": {
-    "version": "0.5.0",
-    "x86_64": "874041b90c248a80461c5bdaced766111102c9d039e2cc9f29d0cbb66f14ad98",
-    "aarch64": "69075009a71bed5bf0b18e3ff3ff5cc1b63ea54a24ab905780e6f5f52acec6ee"
+    "version": "0.6.0",
+    "x86_64": "a0b6ba90f4326e85b19219526123df0a11c9fa0baec75eb2ff21613cc0b23385",
+    "aarch64": "1a15472cd2a41fe2f9bcccca3070ddf9ab9d1dc8bea9cae9c61e464e8bfc9f2d"
   },
   "timetable": {
     "version": "0.6.0",

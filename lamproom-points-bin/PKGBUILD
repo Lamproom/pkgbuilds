@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-points-bin
-pkgver=0.1.0
+pkgver=0.3.0
 pkgrel=1
 pkgdesc="Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up"
 arch=('x86_64' 'aarch64')
@@ -18,8 +18,8 @@ conflicts=('lamproom-points')
 options=('!strip' '!debug')
 source_x86_64=("points-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/points-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("points-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/points-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('149681d44099ee55b24fb759cfda56e1a6067869d8b21d41f357fa114e8bcebe')
-sha256sums_aarch64=('a428ad90d9172ee2d9ff649e3fb6762afa19094e15179b51da4e711f00f8e0d9')
+sha256sums_x86_64=('0040d2ce9a10a9a054544f0fe79c27bd24d5b970bf11797a3c03a7b29c2377ba')
+sha256sums_aarch64=('a51f6574fc3af2091ee15c3a6f3ba3809acc22461ddd81757a630473db2f1ed8')
 
 package() {
   install -Dm755 points points-board -t "$pkgdir/usr/bin/"

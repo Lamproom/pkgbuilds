@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-credential-broker-bin
-pkgver=2.12.0
+pkgver=2.13.0
 pkgrel=1
 pkgdesc="Local secret store for AI agents: agents run commands with secrets without seeing them"
 arch=('x86_64' 'aarch64')
@@ -23,8 +23,8 @@ conflicts=('lamproom-credential-broker')
 options=('!strip' '!debug')
 source_x86_64=("credential-broker-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/broker_${pkgver}_linux_amd64.tar.gz")
 source_aarch64=("credential-broker-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/broker_${pkgver}_linux_arm64.tar.gz")
-sha256sums_x86_64=('94a1d665b7e273c3adfd93ee2a7919e8855f61c952de7db15b1800c4f190fee1')
-sha256sums_aarch64=('b9be46e42ccad96ce38079f41e2c4d8c5f726372b8767d4646a1544873accb6a')
+sha256sums_x86_64=('4a84b87b9fa7fcdb7016961ea43e51d52dce87dba603fca20de88b547caf90b2')
+sha256sums_aarch64=('df7c6c084667997e153d8a38a877d0925be1d63668f21bd12f4a0a33d7ae18f2')
 
 package() {
   local _arch=amd64
