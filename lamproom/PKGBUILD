@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom
-pkgver=1
+pkgver=2
 pkgrel=1
 pkgdesc="Every Lamproom app: the lamps in a waybar and the drawers behind them"
 arch=('any')
@@ -13,6 +13,7 @@ depends=(
   'lamproom-coupler'
   'lamproom-credential-broker'
   'lamproom-daypress'
+  'lamproom-gantry'
   'lamproom-layover'
   'lamproom-lineside'
   'lamproom-logbook'

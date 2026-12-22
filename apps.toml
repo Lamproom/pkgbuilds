@@ -15,7 +15,7 @@ common = ["gtk4", "gtk4-layer-shell", "glib2", "gcc-libs", "glibc"]
 # `lamproom` depends on every app below. Raise it when an app is added or
 # removed.
 [meta]
-version = "1"
+version = "2"
 
 [concourse]
 desc = "A launcher for Hyprland: apps, binds, tasks, files, windows and clipboard history in one box"
@@ -53,6 +53,16 @@ bins = ["daypress", "daypress-board"]
 depends = ["potrace", "awww", "ttf-liberation"]
 optdepends = ["waybar: the bar the lamp lives in"]
 package = ['install -Dm644 plates/* -t "$pkgdir/usr/share/daypress/plates/"']
+
+[gantry]
+desc = "One native GTK4 layer-shell bar built for every Lamproom lamp"
+bins = ["gantry", "gantry-bar"]
+optdepends = [
+  "hyprland: direct .socket2.sock workspace IPC and focus handoff",
+  "sway: i3-ipc workspace backend",
+  "niri: EventStream workspace backend",
+]
+layout = ["systemd", "examples"]
 
 [layover]
 desc = "A screensaver for Wayland that looks after your monitor: shader hacks, an idle line and a waybar lamp"

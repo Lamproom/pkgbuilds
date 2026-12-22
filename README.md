@@ -27,7 +27,7 @@ Then fetch it and install the whole suite, or only the apps you want:
 
 ```sh
 paru -Sy --pkgbuilds          # shows you the PKGBUILDs, once
-paru -S lamproom              # all sixteen
+paru -S lamproom              # all seventeen
 paru -S lamproom-tannoy-bin   # or one
 ```
 
@@ -50,6 +50,7 @@ The packages hold the binaries GitHub Actions built for each app's release, chec
 | [`lamproom-coupler-bin`](https://github.com/Lamproom/coupler) | `coupler` | `systemctl --user enable --now coupler` |
 | [`lamproom-credential-broker-bin`](https://github.com/Lamproom/credential-broker) | `broker` | Needs [setting up](https://github.com/Lamproom/credential-broker#readme) first |
 | [`lamproom-daypress-bin`](https://github.com/Lamproom/daypress) | `daypress` | `daypress apply` |
+| [`lamproom-gantry-bin`](https://github.com/Lamproom/gantry) | `gantry` | `systemctl --user enable --now gantry` |
 | [`lamproom-layover-bin`](https://github.com/Lamproom/layover) | `layover` | `systemctl --user enable --now layover` |
 | [`lamproom-lineside-bin`](https://github.com/Lamproom/lineside) | `lineside` | `systemctl --user enable --now lineside` |
 | [`lamproom-logbook-bin`](https://github.com/Lamproom/logbook) | `logbook` | `logbook setup --systemd` |

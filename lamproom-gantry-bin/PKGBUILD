@@ -1,0 +1,31 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-gantry-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="One native GTK4 layer-shell bar built for every Lamproom lamp"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/gantry"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
+optdepends=(
+  'hyprland: direct .socket2.sock workspace IPC and focus handoff'
+  'sway: i3-ipc workspace backend'
+  'niri: EventStream workspace backend'
+)
+provides=("lamproom-gantry=$pkgver")
+conflicts=('lamproom-gantry')
+options=('!strip' '!debug')
+source_x86_64=("gantry-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/gantry-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("gantry-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/gantry-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('9321b53ae0683272354b8359e7012947705f09ad593f50f8a60aceef5ebcc827')
+sha256sums_aarch64=('c13f13a8be7a8e0685521584c98564e9226e980cf30a40fcf141c719d8d00236')
+
+package() {
+  install -Dm755 gantry gantry-bar -t "$pkgdir/usr/bin/"
+  install -Dm644 systemd/gantry.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}
