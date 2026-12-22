@@ -20,9 +20,9 @@
     "aarch64": "d32f25621625bbb4abea2b59271c4ae9774f5f82abe1d86b89b6543394c7d8e5"
   },
   "gantry": {
-    "version": "0.1.0",
-    "x86_64": "9321b53ae0683272354b8359e7012947705f09ad593f50f8a60aceef5ebcc827",
-    "aarch64": "c13f13a8be7a8e0685521584c98564e9226e980cf30a40fcf141c719d8d00236"
+    "version": "0.1.1",
+    "x86_64": "17e9a9999c814cb652fbeaedd92d4b63411ea93112b46faa2024ae7010f4dd97",
+    "aarch64": "f4160aa2d10136777bc2c2a434f14e0331cfdb63c78d841edfb6ebb58953d4c9"
   },
   "layover": {
     "version": "0.3.0",

@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-gantry-bin
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc="One native GTK4 layer-shell bar built for every Lamproom lamp"
 arch=('x86_64' 'aarch64')
@@ -19,8 +19,8 @@ conflicts=('lamproom-gantry')
 options=('!strip' '!debug')
 source_x86_64=("gantry-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/gantry-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("gantry-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/gantry-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('9321b53ae0683272354b8359e7012947705f09ad593f50f8a60aceef5ebcc827')
-sha256sums_aarch64=('c13f13a8be7a8e0685521584c98564e9226e980cf30a40fcf141c719d8d00236')
+sha256sums_x86_64=('17e9a9999c814cb652fbeaedd92d4b63411ea93112b46faa2024ae7010f4dd97')
+sha256sums_aarch64=('f4160aa2d10136777bc2c2a434f14e0331cfdb63c78d841edfb6ebb58953d4c9')
 
 package() {
   install -Dm755 gantry gantry-bar -t "$pkgdir/usr/bin/"
