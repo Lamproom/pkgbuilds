@@ -4,7 +4,6 @@ pkgbase = lamproom-concourse-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/concourse
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -22,7 +21,5 @@ pkgbase = lamproom-concourse-bin
 	options = !debug
 	source_x86_64 = concourse-0.2.0-x86_64.tar.gz::https://github.com/Lamproom/concourse/releases/download/v0.2.0/concourse-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = 4e10e2a09294627ee9edfd88a2592c6948ccc21eafbd7a7bc82ce0e426661206
-	source_aarch64 = concourse-0.2.0-aarch64.tar.gz::https://github.com/Lamproom/concourse/releases/download/v0.2.0/concourse-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 18eade9e8a2f4786295c137a7fc55cc2aebf41a43a538cbf80dbc0a048713387
 
 pkgname = lamproom-concourse-bin

@@ -4,7 +4,6 @@ pkgbase = lamproom-logbook-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/logbook
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -25,7 +24,5 @@ pkgbase = lamproom-logbook-bin
 	options = !debug
 	source_x86_64 = logbook-0.6.1-x86_64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.6.1/logbook-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = c0e03783cb672b2815b91290d0f11c08c5f4eec86ada21897c2a6807e129faed
-	source_aarch64 = logbook-0.6.1-aarch64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.6.1/logbook-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = a19e24bfb35fc1399612ffdb8bc1755bbc88dbcf1c233982bb4d217fc73e3b8c
 
 pkgname = lamproom-logbook-bin

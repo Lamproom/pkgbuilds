@@ -4,7 +4,6 @@ pkgbase = lamproom-credential-broker-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/credential-broker
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk3
 	depends = webkit2gtk-4.1
@@ -23,7 +22,5 @@ pkgbase = lamproom-credential-broker-bin
 	options = !debug
 	source_x86_64 = credential-broker-2.13.0-x86_64.tar.gz::https://github.com/Lamproom/credential-broker/releases/download/v2.13.0/broker_2.13.0_linux_amd64.tar.gz
 	sha256sums_x86_64 = 4a84b87b9fa7fcdb7016961ea43e51d52dce87dba603fca20de88b547caf90b2
-	source_aarch64 = credential-broker-2.13.0-aarch64.tar.gz::https://github.com/Lamproom/credential-broker/releases/download/v2.13.0/broker_2.13.0_linux_arm64.tar.gz
-	sha256sums_aarch64 = df7c6c084667997e153d8a38a877d0925be1d63668f21bd12f4a0a33d7ae18f2
 
 pkgname = lamproom-credential-broker-bin

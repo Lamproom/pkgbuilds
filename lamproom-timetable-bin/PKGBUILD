@@ -5,7 +5,7 @@ pkgname=lamproom-timetable-bin
 pkgver=0.6.1
 pkgrel=1
 pkgdesc="Your calendar in the waybar clock: what's next, one-click join and three time zones"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/timetable"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'libnotify' 'xdg-utils')
@@ -17,9 +17,7 @@ provides=("lamproom-timetable=$pkgver")
 conflicts=('lamproom-timetable')
 options=('!strip' '!debug')
 source_x86_64=("timetable-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/timetable-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("timetable-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/timetable-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('553fbbb37db3f9b2a2493c71816748521eb781dd323b7cc74002272a17b3139e')
-sha256sums_aarch64=('b73a8348abbae6349aca331210e30011d6b760ec90de048c5d3a5544a47553ba')
 
 package() {
   install -Dm755 timetable timetable-board -t "$pkgdir/usr/bin/"

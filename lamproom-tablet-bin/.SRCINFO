@@ -4,7 +4,6 @@ pkgbase = lamproom-tablet-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/tablet
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -19,7 +18,5 @@ pkgbase = lamproom-tablet-bin
 	options = !debug
 	source_x86_64 = tablet-0.3.1-x86_64.tar.gz::https://github.com/Lamproom/tablet/releases/download/v0.3.1/tablet-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = bd0d2675b49e3859745ef32d624cc11a9b3eec0fb06db0c4bcc06b9aba72d7d9
-	source_aarch64 = tablet-0.3.1-aarch64.tar.gz::https://github.com/Lamproom/tablet/releases/download/v0.3.1/tablet-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 79afc11aa65305edb10fa90dd4c65699a514936c230326232bf8d095c796ba1e
 
 pkgname = lamproom-tablet-bin

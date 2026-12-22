@@ -4,7 +4,6 @@ pkgbase = lamproom-points-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/points
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -21,7 +20,5 @@ pkgbase = lamproom-points-bin
 	options = !debug
 	source_x86_64 = points-0.3.0-x86_64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.3.0/points-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = 0040d2ce9a10a9a054544f0fe79c27bd24d5b970bf11797a3c03a7b29c2377ba
-	source_aarch64 = points-0.3.0-aarch64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.3.0/points-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = a51f6574fc3af2091ee15c3a6f3ba3809acc22461ddd81757a630473db2f1ed8
 
 pkgname = lamproom-points-bin

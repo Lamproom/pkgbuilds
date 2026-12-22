@@ -5,7 +5,7 @@ pkgname=lamproom-daypress-bin
 pkgver=0.5.0
 pkgrel=1
 pkgdesc="Daily vector botanical wallpapers for Wayland, with a waybar lamp and drawer"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/daypress"
 license=('MIT')
 depends=(
@@ -23,9 +23,7 @@ provides=("lamproom-daypress=$pkgver")
 conflicts=('lamproom-daypress')
 options=('!strip' '!debug')
 source_x86_64=("daypress-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/daypress-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("daypress-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/daypress-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('29f6aa0e95a594414809d7df91e420c3b3722cce24241326617089c03f4621b6')
-sha256sums_aarch64=('eaebcd48d19753702721636fb2dadb741cef430a8b6f27932e0fbdde42578919')
 
 package() {
   install -Dm755 daypress daypress-board -t "$pkgdir/usr/bin/"

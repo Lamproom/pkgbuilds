@@ -5,7 +5,7 @@ pkgname=lamproom-roundhouse-bin
 pkgver=0.10.0
 pkgrel=1
 pkgdesc="One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and the build queue"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/roundhouse"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'hwdata')
@@ -19,9 +19,7 @@ provides=("lamproom-roundhouse=$pkgver")
 conflicts=('lamproom-roundhouse')
 options=('!strip' '!debug')
 source_x86_64=("roundhouse-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/roundhouse-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("roundhouse-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/roundhouse-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('c7eec6d3cc1b61b2601ec83d64df8632d957902d47f9e9a5f211773e029ee315')
-sha256sums_aarch64=('9587959c3faf94574f71a6ae088f8b419f9cf53183e984aaf25a9c0c79b1c869')
 
 package() {
   install -Dm755 rh rh-board -t "$pkgdir/usr/bin/"

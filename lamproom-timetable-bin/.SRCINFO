@@ -4,7 +4,6 @@ pkgbase = lamproom-timetable-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/timetable
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -21,7 +20,5 @@ pkgbase = lamproom-timetable-bin
 	options = !debug
 	source_x86_64 = timetable-0.6.1-x86_64.tar.gz::https://github.com/Lamproom/timetable/releases/download/v0.6.1/timetable-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = 553fbbb37db3f9b2a2493c71816748521eb781dd323b7cc74002272a17b3139e
-	source_aarch64 = timetable-0.6.1-aarch64.tar.gz::https://github.com/Lamproom/timetable/releases/download/v0.6.1/timetable-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = b73a8348abbae6349aca331210e30011d6b760ec90de048c5d3a5544a47553ba
 
 pkgname = lamproom-timetable-bin

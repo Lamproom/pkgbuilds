@@ -4,7 +4,6 @@ pkgbase = lamproom-lineside-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/lineside
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -22,7 +21,5 @@ pkgbase = lamproom-lineside-bin
 	options = !debug
 	source_x86_64 = lineside-0.4.0-x86_64.tar.gz::https://github.com/Lamproom/lineside/releases/download/v0.4.0/lineside-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = 567078efcafab22ae4d010ef59e4f691094b1451dc2f55f518a97a45e20b2677
-	source_aarch64 = lineside-0.4.0-aarch64.tar.gz::https://github.com/Lamproom/lineside/releases/download/v0.4.0/lineside-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = a14718d5f09112335f80c04e2e70f129854a228cffa8c3529227e4e03e832458
 
 pkgname = lamproom-lineside-bin

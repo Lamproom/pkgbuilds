@@ -4,7 +4,6 @@ pkgbase = lamproom-tannoy-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/tannoy
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -20,7 +19,5 @@ pkgbase = lamproom-tannoy-bin
 	options = !debug
 	source_x86_64 = tannoy-0.6.1-x86_64.tar.gz::https://github.com/Lamproom/tannoy/releases/download/v0.6.1/tannoy-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = 0f3422fd0aa3df5baafd21eb476651e6d254bc63032d1604a45483c01836150a
-	source_aarch64 = tannoy-0.6.1-aarch64.tar.gz::https://github.com/Lamproom/tannoy/releases/download/v0.6.1/tannoy-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 4204819a2ef02c0abdb0b29ed1881f6130c82f23761bd42ec055b64930d08d9a
 
 pkgname = lamproom-tannoy-bin

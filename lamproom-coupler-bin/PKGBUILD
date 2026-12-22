@@ -5,7 +5,7 @@ pkgname=lamproom-coupler-bin
 pkgver=0.3.0
 pkgrel=1
 pkgdesc="Devices for waybar: the battery that runs out first, Bluetooth and key lights"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/coupler"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'bluez' 'upower')
@@ -14,9 +14,7 @@ provides=("lamproom-coupler=$pkgver")
 conflicts=('lamproom-coupler')
 options=('!strip' '!debug')
 source_x86_64=("coupler-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/coupler-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("coupler-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/coupler-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('c832657b52e12cfc74b2a0298ffdc10486417b5d88d93ba327e592a9b19e1053')
-sha256sums_aarch64=('3ff318ef334cb3efdcd8899a3aa5b86a2abeaca67762f35e32e9995443a08e33')
 
 package() {
   install -Dm755 coupler coupler-board -t "$pkgdir/usr/bin/"

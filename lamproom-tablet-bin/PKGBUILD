@@ -5,7 +5,7 @@ pkgname=lamproom-tablet-bin
 pkgver=0.3.1
 pkgrel=1
 pkgdesc="A VPN lamp for waybar around openvpn3: a drawer, stale-tunnel checks and a doctor"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/tablet"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
@@ -14,9 +14,7 @@ provides=("lamproom-tablet=$pkgver")
 conflicts=('lamproom-tablet')
 options=('!strip' '!debug')
 source_x86_64=("tablet-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tablet-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("tablet-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/tablet-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('bd0d2675b49e3859745ef32d624cc11a9b3eec0fb06db0c4bcc06b9aba72d7d9')
-sha256sums_aarch64=('79afc11aa65305edb10fa90dd4c65699a514936c230326232bf8d095c796ba1e')
 
 package() {
   install -Dm755 tablet tablet-board -t "$pkgdir/usr/bin/"

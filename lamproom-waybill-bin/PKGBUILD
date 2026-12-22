@@ -5,7 +5,7 @@ pkgname=lamproom-waybill-bin
 pkgver=0.3.0
 pkgrel=1
 pkgdesc="A board for Taskwarrior on a desk where agents do the building"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/waybill"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'task')
@@ -14,9 +14,7 @@ provides=("lamproom-waybill=$pkgver")
 conflicts=('lamproom-waybill')
 options=('!strip' '!debug')
 source_x86_64=("waybill-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/waybill-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("waybill-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/waybill-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('2dbcbbc4207637a5e899d56b76c10ec496b923e9e16c998fbb338066afde617a')
-sha256sums_aarch64=('7a6fefdd20b5a24ec0da82531faf0c045cdf0df15c3c88c1bf5b85028acebc3d')
 
 package() {
   install -Dm755 waybill waybill-board -t "$pkgdir/usr/bin/"

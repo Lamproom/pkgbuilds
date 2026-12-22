@@ -5,7 +5,7 @@ pkgname=lamproom-credential-broker-bin
 pkgver=2.13.0
 pkgrel=1
 pkgdesc="Local secret store for AI agents: agents run commands with secrets without seeing them"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/credential-broker"
 license=('MIT')
 depends=('gtk3' 'webkit2gtk-4.1' 'glib2' 'glibc')
@@ -22,14 +22,10 @@ provides=("lamproom-credential-broker=$pkgver")
 conflicts=('lamproom-credential-broker')
 options=('!strip' '!debug')
 source_x86_64=("credential-broker-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/broker_${pkgver}_linux_amd64.tar.gz")
-source_aarch64=("credential-broker-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/broker_${pkgver}_linux_arm64.tar.gz")
 sha256sums_x86_64=('4a84b87b9fa7fcdb7016961ea43e51d52dce87dba603fca20de88b547caf90b2')
-sha256sums_aarch64=('df7c6c084667997e153d8a38a877d0925be1d63668f21bd12f4a0a33d7ae18f2')
 
 package() {
-  local _arch=amd64
-  [[ $CARCH == aarch64 ]] && _arch=arm64
-  cd broker_${pkgver}_linux_$_arch
+  cd broker_${pkgver}_linux_amd64
   install -Dm755 broker broker-dialog broker-board -t "$pkgdir/usr/bin/"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"

@@ -4,7 +4,6 @@ pkgbase = lamproom-tender-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/tender
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -19,7 +18,5 @@ pkgbase = lamproom-tender-bin
 	options = !debug
 	source_x86_64 = tender-0.6.0-x86_64.tar.gz::https://github.com/Lamproom/tender/releases/download/v0.6.0/tender-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = a0b6ba90f4326e85b19219526123df0a11c9fa0baec75eb2ff21613cc0b23385
-	source_aarch64 = tender-0.6.0-aarch64.tar.gz::https://github.com/Lamproom/tender/releases/download/v0.6.0/tender-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 1a15472cd2a41fe2f9bcccca3070ddf9ab9d1dc8bea9cae9c61e464e8bfc9f2d
 
 pkgname = lamproom-tender-bin

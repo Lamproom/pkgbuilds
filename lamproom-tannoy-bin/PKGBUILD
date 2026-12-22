@@ -5,7 +5,7 @@ pkgname=lamproom-tannoy-bin
 pkgver=0.6.1
 pkgrel=1
 pkgdesc="Now playing for waybar: every MPRIS player, cover art and a scrub drawer"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/tannoy"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
@@ -18,9 +18,7 @@ provides=("lamproom-tannoy=$pkgver")
 conflicts=('lamproom-tannoy')
 options=('!strip' '!debug')
 source_x86_64=("tannoy-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tannoy-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("tannoy-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/tannoy-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('0f3422fd0aa3df5baafd21eb476651e6d254bc63032d1604a45483c01836150a')
-sha256sums_aarch64=('4204819a2ef02c0abdb0b29ed1881f6130c82f23761bd42ec055b64930d08d9a')
 
 package() {
   install -Dm755 tannoy tannoy-board -t "$pkgdir/usr/bin/"

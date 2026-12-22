@@ -5,7 +5,7 @@ pkgname=lamproom-points-bin
 pkgver=0.3.0
 pkgrel=1
 pkgdesc="Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/points"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'pipewire' 'wireplumber')
@@ -17,9 +17,7 @@ provides=("lamproom-points=$pkgver")
 conflicts=('lamproom-points')
 options=('!strip' '!debug')
 source_x86_64=("points-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/points-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("points-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/points-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('0040d2ce9a10a9a054544f0fe79c27bd24d5b970bf11797a3c03a7b29c2377ba')
-sha256sums_aarch64=('a51f6574fc3af2091ee15c3a6f3ba3809acc22461ddd81757a630473db2f1ed8')
 
 package() {
   install -Dm755 points points-board -t "$pkgdir/usr/bin/"

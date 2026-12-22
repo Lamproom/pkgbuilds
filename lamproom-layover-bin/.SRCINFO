@@ -4,7 +4,6 @@ pkgbase = lamproom-layover-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/layover
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -21,7 +20,5 @@ pkgbase = lamproom-layover-bin
 	options = !debug
 	source_x86_64 = layover-0.3.1-x86_64.tar.gz::https://github.com/Lamproom/layover/releases/download/v0.3.1/layover-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = 5d434b59d2e591ce4c420a854e7affd97e97aa5eca452b1ba7395c2c42ec0436
-	source_aarch64 = layover-0.3.1-aarch64.tar.gz::https://github.com/Lamproom/layover/releases/download/v0.3.1/layover-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = d5bbc150447877d53b757e6f3435df38fba9d722202744af8398275c5bfd0efe
 
 pkgname = lamproom-layover-bin

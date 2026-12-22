@@ -5,7 +5,7 @@ pkgname=lamproom-switchyard-bin
 pkgver=0.10.0
 pkgrel=1
 pkgdesc="A dispatch board for the scripts you keep writing: builds, launches and deploys"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/switchyard"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
@@ -18,9 +18,7 @@ provides=("lamproom-switchyard=$pkgver")
 conflicts=('lamproom-switchyard')
 options=('!strip' '!debug')
 source_x86_64=("switchyard-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/switchyard-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("switchyard-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/switchyard-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('c83466043a5e39d306920b1370e0da86ba06f3563053c0bd8c0580b573c66ce9')
-sha256sums_aarch64=('812c61f3ae853d20dc68b78ee851816e0bfea82240624d89c870dfabc1fd5f3e')
 
 package() {
   install -Dm755 yard yard-board -t "$pkgdir/usr/bin/"

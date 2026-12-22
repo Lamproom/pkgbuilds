@@ -26,7 +26,6 @@ ORG = "https://github.com/Lamproom"
 VERSIONS = ROOT / "versions.json"
 ASSETS = {
     "x86_64": "{app}-x86_64-unknown-linux-gnu.tar.gz",
-    "aarch64": "{app}-aarch64-unknown-linux-gnu.tar.gz",
 }
 MAINTAINER = "# Maintainer: Nathaniel Inman\n# Written by update.py from apps.toml; edits here are overwritten.\n"
 TAB = "\t"
@@ -80,7 +79,7 @@ def package_lines(app: str, recipe: dict) -> list[str]:
     layout = recipe.get("layout", [])
     out = []
     if "dirs" in recipe:
-        out.append("cd " + recipe["dirs"]["x86_64"].format(version="$pkgver").replace("amd64", "$_arch"))
+        out.append("cd " + recipe["dirs"]["x86_64"].format(version="$pkgver"))
     out.append(f'install -Dm755 {" ".join(recipe["bins"])} -t "$pkgdir/usr/bin/"')
     if "man" in layout:
         out.append(f'install -Dm644 man/{app}.1 -t "$pkgdir/usr/share/man/man1/"')
@@ -115,7 +114,7 @@ pkgname={name}
 pkgver={version}
 pkgrel={rel}
 pkgdesc="{recipe['desc']}"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="{url}"
 license=('MIT')
 {array('depends', depends)}{array('optdepends', optdepends)}provides=("{provided}=$pkgver")
@@ -123,7 +122,7 @@ conflicts=('{provided}')
 options=('!strip' '!debug')
 """
     info = [f"pkgbase = {name}", f"{TAB}pkgdesc = {recipe['desc']}", f"{TAB}pkgver = {version}", f"{TAB}pkgrel = {rel}",
-            f"{TAB}url = {url}", f"{TAB}arch = x86_64", f"{TAB}arch = aarch64", f"{TAB}license = MIT"]
+            f"{TAB}url = {url}", f"{TAB}arch = x86_64", f"{TAB}license = MIT"]
     info += [f"{TAB}depends = {d}" for d in depends]
     info += [f"{TAB}optdepends = {d}" for d in optdepends]
     info += [f"{TAB}provides = {provided}={version}", f"{TAB}conflicts = {provided}",
@@ -139,8 +138,6 @@ options=('!strip' '!debug')
         info += [f"{TAB}source_{arch} = " + f"{local}::{remote}".replace("{v}", version),
                  f"{TAB}sha256sums_{arch} = {at[arch]}"]
     build += sums + "\npackage() {\n"
-    if "dirs" in recipe:
-        build += "  local _arch=amd64\n  [[ $CARCH == aarch64 ]] && _arch=arm64\n"
     # ${pkgver}: an underscore after it would join the name.
     lines = [line.replace("$pkgver_", "${pkgver}_") for line in package_lines(app, recipe)]
     build += "".join(f"  {line}\n" for line in lines) + "}\n"
@@ -200,7 +197,10 @@ def main(args: list[str]) -> int:
         if failed and set(recipes) - set(versions):
             return 1
 
-    files = {"versions.json": json.dumps({a: versions[a] for a in sorted(recipes)}, indent=2) + "\n"}
+    files = {"versions.json": json.dumps(
+        {a: {k: versions[a][k] for k in ("version", *ASSETS)} for a in sorted(recipes)},
+        indent=2,
+    ) + "\n"}
     for app in recipes:
         files |= render_app(app, recipes[app], versions[app], common)
     files |= render_meta(meta, list(recipes))

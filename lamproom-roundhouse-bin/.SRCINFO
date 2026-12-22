@@ -4,7 +4,6 @@ pkgbase = lamproom-roundhouse-bin
 	pkgrel = 1
 	url = https://github.com/Lamproom/roundhouse
 	arch = x86_64
-	arch = aarch64
 	license = MIT
 	depends = gtk4
 	depends = gtk4-layer-shell
@@ -22,7 +21,5 @@ pkgbase = lamproom-roundhouse-bin
 	options = !debug
 	source_x86_64 = roundhouse-0.10.0-x86_64.tar.gz::https://github.com/Lamproom/roundhouse/releases/download/v0.10.0/roundhouse-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = c7eec6d3cc1b61b2601ec83d64df8632d957902d47f9e9a5f211773e029ee315
-	source_aarch64 = roundhouse-0.10.0-aarch64.tar.gz::https://github.com/Lamproom/roundhouse/releases/download/v0.10.0/roundhouse-aarch64-unknown-linux-gnu.tar.gz
-	sha256sums_aarch64 = 9587959c3faf94574f71a6ae088f8b419f9cf53183e984aaf25a9c0c79b1c869
 
 pkgname = lamproom-roundhouse-bin

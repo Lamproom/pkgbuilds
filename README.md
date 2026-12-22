@@ -7,8 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lamproom/pkgbuilds/actions/workflows/ci.yml"><img src="https://github.com/Lamproom/pkgbuilds/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Arch-x86__64%20%C2%B7%20aarch64-88c0d0" alt="Arch Linux: x86_64 and aarch64">
+  <img src="https://img.shields.io/badge/Arch-x86__64-88c0d0" alt="Arch Linux: x86_64">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b48ead" alt="MIT license"></a>
 </p>
 
@@ -40,7 +39,7 @@ git clone https://github.com/Lamproom/pkgbuilds lamproom && cd lamproom/lamproom
 makepkg -si
 ```
 
-The packages hold the binaries GitHub Actions built for each app's release, checked against that release's `SHA256SUMS`. To build an app from source, see its own README.
+The packages hold the `x86_64` binaries published with each app's release (built locally in Ubuntu 24.04 Docker), checked against that release's `SHA256SUMS`. On `aarch64` Linux or macOS, build an app from source; see its own README.
 
 ## Packages
 
@@ -71,7 +70,7 @@ Installed an app by hand before? Delete its old copy from `~/.local/bin` (and an
 
 ## How it stays current
 
-`apps.toml` is the recipe, `versions.json` the version and checksums each package is at, and `update.py` writes every `PKGBUILD` and `.SRCINFO` from the two. A workflow looks for new releases every two hours. It builds and installs all the packages on a clean Arch before it pushes the change.
+`apps.toml` is the recipe, `versions.json` the version and checksum each package is at, and `update.py` writes every `PKGBUILD` and `.SRCINFO` from the two. Each app's local release script runs `./update.py <app>`, verifies the package with `tools/build.sh <pkg>`, commits, and pushes.
 
 ## License
 

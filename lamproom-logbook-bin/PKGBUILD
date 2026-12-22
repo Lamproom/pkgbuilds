@@ -5,7 +5,7 @@ pkgname=lamproom-logbook-bin
 pkgver=0.6.1
 pkgrel=1
 pkgdesc="An On Air lamp for waybar: meetings, screen captures, dictation and transcripts"
-arch=('x86_64' 'aarch64')
+arch=('x86_64')
 url="https://github.com/Lamproom/logbook"
 license=('MIT')
 depends=(
@@ -29,9 +29,7 @@ provides=("lamproom-logbook=$pkgver")
 conflicts=('lamproom-logbook')
 options=('!strip' '!debug')
 source_x86_64=("logbook-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/logbook-x86_64-unknown-linux-gnu.tar.gz")
-source_aarch64=("logbook-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/logbook-aarch64-unknown-linux-gnu.tar.gz")
 sha256sums_x86_64=('c0e03783cb672b2815b91290d0f11c08c5f4eec86ada21897c2a6807e129faed')
-sha256sums_aarch64=('a19e24bfb35fc1399612ffdb8bc1755bbc88dbcf1c233982bb4d217fc73e3b8c')
 
 package() {
   install -Dm755 logbook logbook-board -t "$pkgdir/usr/bin/"
