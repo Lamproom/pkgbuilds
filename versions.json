@@ -19,6 +19,11 @@
     "x86_64": "c4808dd5b3818030d77810d31b2c6382bde7c4a0e7a706d76974ea67ceae5139",
     "aarch64": "d32f25621625bbb4abea2b59271c4ae9774f5f82abe1d86b89b6543394c7d8e5"
   },
+  "depot": {
+    "version": "0.1.0",
+    "x86_64": "d5ecd217a31e0be0b392c3a9e150214fbb5416d1a63ffc25343048f42f1511ee",
+    "aarch64": "8b97f5a6e2db43c43b53bdfd520d645d4d142ce9702586b3cf14b959e43e5412"
+  },
   "gantry": {
     "version": "0.1.1",
     "x86_64": "17e9a9999c814cb652fbeaedd92d4b63411ea93112b46faa2024ae7010f4dd97",

@@ -1,0 +1,25 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-depot-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="The Lamproom suite CLI: parallel doctor, status, live themes and setup"
+arch=('x86_64' 'aarch64')
+url="https://github.com/Lamproom/depot"
+license=('MIT')
+depends=('gcc-libs' 'glibc')
+optdepends=('lamproom-gantry: live bar host' 'lamproom-daypress: botanical wallpaper sync')
+provides=("lamproom-depot=$pkgver")
+conflicts=('lamproom-depot')
+options=('!strip' '!debug')
+source_x86_64=("depot-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/depot-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("depot-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/depot-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('d5ecd217a31e0be0b392c3a9e150214fbb5416d1a63ffc25343048f42f1511ee')
+sha256sums_aarch64=('8b97f5a6e2db43c43b53bdfd520d645d4d142ce9702586b3cf14b959e43e5412')
+
+package() {
+  install -Dm755 lamproom -t "$pkgdir/usr/bin/"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}
