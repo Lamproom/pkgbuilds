@@ -40,9 +40,9 @@
     "aarch64": "a14718d5f09112335f80c04e2e70f129854a228cffa8c3529227e4e03e832458"
   },
   "logbook": {
-    "version": "0.6.0",
-    "x86_64": "3ad8f716b01af3f9a39c92798092938602539a31687bcee051cc6dafdfd5070b",
-    "aarch64": "1f623e235b4cf698e7a11f1e816c08d342e2d454d06d01ebf92f510a64ff2753"
+    "version": "0.6.1",
+    "x86_64": "c0e03783cb672b2815b91290d0f11c08c5f4eec86ada21897c2a6807e129faed",
+    "aarch64": "a19e24bfb35fc1399612ffdb8bc1755bbc88dbcf1c233982bb4d217fc73e3b8c"
   },
   "points": {
     "version": "0.3.0",
@@ -60,14 +60,14 @@
     "aarch64": "812c61f3ae853d20dc68b78ee851816e0bfea82240624d89c870dfabc1fd5f3e"
   },
   "tablet": {
-    "version": "0.3.0",
-    "x86_64": "4f1ac37e366663c2724378f32f5acf25319bee431efded0565c7253c8cec14a7",
-    "aarch64": "4c229a4bf7091276016718fcbf4e288157b1b50cf466e62576e5af237e7c4636"
+    "version": "0.3.1",
+    "x86_64": "bd0d2675b49e3859745ef32d624cc11a9b3eec0fb06db0c4bcc06b9aba72d7d9",
+    "aarch64": "79afc11aa65305edb10fa90dd4c65699a514936c230326232bf8d095c796ba1e"
   },
   "tannoy": {
-    "version": "0.6.0",
-    "x86_64": "77c0bbe3184675c226b47f45d69f1d78abe3ffb88d8e90b3727a0b8af1af4a88",
-    "aarch64": "3414d0668e49aeb54198027ec8300f7f2925d984b63127b825eb9ca9f85c51bb"
+    "version": "0.6.1",
+    "x86_64": "0f3422fd0aa3df5baafd21eb476651e6d254bc63032d1604a45483c01836150a",
+    "aarch64": "4204819a2ef02c0abdb0b29ed1881f6130c82f23761bd42ec055b64930d08d9a"
   },
   "telegraph": {
     "version": "0.4.0",
@@ -80,9 +80,9 @@
     "aarch64": "1a15472cd2a41fe2f9bcccca3070ddf9ab9d1dc8bea9cae9c61e464e8bfc9f2d"
   },
   "timetable": {
-    "version": "0.6.0",
-    "x86_64": "404d699784d645d352d1049d495105a91e4a3cb0af4c8df375c92a039bb5f6e8",
-    "aarch64": "818369c3c5899b65448d92ee067bbf1ab874f71230426d613e49e6f8ff6845a6"
+    "version": "0.6.1",
+    "x86_64": "553fbbb37db3f9b2a2493c71816748521eb781dd323b7cc74002272a17b3139e",
+    "aarch64": "b73a8348abbae6349aca331210e30011d6b760ec90de048c5d3a5544a47553ba"
   },
   "waybill": {
     "version": "0.3.0",

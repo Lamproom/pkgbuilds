@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-tannoy-bin
-pkgver=0.6.0
+pkgver=0.6.1
 pkgrel=1
 pkgdesc="Now playing for waybar: every MPRIS player, cover art and a scrub drawer"
 arch=('x86_64' 'aarch64')
@@ -19,8 +19,8 @@ conflicts=('lamproom-tannoy')
 options=('!strip' '!debug')
 source_x86_64=("tannoy-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tannoy-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("tannoy-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/tannoy-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('77c0bbe3184675c226b47f45d69f1d78abe3ffb88d8e90b3727a0b8af1af4a88')
-sha256sums_aarch64=('3414d0668e49aeb54198027ec8300f7f2925d984b63127b825eb9ca9f85c51bb')
+sha256sums_x86_64=('0f3422fd0aa3df5baafd21eb476651e6d254bc63032d1604a45483c01836150a')
+sha256sums_aarch64=('4204819a2ef02c0abdb0b29ed1881f6130c82f23761bd42ec055b64930d08d9a')
 
 package() {
   install -Dm755 tannoy tannoy-board -t "$pkgdir/usr/bin/"

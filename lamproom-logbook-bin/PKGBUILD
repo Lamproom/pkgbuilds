@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-logbook-bin
-pkgver=0.6.0
+pkgver=0.6.1
 pkgrel=1
 pkgdesc="An On Air lamp for waybar: meetings, screen captures, dictation and transcripts"
 arch=('x86_64' 'aarch64')
@@ -30,8 +30,8 @@ conflicts=('lamproom-logbook')
 options=('!strip' '!debug')
 source_x86_64=("logbook-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/logbook-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("logbook-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/logbook-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('3ad8f716b01af3f9a39c92798092938602539a31687bcee051cc6dafdfd5070b')
-sha256sums_aarch64=('1f623e235b4cf698e7a11f1e816c08d342e2d454d06d01ebf92f510a64ff2753')
+sha256sums_x86_64=('c0e03783cb672b2815b91290d0f11c08c5f4eec86ada21897c2a6807e129faed')
+sha256sums_aarch64=('a19e24bfb35fc1399612ffdb8bc1755bbc88dbcf1c233982bb4d217fc73e3b8c')
 
 package() {
   install -Dm755 logbook logbook-board -t "$pkgdir/usr/bin/"
