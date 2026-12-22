@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-switchyard-bin
-pkgver=0.10.0
+pkgver=0.11.0
 pkgrel=1
 pkgdesc="A dispatch board for the scripts you keep writing: builds, launches and deploys"
 arch=('x86_64')
@@ -18,7 +18,7 @@ provides=("lamproom-switchyard=$pkgver")
 conflicts=('lamproom-switchyard')
 options=('!strip' '!debug')
 source_x86_64=("switchyard-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/switchyard-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('c83466043a5e39d306920b1370e0da86ba06f3563053c0bd8c0580b573c66ce9')
+sha256sums_x86_64=('802e877774c8883d9402500901c222400a479897c5bbb9882b3b862426c45ef1')
 
 package() {
   install -Dm755 yard yard-board -t "$pkgdir/usr/bin/"
