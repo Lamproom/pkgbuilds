@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-layover-bin
-pkgver=0.3.0
+pkgver=0.3.1
 pkgrel=1
 pkgdesc="A screensaver for Wayland that looks after your monitor: shader hacks, an idle line and a waybar lamp"
 arch=('x86_64' 'aarch64')
@@ -23,8 +23,8 @@ conflicts=('lamproom-layover')
 options=('!strip' '!debug')
 source_x86_64=("layover-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/layover-x86_64-unknown-linux-gnu.tar.gz")
 source_aarch64=("layover-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/layover-aarch64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('b90a6775c1f6c94dbe42d7d36893dac2467a82a9802fed8f37ef7b1f668f1b54')
-sha256sums_aarch64=('557ee97bb1e1ae6c0cd288a105f9e02ff4722bded1bd7bb638be6a23564dee63')
+sha256sums_x86_64=('5d434b59d2e591ce4c420a854e7affd97e97aa5eca452b1ba7395c2c42ec0436')
+sha256sums_aarch64=('d5bbc150447877d53b757e6f3435df38fba9d722202744af8398275c5bfd0efe')
 
 package() {
   install -Dm755 layover layover-board -t "$pkgdir/usr/bin/"

@@ -30,9 +30,9 @@
     "aarch64": "2b6819bf6486153a5cdcf3d79b171879046cd7be9cd116932e02f661eece09fa"
   },
   "layover": {
-    "version": "0.3.0",
-    "x86_64": "b90a6775c1f6c94dbe42d7d36893dac2467a82a9802fed8f37ef7b1f668f1b54",
-    "aarch64": "557ee97bb1e1ae6c0cd288a105f9e02ff4722bded1bd7bb638be6a23564dee63"
+    "version": "0.3.1",
+    "x86_64": "5d434b59d2e591ce4c420a854e7affd97e97aa5eca452b1ba7395c2c42ec0436",
+    "aarch64": "d5bbc150447877d53b757e6f3435df38fba9d722202744af8398275c5bfd0efe"
   },
   "lineside": {
     "version": "0.4.0",
