@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-waybill-bin
-pkgver=0.4.1
+pkgver=0.4.2
 pkgrel=1
 pkgdesc="A board for Taskwarrior on a desk where agents do the building"
 arch=('x86_64')
@@ -14,7 +14,7 @@ provides=("lamproom-waybill=$pkgver")
 conflicts=('lamproom-waybill')
 options=('!strip' '!debug')
 source_x86_64=("waybill-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/waybill-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('03b5580a268923c3d47d6d353080955af6acebb1e9ea66ad4eb043ded885d37e')
+sha256sums_x86_64=('1357e89f38dfb00b1fc348ffad235576850a69b2341edad4ff5b5675b571822a')
 
 package() {
   install -Dm755 waybill waybill-board -t "$pkgdir/usr/bin/"
