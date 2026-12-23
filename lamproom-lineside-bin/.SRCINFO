@@ -1,6 +1,6 @@
 pkgbase = lamproom-lineside-bin
 	pkgdesc = Screenshots for waybar: a capture overlay, a searchable shelf and the screen-share picker
-	pkgver = 0.4.0
+	pkgver = 0.4.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/lineside
 	arch = x86_64
@@ -15,11 +15,11 @@ pkgbase = lamproom-lineside-bin
 	optdepends = hyprland: the compositor it captures
 	optdepends = xdg-desktop-portal-hyprland: screen sharing, with Lineside as the picker
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-lineside=0.4.0
+	provides = lamproom-lineside=0.4.1
 	conflicts = lamproom-lineside
 	options = !strip
 	options = !debug
-	source_x86_64 = lineside-0.4.0-x86_64.tar.gz::https://github.com/Lamproom/lineside/releases/download/v0.4.0/lineside-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 567078efcafab22ae4d010ef59e4f691094b1451dc2f55f518a97a45e20b2677
+	source_x86_64 = lineside-0.4.1-x86_64.tar.gz::https://github.com/Lamproom/lineside/releases/download/v0.4.1/lineside-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 09e2ca8c121df7d054dcddc77c8000f7b6608a2c8ec4495d6dbf086a745606be
 
 pkgname = lamproom-lineside-bin
