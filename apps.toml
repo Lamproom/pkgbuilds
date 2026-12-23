@@ -55,9 +55,8 @@ optdepends = ["waybar: the bar the lamp lives in"]
 package = ['install -Dm644 plates/* -t "$pkgdir/usr/share/daypress/plates/"']
 
 [depot]
-desc = "The Lamproom suite CLI: parallel doctor, status, live themes and setup"
-bins = ["lamproom"]
-depends_all = ["gcc-libs", "glibc"]
+desc = "The Lamproom suite CLI and theme switcher lamp: parallel doctor, status, live themes and setup"
+bins = ["lamproom", "lamproom-board"]
 optdepends = [
   "lamproom-gantry: live bar host",
   "lamproom-daypress: botanical wallpaper sync",
