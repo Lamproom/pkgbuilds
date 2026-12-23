@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-concourse-bin
-pkgver=0.2.0
+pkgver=0.3.0
 pkgrel=1
 pkgdesc="A launcher for Hyprland: apps, binds, tasks, files, windows and clipboard history in one box"
 arch=('x86_64')
@@ -26,7 +26,7 @@ provides=("lamproom-concourse=$pkgver")
 conflicts=('lamproom-concourse')
 options=('!strip' '!debug')
 source_x86_64=("concourse-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/concourse-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('4e10e2a09294627ee9edfd88a2592c6948ccc21eafbd7a7bc82ce0e426661206')
+sha256sums_x86_64=('c86f4c23ded34639bfdf344ffa7758a2272744d461b584e71056babd1a280f82')
 
 package() {
   install -Dm755 concourse concourse-board -t "$pkgdir/usr/bin/"
