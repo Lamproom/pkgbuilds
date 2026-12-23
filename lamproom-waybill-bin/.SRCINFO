@@ -1,6 +1,6 @@
 pkgbase = lamproom-waybill-bin
 	pkgdesc = A board for Taskwarrior on a desk where agents do the building
-	pkgver = 0.4.2
+	pkgver = 0.5.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/waybill
 	arch = x86_64
@@ -13,11 +13,11 @@ pkgbase = lamproom-waybill-bin
 	depends = task
 	optdepends = qrencode: pair the phone app
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-waybill=0.4.2
+	provides = lamproom-waybill=0.5.0
 	conflicts = lamproom-waybill
 	options = !strip
 	options = !debug
-	source_x86_64 = waybill-0.4.2-x86_64.tar.gz::https://github.com/Lamproom/waybill/releases/download/v0.4.2/waybill-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 1357e89f38dfb00b1fc348ffad235576850a69b2341edad4ff5b5675b571822a
+	source_x86_64 = waybill-0.5.0-x86_64.tar.gz::https://github.com/Lamproom/waybill/releases/download/v0.5.0/waybill-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 181d1f6b131f94cfd707e8b4db82e95a61557d40c709ca0af00bac1032f0a3de
 
 pkgname = lamproom-waybill-bin
