@@ -1,19 +1,22 @@
 pkgbase = lamproom-depot-bin
-	pkgdesc = The Lamproom suite CLI: parallel doctor, status, live themes and setup
-	pkgver = 0.1.0
+	pkgdesc = The Lamproom suite CLI and theme switcher lamp: parallel doctor, status, live themes and setup
+	pkgver = 0.2.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/depot
 	arch = x86_64
 	license = MIT
+	depends = gtk4
+	depends = gtk4-layer-shell
+	depends = glib2
 	depends = gcc-libs
 	depends = glibc
 	optdepends = lamproom-gantry: live bar host
 	optdepends = lamproom-daypress: botanical wallpaper sync
-	provides = lamproom-depot=0.1.0
+	provides = lamproom-depot=0.2.0
 	conflicts = lamproom-depot
 	options = !strip
 	options = !debug
-	source_x86_64 = depot-0.1.0-x86_64.tar.gz::https://github.com/Lamproom/depot/releases/download/v0.1.0/depot-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = d5ecd217a31e0be0b392c3a9e150214fbb5416d1a63ffc25343048f42f1511ee
+	source_x86_64 = depot-0.2.0-x86_64.tar.gz::https://github.com/Lamproom/depot/releases/download/v0.2.0/depot-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = faf9c469e4c9c81c459233ba6eda9169855ca7204ba847d57b2a92d17cbf045a
 
 pkgname = lamproom-depot-bin
