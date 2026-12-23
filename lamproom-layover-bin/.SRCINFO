@@ -1,6 +1,6 @@
 pkgbase = lamproom-layover-bin
 	pkgdesc = A screensaver for Wayland that looks after your monitor: shader hacks, an idle line and a waybar lamp
-	pkgver = 0.3.1
+	pkgver = 0.3.2
 	pkgrel = 1
 	url = https://github.com/Lamproom/layover
 	arch = x86_64
@@ -14,11 +14,11 @@ pkgbase = lamproom-layover-bin
 	depends = libpulse
 	optdepends = hyprlock: the default lock screen
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-layover=0.3.1
+	provides = lamproom-layover=0.3.2
 	conflicts = lamproom-layover
 	options = !strip
 	options = !debug
-	source_x86_64 = layover-0.3.1-x86_64.tar.gz::https://github.com/Lamproom/layover/releases/download/v0.3.1/layover-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 5d434b59d2e591ce4c420a854e7affd97e97aa5eca452b1ba7395c2c42ec0436
+	source_x86_64 = layover-0.3.2-x86_64.tar.gz::https://github.com/Lamproom/layover/releases/download/v0.3.2/layover-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = d6aafe99e85bed23c4718a1d11c0645dcdde6c84639664526c73a6d891159265
 
 pkgname = lamproom-layover-bin
