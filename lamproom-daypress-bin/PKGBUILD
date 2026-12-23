@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-daypress-bin
-pkgver=0.5.0
+pkgver=0.6.0
 pkgrel=1
 pkgdesc="Daily vector botanical wallpapers for Wayland, with a waybar lamp and drawer"
 arch=('x86_64')
@@ -23,7 +23,7 @@ provides=("lamproom-daypress=$pkgver")
 conflicts=('lamproom-daypress')
 options=('!strip' '!debug')
 source_x86_64=("daypress-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/daypress-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums_x86_64=('29f6aa0e95a594414809d7df91e420c3b3722cce24241326617089c03f4621b6')
+sha256sums_x86_64=('705e1a65313a6cc385e8c639b41a5bc9a5db86654d8395e744388ff6479d8db3')
 
 package() {
   install -Dm755 daypress daypress-board -t "$pkgdir/usr/bin/"
