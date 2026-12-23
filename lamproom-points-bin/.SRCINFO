@@ -1,6 +1,6 @@
 pkgbase = lamproom-points-bin
 	pkgdesc = Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up
-	pkgver = 0.3.0
+	pkgver = 0.3.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/points
 	arch = x86_64
@@ -14,11 +14,11 @@ pkgbase = lamproom-points-bin
 	depends = wireplumber
 	optdepends = lamproom-coupler: follow the headset as it connects
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-points=0.3.0
+	provides = lamproom-points=0.3.1
 	conflicts = lamproom-points
 	options = !strip
 	options = !debug
-	source_x86_64 = points-0.3.0-x86_64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.3.0/points-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 0040d2ce9a10a9a054544f0fe79c27bd24d5b970bf11797a3c03a7b29c2377ba
+	source_x86_64 = points-0.3.1-x86_64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.3.1/points-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 39c2320c8c523a552b5f12159b2755a66f671f5ac428254ebc356bdcc62a67f4
 
 pkgname = lamproom-points-bin
