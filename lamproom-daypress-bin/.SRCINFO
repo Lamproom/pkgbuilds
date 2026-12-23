@@ -1,6 +1,6 @@
 pkgbase = lamproom-daypress-bin
 	pkgdesc = Daily vector botanical wallpapers for Wayland, with a waybar lamp and drawer
-	pkgver = 0.6.0
+	pkgver = 0.6.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/daypress
 	arch = x86_64
@@ -14,11 +14,11 @@ pkgbase = lamproom-daypress-bin
 	depends = awww
 	depends = ttf-liberation
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-daypress=0.6.0
+	provides = lamproom-daypress=0.6.1
 	conflicts = lamproom-daypress
 	options = !strip
 	options = !debug
-	source_x86_64 = daypress-0.6.0-x86_64.tar.gz::https://github.com/Lamproom/daypress/releases/download/v0.6.0/daypress-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 705e1a65313a6cc385e8c639b41a5bc9a5db86654d8395e744388ff6479d8db3
+	source_x86_64 = daypress-0.6.1-x86_64.tar.gz::https://github.com/Lamproom/daypress/releases/download/v0.6.1/daypress-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = d4ba43008725d066e1ee16e9f6ae89fa59c64e0bb2020591d0bd713bee211567
 
 pkgname = lamproom-daypress-bin
