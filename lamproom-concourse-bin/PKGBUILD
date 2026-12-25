@@ -3,7 +3,7 @@
 
 pkgname=lamproom-concourse-bin
 pkgver=0.4.1
-pkgrel=1
+pkgrel=2
 pkgdesc="A launcher for Hyprland: apps, binds, tasks, files, windows and clipboard history in one box"
 arch=('x86_64')
 url="https://github.com/Lamproom/concourse"
@@ -25,13 +25,16 @@ optdepends=(
 provides=("lamproom-concourse=$pkgver")
 conflicts=('lamproom-concourse')
 options=('!strip' '!debug')
+source=("lamproom-concourse.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/concourse/mark.svg")
 source_x86_64=("concourse-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/concourse-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('5a35d428eb03b8222f3492e6e70a249db4d25d3a6df3e5eed8ca7a57826a18c1')
 sha256sums_x86_64=('c971a3f8db77cd936138b1aa5b83bfe912e5fd3ddd04aad0eba196a1db638126')
 
 package() {
   install -Dm755 concourse concourse-board -t "$pkgdir/usr/bin/"
   install -Dm644 systemd/concourse.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 "$srcdir/lamproom-concourse.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-concourse.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }

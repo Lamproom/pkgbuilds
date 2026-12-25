@@ -30,6 +30,8 @@ paru -S lamproom              # all eighteen
 paru -S lamproom-tannoy-bin   # or one
 ```
 
+Each package also installs its app's mark from [Lamproom/brand](https://github.com/Lamproom/brand) as the icon `lamproom-<app>` (`/usr/share/icons/hicolor/scalable/apps/`), so launchers and menus can show it.
+
 `paru -Syu` upgrades them with everything else from then on. It shows you what changed in this repo first and asks; a `SkipReview` line under the `Url` turns that off.
 
 Without paru (yay can't read a repo like this one), build a package by hand. `git pull` and build again to upgrade:

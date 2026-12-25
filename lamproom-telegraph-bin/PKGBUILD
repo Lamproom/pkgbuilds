@@ -3,7 +3,7 @@
 
 pkgname=lamproom-telegraph-bin
 pkgver=0.5.2
-pkgrel=1
+pkgrel=2
 pkgdesc="Notifications for waybar: a lamp colored by urgency, popups and 30 days of history"
 arch=('x86_64')
 url="https://github.com/Lamproom/telegraph"
@@ -13,7 +13,9 @@ optdepends=('waybar: the bar the lamp lives in')
 provides=("lamproom-telegraph=$pkgver")
 conflicts=('lamproom-telegraph')
 options=('!strip' '!debug')
+source=("lamproom-telegraph.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/telegraph/mark.svg")
 source_x86_64=("telegraph-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/telegraph-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('daff13945a64b54139bd78ccf484ca95813ef9d01daae634d29f7f5c3955e9e8')
 sha256sums_x86_64=('756dde0f896564ae3b3bd839be3a0e135987684ae28a08989aba1a71b1f26b4a')
 
 package() {
@@ -25,6 +27,7 @@ package() {
   install -Dm644 systemd/telegraph.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
   install -Dm644 dbus/org.freedesktop.Notifications.service "$pkgdir/usr/share/dbus-1/services/io.github.nathanielinman.Telegraph.service"
+  install -Dm644 "$srcdir/lamproom-telegraph.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-telegraph.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }

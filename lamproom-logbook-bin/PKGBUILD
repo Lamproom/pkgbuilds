@@ -3,7 +3,7 @@
 
 pkgname=lamproom-logbook-bin
 pkgver=0.6.2
-pkgrel=1
+pkgrel=2
 pkgdesc="An On Air lamp for waybar: meetings, screen captures, dictation and transcripts"
 arch=('x86_64')
 url="https://github.com/Lamproom/logbook"
@@ -28,11 +28,14 @@ optdepends=(
 provides=("lamproom-logbook=$pkgver")
 conflicts=('lamproom-logbook')
 options=('!strip' '!debug')
+source=("lamproom-logbook.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/logbook/mark.svg")
 source_x86_64=("logbook-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/logbook-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('f6923d18c834fd744dfbed1550cf76930d34e421438444b6b2f5ca9264933113')
 sha256sums_x86_64=('c372f6f89b4ec8c34c500b0f1aea5a8d7f3c31c556fb2fd9f35a5c8dd0849030')
 
 package() {
   install -Dm755 logbook logbook-board -t "$pkgdir/usr/bin/"
+  install -Dm644 "$srcdir/lamproom-logbook.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-logbook.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }

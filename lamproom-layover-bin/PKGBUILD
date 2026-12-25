@@ -3,7 +3,7 @@
 
 pkgname=lamproom-layover-bin
 pkgver=0.3.2
-pkgrel=1
+pkgrel=2
 pkgdesc="A screensaver for Wayland that looks after your monitor: shader hacks, an idle line and a waybar lamp"
 arch=('x86_64')
 url="https://github.com/Lamproom/layover"
@@ -21,13 +21,16 @@ optdepends=('hyprlock: the default lock screen' 'waybar: the bar the lamp lives 
 provides=("lamproom-layover=$pkgver")
 conflicts=('lamproom-layover')
 options=('!strip' '!debug')
+source=("lamproom-layover.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/layover/mark.svg")
 source_x86_64=("layover-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/layover-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('2a237ff15b0d666fc6891a40ec8ac2c7ee9b0490dfd591655fb53f340c257307')
 sha256sums_x86_64=('d6aafe99e85bed23c4718a1d11c0645dcdde6c84639664526c73a6d891159265')
 
 package() {
   install -Dm755 layover layover-board -t "$pkgdir/usr/bin/"
   install -Dm644 systemd/layover.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 "$srcdir/lamproom-layover.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-layover.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }

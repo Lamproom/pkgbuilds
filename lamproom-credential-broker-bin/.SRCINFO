@@ -1,7 +1,7 @@
 pkgbase = lamproom-credential-broker-bin
 	pkgdesc = Local secret store for AI agents: agents run commands with secrets without seeing them
 	pkgver = 2.13.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Lamproom/credential-broker
 	arch = x86_64
 	license = MIT
@@ -20,6 +20,8 @@ pkgbase = lamproom-credential-broker-bin
 	conflicts = lamproom-credential-broker
 	options = !strip
 	options = !debug
+	source = lamproom-credential-broker.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/credential-broker/mark.svg
+	sha256sums = e1a9285f6909e3ae9f8e0e5cea78735528735dd7c30a038fca03f031fc0276c1
 	source_x86_64 = credential-broker-2.13.1-x86_64.tar.gz::https://github.com/Lamproom/credential-broker/releases/download/v2.13.1/broker_2.13.1_linux_amd64.tar.gz
 	sha256sums_x86_64 = 77fa2809909ee24b0b03ecfe2d564e2ef52808d0031c4c03c16d253356dd2912
 

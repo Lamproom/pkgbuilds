@@ -1,7 +1,7 @@
 pkgbase = lamproom-points-bin
 	pkgdesc = Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up
 	pkgver = 0.3.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Lamproom/points
 	arch = x86_64
 	license = MIT
@@ -18,6 +18,8 @@ pkgbase = lamproom-points-bin
 	conflicts = lamproom-points
 	options = !strip
 	options = !debug
+	source = lamproom-points.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/points/mark.svg
+	sha256sums = 9457a733d3ca0698e239217b253e69819717966247df873c1769f35887892d17
 	source_x86_64 = points-0.3.1-x86_64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.3.1/points-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = 39c2320c8c523a552b5f12159b2755a66f671f5ac428254ebc356bdcc62a67f4
 

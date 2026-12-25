@@ -14,6 +14,9 @@ The README is the tour. `update.py` writes every `lamproom*/` folder; change
   `[meta] version`, then `./update.py <app>`.
 - **A tarball that gains a file** (a man page, a unit) needs its `layout` or
   `package` line here.
+- **Icons** come from Lamproom/brand at the commit in `[brand]`; `icons.json`
+  holds their checksums. A new commit there needs `./update.py --render` (it
+  fetches the marks) and a `pkgrel` bump for apps whose version didn't move.
 - An error that a release's files changed means someone replaced an asset
   under a published tag. Find out why before accepting it.
 - `tools/build.sh` builds every package in parallel in seconds. `--install`

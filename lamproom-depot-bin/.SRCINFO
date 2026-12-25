@@ -1,7 +1,7 @@
 pkgbase = lamproom-depot-bin
 	pkgdesc = The Lamproom suite CLI and theme switcher lamp: parallel doctor, status, live themes and setup
 	pkgver = 0.3.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Lamproom/depot
 	arch = x86_64
 	license = MIT
@@ -16,6 +16,8 @@ pkgbase = lamproom-depot-bin
 	conflicts = lamproom-depot
 	options = !strip
 	options = !debug
+	source = lamproom-depot.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/depot/mark.svg
+	sha256sums = 5c0fc790fd383b599f9495303139d2ed4a760ff5adf5e6f204377364f367a736
 	source_x86_64 = depot-0.3.0-x86_64.tar.gz::https://github.com/Lamproom/depot/releases/download/v0.3.0/depot-x86_64-unknown-linux-gnu.tar.gz
 	sha256sums_x86_64 = 010e3bf7bc01e80a45bc1575293883be73ebf3fe3ed784e2052b4d625004ab91
 

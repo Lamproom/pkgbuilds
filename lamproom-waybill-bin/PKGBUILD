@@ -3,7 +3,7 @@
 
 pkgname=lamproom-waybill-bin
 pkgver=0.5.0
-pkgrel=1
+pkgrel=2
 pkgdesc="A board for Taskwarrior on a desk where agents do the building"
 arch=('x86_64')
 url="https://github.com/Lamproom/waybill"
@@ -13,7 +13,9 @@ optdepends=('qrencode: pair the phone app' 'waybar: the bar the lamp lives in')
 provides=("lamproom-waybill=$pkgver")
 conflicts=('lamproom-waybill')
 options=('!strip' '!debug')
+source=("lamproom-waybill.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/waybill/mark.svg")
 source_x86_64=("waybill-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/waybill-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('62f6d613b5bb39d48fedce72a1fb8401f9dd3e89369ef7b6f2bca9f527300030')
 sha256sums_x86_64=('181d1f6b131f94cfd707e8b4db82e95a61557d40c709ca0af00bac1032f0a3de')
 
 package() {
@@ -22,6 +24,7 @@ package() {
   install -Dm644 waybill-serve.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 io.github.nathanielinman.Waybill.desktop -t "$pkgdir/usr/share/applications/"
   install -Dm644 config.toml -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 "$srcdir/lamproom-waybill.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-waybill.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }

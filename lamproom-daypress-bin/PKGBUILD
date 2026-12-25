@@ -3,7 +3,7 @@
 
 pkgname=lamproom-daypress-bin
 pkgver=0.6.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Daily vector botanical wallpapers for Wayland, with a waybar lamp and drawer"
 arch=('x86_64')
 url="https://github.com/Lamproom/daypress"
@@ -22,12 +22,15 @@ optdepends=('waybar: the bar the lamp lives in')
 provides=("lamproom-daypress=$pkgver")
 conflicts=('lamproom-daypress')
 options=('!strip' '!debug')
+source=("lamproom-daypress.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/daypress/mark.svg")
 source_x86_64=("daypress-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/daypress-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('17e5fbbc0cf9aae99b899997957b0fe4a9b27648d160d2e72aec9cb70c6d3edd')
 sha256sums_x86_64=('d4ba43008725d066e1ee16e9f6ae89fa59c64e0bb2020591d0bd713bee211567')
 
 package() {
   install -Dm755 daypress daypress-board -t "$pkgdir/usr/bin/"
   install -Dm644 plates/* -t "$pkgdir/usr/share/daypress/plates/"
+  install -Dm644 "$srcdir/lamproom-daypress.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-daypress.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }

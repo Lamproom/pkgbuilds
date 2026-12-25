@@ -3,7 +3,7 @@
 
 pkgname=lamproom-tablet-bin
 pkgver=0.3.2
-pkgrel=1
+pkgrel=2
 pkgdesc="A VPN lamp for waybar around openvpn3: a drawer, stale-tunnel checks and a doctor"
 arch=('x86_64')
 url="https://github.com/Lamproom/tablet"
@@ -13,7 +13,9 @@ optdepends=('openvpn3: the VPN client it drives' 'waybar: the bar the lamp lives
 provides=("lamproom-tablet=$pkgver")
 conflicts=('lamproom-tablet')
 options=('!strip' '!debug')
+source=("lamproom-tablet.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/tablet/mark.svg")
 source_x86_64=("tablet-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tablet-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('63f470ce7b65725550f9c4b681f6bb61f5bd6e8e574ae5035f16021a31643b0f')
 sha256sums_x86_64=('9dad6d908faeda4d22d90cffb3a4f2b889f4f38f0f225f679f46584b583e9487')
 
 package() {
@@ -25,6 +27,7 @@ package() {
   install -Dm644 systemd/tablet.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
   install -Dm644 polkit/50-tablet.rules -t "$pkgdir/usr/share/doc/$pkgname/polkit/"
+  install -Dm644 "$srcdir/lamproom-tablet.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-tablet.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }

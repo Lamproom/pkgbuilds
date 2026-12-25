@@ -3,7 +3,7 @@
 
 pkgname=lamproom-points-bin
 pkgver=0.3.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up"
 arch=('x86_64')
 url="https://github.com/Lamproom/points"
@@ -16,7 +16,9 @@ optdepends=(
 provides=("lamproom-points=$pkgver")
 conflicts=('lamproom-points')
 options=('!strip' '!debug')
+source=("lamproom-points.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/points/mark.svg")
 source_x86_64=("points-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/points-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('9457a733d3ca0698e239217b253e69819717966247df873c1769f35887892d17')
 sha256sums_x86_64=('39c2320c8c523a552b5f12159b2755a66f671f5ac428254ebc356bdcc62a67f4')
 
 package() {
@@ -27,6 +29,7 @@ package() {
   install -Dm644 completions/points.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
   install -Dm644 systemd/points.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 "$srcdir/lamproom-points.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-points.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
 }

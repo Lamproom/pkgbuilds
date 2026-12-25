@@ -7,10 +7,13 @@
     update.py --check    exit 1 when the packages differ from the recipe
 
 versions.json holds the version and checksums each package is at. The
-checksums are the release's own SHA256SUMS. GH_TOKEN or GITHUB_TOKEN, when
-set, raises GitHub's rate limit.
+checksums are the release's own SHA256SUMS. icons.json holds the checksum of
+each app's mark at the brand commit apps.toml names; a new commit there
+fetches them again. GH_TOKEN or GITHUB_TOKEN, when set, raises GitHub's rate
+limit.
 """
 
+import hashlib
 import json
 import os
 import re
@@ -24,6 +27,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 ORG = "https://github.com/Lamproom"
 VERSIONS = ROOT / "versions.json"
+ICONS = ROOT / "icons.json"
+BRAND = "https://raw.githubusercontent.com/Lamproom/brand/{commit}/marks/{app}/mark.svg"
 ASSETS = {
     "x86_64": "{app}-x86_64-unknown-linux-gnu.tar.gz",
 }
@@ -63,6 +68,19 @@ def latest(app: str, recipe: dict) -> dict:
     return out
 
 
+def icon_sums(apps: list[str], commit: str, fetch: bool) -> dict[str, str]:
+    """Each app's mark's checksum at the brand commit, fetched when icons.json
+    is for another commit or lacks the app and `fetch` allows it."""
+    have = json.loads(ICONS.read_text()) if ICONS.exists() else {}
+    sums = have.get("sums", {}) if have.get("commit") == commit else {}
+    missing = [a for a in apps if a not in sums]
+    if missing and not fetch:
+        raise ValueError(f"icons.json has no mark for {', '.join(missing)} at {commit}; run ./update.py --render")
+    with ThreadPoolExecutor(8) as pool:
+        got = dict(zip(missing, pool.map(lambda a: hashlib.sha256(get(BRAND.format(commit=commit, app=a))).hexdigest(), missing)))
+    return {a: (sums | got)[a] for a in sorted(apps)}
+
+
 def release_number(recipe: dict, version: str) -> str:
     at, _, n = recipe.get("pkgrel", "").rpartition("-")
     return n if at == version else "1"
@@ -94,6 +112,8 @@ def package_lines(app: str, recipe: dict) -> list[str]:
     if "examples" in layout:
         out.append('install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"')
     out += recipe.get("package", [])
+    # The mark, so launchers and the bar find `lamproom-<app>` in the theme.
+    out.append(f'install -Dm644 "$srcdir/lamproom-{app}.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-{app}.svg"')
     out += [
         'install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"',
         'install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"',
@@ -101,7 +121,7 @@ def package_lines(app: str, recipe: dict) -> list[str]:
     return out
 
 
-def render_app(app: str, recipe: dict, at: dict, common: list[str]) -> dict[str, str]:
+def render_app(app: str, recipe: dict, at: dict, common: list[str], brand: str, icon: str) -> dict[str, str]:
     name, version = f"lamproom-{app}-bin", at["version"]
     rel = release_number(recipe, version)
     url = f"{ORG}/{app}"
@@ -127,7 +147,10 @@ options=('!strip' '!debug')
     info += [f"{TAB}optdepends = {d}" for d in optdepends]
     info += [f"{TAB}provides = {provided}={version}", f"{TAB}conflicts = {provided}",
              f"{TAB}options = !strip", f"{TAB}options = !debug"]
-    sums = ""
+    mark = f"lamproom-{app}.svg::" + BRAND.format(commit=brand, app=app)
+    build += f'source=("{mark}")\n'
+    sums = f"sha256sums=('{icon}')\n"
+    info += [f"{TAB}source = {mark}", f"{TAB}sha256sums = {icon}"]
     for arch in ASSETS:
         # The asset's name is the same in every release, so the download
         # carries the version or makepkg would reuse the last one's.
@@ -166,7 +189,7 @@ license=('MIT')
 
 def main(args: list[str]) -> int:
     recipes = tomllib.loads((ROOT / "apps.toml").read_text(encoding="utf-8"))
-    common, meta = recipes.pop("common"), recipes.pop("meta")
+    common, meta, brand = recipes.pop("common"), recipes.pop("meta"), recipes.pop("brand")["commit"]
     flags, names = {a for a in args if a.startswith("-")}, [a for a in args if not a.startswith("-")]
     if flags - {"--render", "--check"} or (flags and names) or set(names) - set(recipes):
         print(__doc__, file=sys.stderr)
@@ -197,12 +220,18 @@ def main(args: list[str]) -> int:
         if failed and set(recipes) - set(versions):
             return 1
 
-    files = {"versions.json": json.dumps(
+    try:
+        icons = icon_sums(list(recipes), brand, "--check" not in flags)
+    except (OSError, ValueError) as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 1
+    files = {"icons.json": json.dumps({"commit": brand, "sums": icons}, indent=2) + "\n"}
+    files["versions.json"] = json.dumps(
         {a: {k: versions[a][k] for k in ("version", *ASSETS)} for a in sorted(recipes)},
         indent=2,
-    ) + "\n"}
+    ) + "\n"
     for app in recipes:
-        files |= render_app(app, recipes[app], versions[app], common)
+        files |= render_app(app, recipes[app], versions[app], common, brand, icons[app])
     files |= render_meta(meta, list(recipes))
     stale = sorted({p.parent.name for p in ROOT.glob("lamproom*/PKGBUILD")} - {f.split("/")[0] for f in files})
 
