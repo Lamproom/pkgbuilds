@@ -20,8 +20,8 @@
     "x86_64": "010e3bf7bc01e80a45bc1575293883be73ebf3fe3ed784e2052b4d625004ab91"
   },
   "gantry": {
-    "version": "0.5.1",
-    "x86_64": "c1734a11baafd4c9f2a3dd47019b0200192c9455fa30bb9af5ee56d14210c20d"
+    "version": "0.5.2",
+    "x86_64": "43e7a7e79072a0ceccd9a5b7c3ac1cd85a81383e445b8b48343728fc4417f585"
   },
   "layover": {
     "version": "0.3.2",
@@ -52,8 +52,8 @@
     "x86_64": "9dad6d908faeda4d22d90cffb3a4f2b889f4f38f0f225f679f46584b583e9487"
   },
   "tannoy": {
-    "version": "0.6.2",
-    "x86_64": "7e21517cda4ba06bf7c0a73b1852482e26296b70bbbbe95f96929f9e4ad8ab30"
+    "version": "0.7.0",
+    "x86_64": "f577e2768c693e9914cb64bc122598afb4f6a5c4086cd01b6d392071d9edfb04"
   },
   "telegraph": {
     "version": "0.5.2",
@@ -64,8 +64,8 @@
     "x86_64": "9c078dc25afc5d9351d4abd5328a961be4aeee90df7f151b4b4dbe99769bb19b"
   },
   "timetable": {
-    "version": "0.6.2",
-    "x86_64": "81b43e9c3632d2a6e087dd082bf8e2eb984a3cf4732de1777f986077e1370ee9"
+    "version": "0.7.0",
+    "x86_64": "362a1bcae1673b4573e0cc9bb6d23cfc0c8cb28371dc04cfba1e41ea1f90c135"
   },
   "waybill": {
     "version": "0.5.0",

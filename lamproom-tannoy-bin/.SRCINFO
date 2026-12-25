@@ -1,7 +1,7 @@
 pkgbase = lamproom-tannoy-bin
 	pkgdesc = Now playing for waybar: every MPRIS player, cover art and a scrub drawer
-	pkgver = 0.6.2
-	pkgrel = 2
+	pkgver = 0.7.0
+	pkgrel = 1
 	url = https://github.com/Lamproom/tannoy
 	arch = x86_64
 	license = MIT
@@ -13,13 +13,13 @@ pkgbase = lamproom-tannoy-bin
 	optdepends = hyprland: open the drawer from the clicked icon and hide titles while sharing the screen
 	optdepends = wireplumber: show the output device in the drawer (wpctl)
 	optdepends = waybar: the bar the modules are made for
-	provides = lamproom-tannoy=0.6.2
+	provides = lamproom-tannoy=0.7.0
 	conflicts = lamproom-tannoy
 	options = !strip
 	options = !debug
 	source = lamproom-tannoy.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/tannoy/mark.svg
 	sha256sums = 8455086dfab768b1ccff7c57b3faa11188bdd22984cc59a0b4b9b1ac1901f0f3
-	source_x86_64 = tannoy-0.6.2-x86_64.tar.gz::https://github.com/Lamproom/tannoy/releases/download/v0.6.2/tannoy-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 7e21517cda4ba06bf7c0a73b1852482e26296b70bbbbe95f96929f9e4ad8ab30
+	source_x86_64 = tannoy-0.7.0-x86_64.tar.gz::https://github.com/Lamproom/tannoy/releases/download/v0.7.0/tannoy-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = f577e2768c693e9914cb64bc122598afb4f6a5c4086cd01b6d392071d9edfb04
 
 pkgname = lamproom-tannoy-bin
