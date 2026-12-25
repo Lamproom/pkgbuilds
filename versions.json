@@ -36,8 +36,8 @@
     "x86_64": "c372f6f89b4ec8c34c500b0f1aea5a8d7f3c31c556fb2fd9f35a5c8dd0849030"
   },
   "points": {
-    "version": "0.3.1",
-    "x86_64": "39c2320c8c523a552b5f12159b2755a66f671f5ac428254ebc356bdcc62a67f4"
+    "version": "0.4.0",
+    "x86_64": "1a0a273bfab67dc5f6bed05f737ca8c58d403c3744b8e7e3021da1d4854f9467"
   },
   "roundhouse": {
     "version": "0.10.1",
@@ -48,8 +48,8 @@
     "x86_64": "3b51707d875d323060b46843a6ab00e5b4504ab9715b9b14114f8eaa3f0131e7"
   },
   "tablet": {
-    "version": "0.3.2",
-    "x86_64": "9dad6d908faeda4d22d90cffb3a4f2b889f4f38f0f225f679f46584b583e9487"
+    "version": "0.4.0",
+    "x86_64": "6c94d3d8e7c746c86c2b659a3d575d3cad0e3cfd387ed93aacbad5db136f8126"
   },
   "tannoy": {
     "version": "0.7.0",
