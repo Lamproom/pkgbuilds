@@ -8,8 +8,8 @@
     "x86_64": "48c7d7dd3e4fb693db378e66394082d6cfd5469b27ee810aa5bab429da9e5703"
   },
   "credential-broker": {
-    "version": "2.13.1",
-    "x86_64": "77fa2809909ee24b0b03ecfe2d564e2ef52808d0031c4c03c16d253356dd2912"
+    "version": "2.13.2",
+    "x86_64": "3418bec007a9acdb93ac74d26299f3b50ae8f1dd08aa8aacf17036d6814c23f2"
   },
   "daypress": {
     "version": "0.6.1",
@@ -24,8 +24,8 @@
     "x86_64": "43e7a7e79072a0ceccd9a5b7c3ac1cd85a81383e445b8b48343728fc4417f585"
   },
   "layover": {
-    "version": "0.3.2",
-    "x86_64": "d6aafe99e85bed23c4718a1d11c0645dcdde6c84639664526c73a6d891159265"
+    "version": "0.4.0",
+    "x86_64": "08b22f277ac4aa4826c171cb1a4c5910be251773ad2b5e34c5a89b85522a2428"
   },
   "lineside": {
     "version": "0.5.0",
