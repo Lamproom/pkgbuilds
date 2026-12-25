@@ -2,8 +2,8 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-lineside-bin
-pkgver=0.4.1
-pkgrel=2
+pkgver=0.5.0
+pkgrel=1
 pkgdesc="Screenshots for waybar: a capture overlay, a searchable shelf and the screen-share picker"
 arch=('x86_64')
 url="https://github.com/Lamproom/lineside"
@@ -22,7 +22,7 @@ options=('!strip' '!debug')
 source=("lamproom-lineside.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/lineside/mark.svg")
 source_x86_64=("lineside-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/lineside-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('370aaa52ba851ec8cb573f26fc367acd9b785e0f0d88c3f1e13c05bc9d5ca9bc')
-sha256sums_x86_64=('09e2ca8c121df7d054dcddc77c8000f7b6608a2c8ec4495d6dbf086a745606be')
+sha256sums_x86_64=('4cd48e1d4e665a3226aad2f0431cb551d8928bf32a1c1e6960573ca567394675')
 
 package() {
   install -Dm755 lineside lineside-board -t "$pkgdir/usr/bin/"
