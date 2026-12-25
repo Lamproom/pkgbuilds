@@ -15,6 +15,8 @@ pkgbase = lamproom-lineside-bin
 	optdepends = hyprland: the compositor it captures
 	optdepends = xdg-desktop-portal-hyprland: screen sharing, with Lineside as the picker
 	optdepends = waybar: the bar the lamp lives in
+	optdepends = tesseract: lineside text, and search by the words in shots
+	optdepends = tesseract-data-eng: English for tesseract
 	provides = lamproom-lineside=0.4.1
 	conflicts = lamproom-lineside
 	options = !strip
