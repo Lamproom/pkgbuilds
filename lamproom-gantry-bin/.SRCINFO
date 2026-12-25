@@ -1,7 +1,7 @@
 pkgbase = lamproom-gantry-bin
 	pkgdesc = One native GTK4 layer-shell bar built for every Lamproom lamp
-	pkgver = 0.5.1
-	pkgrel = 2
+	pkgver = 0.5.2
+	pkgrel = 1
 	url = https://github.com/Lamproom/gantry
 	arch = x86_64
 	license = MIT
@@ -13,13 +13,13 @@ pkgbase = lamproom-gantry-bin
 	optdepends = hyprland: direct .socket2.sock workspace IPC and focus handoff
 	optdepends = sway: i3-ipc workspace backend
 	optdepends = niri: EventStream workspace backend
-	provides = lamproom-gantry=0.5.1
+	provides = lamproom-gantry=0.5.2
 	conflicts = lamproom-gantry
 	options = !strip
 	options = !debug
 	source = lamproom-gantry.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/gantry/mark.svg
 	sha256sums = 5d2efa8b94b13a07f0b61486e5bc5818cd4865aa5c0bd4713fdec37919836f9c
-	source_x86_64 = gantry-0.5.1-x86_64.tar.gz::https://github.com/Lamproom/gantry/releases/download/v0.5.1/gantry-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = c1734a11baafd4c9f2a3dd47019b0200192c9455fa30bb9af5ee56d14210c20d
+	source_x86_64 = gantry-0.5.2-x86_64.tar.gz::https://github.com/Lamproom/gantry/releases/download/v0.5.2/gantry-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 43e7a7e79072a0ceccd9a5b7c3ac1cd85a81383e445b8b48343728fc4417f585
 
 pkgname = lamproom-gantry-bin
