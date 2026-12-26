@@ -4,8 +4,8 @@
     "x86_64": "a2b760ed4a2ed407e3c35686357db591d096e091e0217d658d1c195c88e1bb83"
   },
   "coupler": {
-    "version": "0.4.1",
-    "x86_64": "82716caf85d6ab5391677b8c6dd69995956ea9ab7353faa409834249079e03c9"
+    "version": "0.4.2",
+    "x86_64": "6c28d509b519e7d79497b3af3d03c27fcf74229e39dd6fef3d87f5a7996b057c"
   },
   "credential-broker": {
     "version": "2.13.4",
