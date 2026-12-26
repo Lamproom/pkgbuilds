@@ -68,7 +68,7 @@
     "x86_64": "362a1bcae1673b4573e0cc9bb6d23cfc0c8cb28371dc04cfba1e41ea1f90c135"
   },
   "waybill": {
-    "version": "0.5.0",
-    "x86_64": "181d1f6b131f94cfd707e8b4db82e95a61557d40c709ca0af00bac1032f0a3de"
+    "version": "0.6.0",
+    "x86_64": "97c6559c2dd1c4574afc1b9e6f73f3cb1ac374bcf9cfc9d7cedf16535e7f6b1f"
   }
 }
