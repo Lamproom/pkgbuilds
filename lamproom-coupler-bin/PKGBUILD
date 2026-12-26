@@ -2,8 +2,8 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-coupler-bin
-pkgver=0.3.1
-pkgrel=2
+pkgver=0.4.1
+pkgrel=1
 pkgdesc="Devices for waybar: the battery that runs out first, Bluetooth and key lights"
 arch=('x86_64')
 url="https://github.com/Lamproom/coupler"
@@ -16,7 +16,7 @@ options=('!strip' '!debug')
 source=("lamproom-coupler.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/coupler/mark.svg")
 source_x86_64=("coupler-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/coupler-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('5fee67990bbc7ceec9dde47ff07b95696d8393a575613cbf41d3d5971abb0960')
-sha256sums_x86_64=('48c7d7dd3e4fb693db378e66394082d6cfd5469b27ee810aa5bab429da9e5703')
+sha256sums_x86_64=('82716caf85d6ab5391677b8c6dd69995956ea9ab7353faa409834249079e03c9')
 
 package() {
   install -Dm755 coupler coupler-board -t "$pkgdir/usr/bin/"
