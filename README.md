@@ -11,7 +11,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b48ead" alt="MIT license"></a>
 </p>
 
-Arch packages for every [Lamproom](https://github.com/Lamproom) app. New AUR accounts are closed, so for now they live here, and [paru](https://github.com/Morganamilo/paru) installs and upgrades from this repo the way it does from the AUR. When signups open, these same folders go to the AUR.
+Arch packages for every [Lamproom](https://github.com/Lamproom) app. [paru](https://github.com/Morganamilo/paru) reads this repo directly and installs and upgrades every package from it alongside the rest of your system.
 
 ## Install
 

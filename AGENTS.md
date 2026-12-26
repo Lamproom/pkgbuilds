@@ -21,8 +21,9 @@ The README is the tour. `update.py` writes every `lamproom*/` folder; change
   under a published tag. Find out why before accepting it.
 - `tools/build.sh` builds every package in parallel in seconds. `--install`
   also installs them with pacman: for CI's container, not a desktop.
-- The package names are the ones the AUR will get. The AUR has an unrelated
-  `switchyard`, so nothing here provides a name without the `lamproom-` prefix.
+- Every package keeps the `lamproom-` prefix (the AUR has an unrelated
+  `switchyard`, and other plain names collide too), so nothing here provides a
+  name without the `lamproom-` prefix.
 - Turn the hook on once per clone: `git config core.hooksPath .githooks`.
 
 Commits are conventional. Workflow commits are authored by whoever started the
