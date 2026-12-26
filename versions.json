@@ -4,8 +4,8 @@
     "x86_64": "e8cddd299d259aa77f4e18285651b5cad5ce3948c787b66a539721951aaacdf2"
   },
   "coupler": {
-    "version": "0.3.1",
-    "x86_64": "48c7d7dd3e4fb693db378e66394082d6cfd5469b27ee810aa5bab429da9e5703"
+    "version": "0.4.1",
+    "x86_64": "82716caf85d6ab5391677b8c6dd69995956ea9ab7353faa409834249079e03c9"
   },
   "credential-broker": {
     "version": "2.13.2",
@@ -44,8 +44,8 @@
     "x86_64": "62aa3b57a31037cd7ab4a464ed32e834f52bdd61c1ea8763169d478746c2977c"
   },
   "switchyard": {
-    "version": "0.11.2",
-    "x86_64": "3b51707d875d323060b46843a6ab00e5b4504ab9715b9b14114f8eaa3f0131e7"
+    "version": "0.12.0",
+    "x86_64": "cd32966c26342ca92db86483a1d750542b6fd8bba7e2797ceb77597d07cb9192"
   },
   "tablet": {
     "version": "0.4.0",
