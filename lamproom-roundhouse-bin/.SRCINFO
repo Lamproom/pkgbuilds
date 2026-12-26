@@ -1,6 +1,6 @@
 pkgbase = lamproom-roundhouse-bin
 	pkgdesc = One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and the build queue
-	pkgver = 0.11.2
+	pkgver = 0.11.3
 	pkgrel = 1
 	url = https://github.com/Lamproom/roundhouse
 	arch = x86_64
@@ -15,13 +15,13 @@ pkgbase = lamproom-roundhouse-bin
 	optdepends = pipewire: quantum, DSP load and dropouts on the Machine tab
 	optdepends = pacman-contrib: pending updates on the Updates tab
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-roundhouse=0.11.2
+	provides = lamproom-roundhouse=0.11.3
 	conflicts = lamproom-roundhouse
 	options = !strip
 	options = !debug
 	source = lamproom-roundhouse.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/roundhouse/mark.svg
 	sha256sums = 983f64aae2584b33fc47e1281a507da63776d59a933f2abf66b1231e16a1fff6
-	source_x86_64 = roundhouse-0.11.2-x86_64.tar.gz::https://github.com/Lamproom/roundhouse/releases/download/v0.11.2/roundhouse-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = af0ad162420f8d23d6f44fd40534fbbb08b460f033e8a6c3d57598d6d5944cfb
+	source_x86_64 = roundhouse-0.11.3-x86_64.tar.gz::https://github.com/Lamproom/roundhouse/releases/download/v0.11.3/roundhouse-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 3c51142263a85c73b66965b292832e56f12cc51a64208df193af93551d90e340
 
 pkgname = lamproom-roundhouse-bin
