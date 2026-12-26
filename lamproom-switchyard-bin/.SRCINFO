@@ -1,6 +1,6 @@
 pkgbase = lamproom-switchyard-bin
 	pkgdesc = A dispatch board for the scripts you keep writing: builds, launches and deploys
-	pkgver = 0.13.1
+	pkgver = 0.13.2
 	pkgrel = 1
 	url = https://github.com/Lamproom/switchyard
 	arch = x86_64
@@ -13,13 +13,13 @@ pkgbase = lamproom-switchyard-bin
 	optdepends = libnotify: failure notifications
 	optdepends = git: repo badges on the board
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-switchyard=0.13.1
+	provides = lamproom-switchyard=0.13.2
 	conflicts = lamproom-switchyard
 	options = !strip
 	options = !debug
 	source = lamproom-switchyard.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/switchyard/mark.svg
 	sha256sums = 8be8462436ab1c3bcee22e2f129a1524676fae075a05f730f613798c31dfea98
-	source_x86_64 = switchyard-0.13.1-x86_64.tar.gz::https://github.com/Lamproom/switchyard/releases/download/v0.13.1/switchyard-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 65bbabc353b893f41161893565847a4514c5883c8892adbe2ca5177e45330d31
+	source_x86_64 = switchyard-0.13.2-x86_64.tar.gz::https://github.com/Lamproom/switchyard/releases/download/v0.13.2/switchyard-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = ebd3c464addff993e4e1fd9fd1cec1a84ada9ac17b75e35ea2235161f953a4e0
 
 pkgname = lamproom-switchyard-bin
