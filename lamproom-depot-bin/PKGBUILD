@@ -2,8 +2,8 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-depot-bin
-pkgver=0.3.0
-pkgrel=2
+pkgver=0.3.1
+pkgrel=1
 pkgdesc="The Lamproom suite CLI and theme switcher lamp: parallel doctor, status, live themes and setup"
 arch=('x86_64')
 url="https://github.com/Lamproom/depot"
@@ -16,7 +16,7 @@ options=('!strip' '!debug')
 source=("lamproom-depot.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/depot/mark.svg")
 source_x86_64=("depot-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/depot-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('5c0fc790fd383b599f9495303139d2ed4a760ff5adf5e6f204377364f367a736')
-sha256sums_x86_64=('010e3bf7bc01e80a45bc1575293883be73ebf3fe3ed784e2052b4d625004ab91')
+sha256sums_x86_64=('ed64e79704550277edad3c32307dd30b5d0ae55e249f2791289ca249406b26bf')
 
 package() {
   install -Dm755 lamproom lamproom-board -t "$pkgdir/usr/bin/"
