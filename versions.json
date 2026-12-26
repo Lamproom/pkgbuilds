@@ -44,8 +44,8 @@
     "x86_64": "3c51142263a85c73b66965b292832e56f12cc51a64208df193af93551d90e340"
   },
   "switchyard": {
-    "version": "0.13.4",
-    "x86_64": "6b0c6e805c813ff61cd5ea4b8d348dcf78c6e156fa3b729b5e74142c357a1449"
+    "version": "0.14.0",
+    "x86_64": "f5113df5675d428c6aaeec8c7266a7074b5594a5601ba16583868d203ceaaf7d"
   },
   "tablet": {
     "version": "0.4.1",
