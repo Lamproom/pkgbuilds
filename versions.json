@@ -24,8 +24,8 @@
     "x86_64": "e99cdafd8478bcaf6c287bff947f58c08246557c37b93d5f29a677f8f777a2a9"
   },
   "layover": {
-    "version": "0.6.1",
-    "x86_64": "7cbc19e2d2dfbbeafb2b64f27e4cbb46879eb9a0274630124489c42878aa7034"
+    "version": "0.6.2",
+    "x86_64": "1dd51bae1973283c0fc035c70a1ac54aa743ac8eb9be1c77ea59a3843bc140ca"
   },
   "lineside": {
     "version": "0.6.1",
