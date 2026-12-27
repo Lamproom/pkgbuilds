@@ -1,6 +1,6 @@
 pkgbase = lamproom-concourse-bin
 	pkgdesc = A launcher for Hyprland: apps, binds, tasks, files, windows and clipboard history in one box
-	pkgver = 0.5.1
+	pkgver = 0.5.2
 	pkgrel = 1
 	url = https://github.com/Lamproom/concourse
 	arch = x86_64
@@ -15,13 +15,13 @@ pkgbase = lamproom-concourse-bin
 	depends = fd
 	optdepends = hyprland: the binds, the windows and the power screen
 	optdepends = waybar: the clipboard lamp
-	provides = lamproom-concourse=0.5.1
+	provides = lamproom-concourse=0.5.2
 	conflicts = lamproom-concourse
 	options = !strip
 	options = !debug
 	source = lamproom-concourse.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/concourse/mark.svg
 	sha256sums = 5a35d428eb03b8222f3492e6e70a249db4d25d3a6df3e5eed8ca7a57826a18c1
-	source_x86_64 = concourse-0.5.1-x86_64.tar.gz::https://github.com/Lamproom/concourse/releases/download/v0.5.1/concourse-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = a2b760ed4a2ed407e3c35686357db591d096e091e0217d658d1c195c88e1bb83
+	source_x86_64 = concourse-0.5.2-x86_64.tar.gz::https://github.com/Lamproom/concourse/releases/download/v0.5.2/concourse-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 57286a2e472152a430618a22ca4c34cce7a2a1c5ad048f2c0bd4d6911da101e2
 
 pkgname = lamproom-concourse-bin
