@@ -36,8 +36,8 @@
     "x86_64": "fcd6bb93216ef109ca05278932463ffac85a1f6f8cf4c030496d83a5043fb7bd"
   },
   "points": {
-    "version": "0.4.4",
-    "x86_64": "02f2a023d0fa0ce0c51d232e5a8bded4c16c68d0ebe482f7754ed68157e818aa"
+    "version": "0.4.5",
+    "x86_64": "06f0edebea8e2694bd34af902a8ebd58dc53af5400eb4123fd4de9e02a151753"
   },
   "roundhouse": {
     "version": "0.11.5",
