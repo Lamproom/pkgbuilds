@@ -2,15 +2,15 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-tannoy-bin
-pkgver=0.7.3
+pkgver=0.8.0
 pkgrel=1
 pkgdesc="Now playing for waybar: every MPRIS player, cover art and a scrub drawer"
 arch=('x86_64')
 url="https://github.com/Lamproom/tannoy"
 license=('MIT')
-depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'libpipewire')
 optdepends=(
-  'hyprland: open the drawer from the clicked icon and hide titles while sharing the screen'
+  'hyprland: open the drawer from the clicked icon and catch non-PipeWire screen shares'
   'wireplumber: show the output device in the drawer (wpctl)'
   'waybar: the bar the modules are made for'
 )
@@ -20,7 +20,7 @@ options=('!strip' '!debug')
 source=("lamproom-tannoy.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/tannoy/mark.svg")
 source_x86_64=("tannoy-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tannoy-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('8455086dfab768b1ccff7c57b3faa11188bdd22984cc59a0b4b9b1ac1901f0f3')
-sha256sums_x86_64=('53fb93fbbeef6b382f86b94fddb651b3561c2113992a1cd7c10c1cefea7b1142')
+sha256sums_x86_64=('5d3b1d5125ae19f7b1689b1d055462b8fc33fb4656bab0379579dc5b46a2854b')
 
 package() {
   install -Dm755 tannoy tannoy-board -t "$pkgdir/usr/bin/"
