@@ -98,13 +98,19 @@ desc = "Screenshots for waybar: a capture overlay, a searchable shelf and the sc
 bins = ["lineside", "lineside-board"]
 depends = ["grim", "wl-clipboard"]
 optdepends = [
-  "hyprland: the compositor it captures",
-  "xdg-desktop-portal-hyprland: screen sharing, with Lineside as the picker",
+  "niri: screen sharing through the built-in portal and captures",
+  "hyprland: compositor captures",
+  "xdg-desktop-portal-hyprland: screen sharing on Hyprland, with Lineside as the picker",
+  "xdg-desktop-portal-wlr: screen sharing on wlroots compositors, with share-pick --wlr",
   "waybar: the bar the lamp lives in",
   "tesseract: lineside text, and search by the words in shots",
   "tesseract-data-eng: English for tesseract",
 ]
 layout = ["man", "completions", "systemd", "examples"]
+package = [
+  'install -Dm644 dbus/org.freedesktop.impl.portal.desktop.lineside.service -t "$pkgdir/usr/share/dbus-1/services/"',
+  'install -Dm644 portal/lineside.portal -t "$pkgdir/usr/share/xdg-desktop-portal/portals/"',
+]
 
 [logbook]
 pkgrel = "0.6.2-2"
@@ -146,7 +152,8 @@ package = [
 pkgrel = "0.11.2-2"
 desc = "A dispatch board for the scripts you keep writing: builds, launches and deploys"
 bins = ["yard", "yard-board"]
-optdepends = ["libnotify: failure notifications", "git: repo badges on the board", "waybar: the bar the lamp lives in"]
+optdepends = ["libnotify: failure notifications", "git: repo badges on the board", "qrencode: pair the phone app", "waybar: the bar the lamp lives in"]
+package = ['install -Dm644 switchyard-serve.service -t "$pkgdir/usr/lib/systemd/user/"']
 
 [tablet]
 pkgrel = "0.3.2-2"
