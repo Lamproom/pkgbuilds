@@ -52,8 +52,8 @@
     "x86_64": "b1c7db18257fb79e3ffc5fcd03dba9384073b1ebc2d213c55ee56171184df674"
   },
   "tannoy": {
-    "version": "0.7.1",
-    "x86_64": "0c27a803680c84e13264e7bfbcf9c2b2574a55eab311542c51e6d55e498ddb2a"
+    "version": "0.7.2",
+    "x86_64": "ff82399f3f7f22db8dbcf8a8b08dd813f841a6f7be330b8ad69a4158c6b21d20"
   },
   "telegraph": {
     "version": "0.6.2",
