@@ -24,10 +24,16 @@ version = "3"
 
 [concourse]
 pkgrel = "0.4.1-2"
-desc = "A launcher for Hyprland: apps, binds, tasks, files, windows and clipboard history in one box"
+desc = "A launcher for Wayland: apps, binds, tasks, files, windows and clipboard history in one box"
 bins = ["concourse", "concourse-board"]
-depends = ["wl-clipboard", "wtype", "fd"]
-optdepends = ["hyprland: the binds, the windows and the power screen", "waybar: the clipboard lamp"]
+depends = ["wl-clipboard", "wtype", "fd", "libpipewire"]
+optdepends = [
+  "lamproom-layover: lock screen and screens off power actions",
+  "hyprland: window and bind queries",
+  "niri: window and bind queries",
+  "sway: window and bind queries",
+  "waybar: the clipboard lamp",
+]
 layout = ["systemd", "examples"]
 
 [coupler]
