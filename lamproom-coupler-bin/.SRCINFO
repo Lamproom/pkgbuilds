@@ -1,6 +1,6 @@
 pkgbase = lamproom-coupler-bin
 	pkgdesc = Devices for waybar: the battery that runs out first, Bluetooth and key lights
-	pkgver = 0.4.3
+	pkgver = 0.4.4
 	pkgrel = 1
 	url = https://github.com/Lamproom/coupler
 	arch = x86_64
@@ -13,13 +13,13 @@ pkgbase = lamproom-coupler-bin
 	depends = bluez
 	depends = upower
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-coupler=0.4.3
+	provides = lamproom-coupler=0.4.4
 	conflicts = lamproom-coupler
 	options = !strip
 	options = !debug
 	source = lamproom-coupler.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/coupler/mark.svg
 	sha256sums = 5fee67990bbc7ceec9dde47ff07b95696d8393a575613cbf41d3d5971abb0960
-	source_x86_64 = coupler-0.4.3-x86_64.tar.gz::https://github.com/Lamproom/coupler/releases/download/v0.4.3/coupler-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 2c7f775e6f0dbde0f3d0a6e5971899ecfac1874e4fd3a7ba8a1ef54bcea07b25
+	source_x86_64 = coupler-0.4.4-x86_64.tar.gz::https://github.com/Lamproom/coupler/releases/download/v0.4.4/coupler-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 5f829ccf31476d62c1566202a0bdbca6048a52c8c5371f442ca630e640c21073
 
 pkgname = lamproom-coupler-bin
