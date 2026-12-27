@@ -162,8 +162,9 @@ package = ['install -Dm644 polkit/50-tablet.rules -t "$pkgdir/usr/share/doc/$pkg
 pkgrel = "0.6.2-2"
 desc = "Now playing for waybar: every MPRIS player, cover art and a scrub drawer"
 bins = ["tannoy", "tannoy-board"]
+depends = ["libpipewire"]
 optdepends = [
-  "hyprland: open the drawer from the clicked icon and hide titles while sharing the screen",
+  "hyprland: open the drawer from the clicked icon and catch non-PipeWire screen shares",
   "wireplumber: show the output device in the drawer (wpctl)",
   "waybar: the bar the modules are made for",
 ]
