@@ -86,11 +86,12 @@ layout = ["systemd", "examples"]
 
 [layover]
 pkgrel = "0.3.2-2"
-desc = "A screensaver for Wayland that looks after your monitor: shader hacks, an idle line and a waybar lamp"
-bins = ["layover", "layover-board"]
-depends = ["vulkan-icd-loader", "libpulse"]
-optdepends = ["hyprlock: the default lock screen", "waybar: the bar the lamp lives in"]
+desc = "A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen and a waybar lamp"
+bins = ["layover", "layover-board", "layover-lock"]
+depends = ["vulkan-icd-loader", "libpulse", "pam", "libxkbcommon"]
+optdepends = ["waybar: the bar the lamp lives in"]
 layout = ["systemd", "examples"]
+package = ['install -Dm644 pam/layover "$pkgdir/etc/pam.d/layover"']
 
 [lineside]
 pkgrel = "0.4.1-2"
