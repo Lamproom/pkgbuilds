@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-lineside-bin
-pkgver=0.6.1
+pkgver=0.7.0
 pkgrel=1
 pkgdesc="Screenshots for waybar: a capture overlay, a searchable shelf and the screen-share picker"
 arch=('x86_64')
@@ -10,8 +10,10 @@ url="https://github.com/Lamproom/lineside"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'grim' 'wl-clipboard')
 optdepends=(
-  'hyprland: the compositor it captures'
-  'xdg-desktop-portal-hyprland: screen sharing, with Lineside as the picker'
+  'niri: screen sharing through the built-in portal and captures'
+  'hyprland: compositor captures'
+  'xdg-desktop-portal-hyprland: screen sharing on Hyprland, with Lineside as the picker'
+  'xdg-desktop-portal-wlr: screen sharing on wlroots compositors, with share-pick --wlr'
   'waybar: the bar the lamp lives in'
   'tesseract: lineside text, and search by the words in shots'
   'tesseract-data-eng: English for tesseract'
@@ -22,7 +24,7 @@ options=('!strip' '!debug')
 source=("lamproom-lineside.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/lineside/mark.svg")
 source_x86_64=("lineside-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/lineside-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('370aaa52ba851ec8cb573f26fc367acd9b785e0f0d88c3f1e13c05bc9d5ca9bc')
-sha256sums_x86_64=('6cf06bb377ae2d006bd4b81ad25fc71766e6a68f23a1b91bc8afeace73074497')
+sha256sums_x86_64=('f7aa828c2c2ddea804169b518cb53f88f316bbf92479f5e494dd9f8a967b92a9')
 
 package() {
   install -Dm755 lineside lineside-board -t "$pkgdir/usr/bin/"
@@ -32,6 +34,8 @@ package() {
   install -Dm644 completions/lineside.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
   install -Dm644 systemd/lineside.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 dbus/org.freedesktop.impl.portal.desktop.lineside.service -t "$pkgdir/usr/share/dbus-1/services/"
+  install -Dm644 portal/lineside.portal -t "$pkgdir/usr/share/xdg-desktop-portal/portals/"
   install -Dm644 "$srcdir/lamproom-lineside.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-lineside.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
