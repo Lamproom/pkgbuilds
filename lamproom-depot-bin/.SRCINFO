@@ -1,6 +1,6 @@
 pkgbase = lamproom-depot-bin
 	pkgdesc = The Lamproom suite CLI, theme switcher lamp and Polkit authentication agent
-	pkgver = 0.4.0
+	pkgver = 0.4.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/depot
 	arch = x86_64
@@ -12,13 +12,13 @@ pkgbase = lamproom-depot-bin
 	depends = glibc
 	optdepends = lamproom-gantry: live bar host
 	optdepends = lamproom-daypress: botanical wallpaper sync
-	provides = lamproom-depot=0.4.0
+	provides = lamproom-depot=0.4.1
 	conflicts = lamproom-depot
 	options = !strip
 	options = !debug
 	source = lamproom-depot.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/depot/mark.svg
 	sha256sums = 5c0fc790fd383b599f9495303139d2ed4a760ff5adf5e6f204377364f367a736
-	source_x86_64 = depot-0.4.0-x86_64.tar.gz::https://github.com/Lamproom/depot/releases/download/v0.4.0/depot-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 949a9134aecfecd6e94b598f3bdc52fa4310b28060104e3478d0d7af170bf347
+	source_x86_64 = depot-0.4.1-x86_64.tar.gz::https://github.com/Lamproom/depot/releases/download/v0.4.1/depot-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 9d28d08d3dd55d0813f04776c97c82afa4b70df460cb4ada8473b8a45c21bdd6
 
 pkgname = lamproom-depot-bin

@@ -16,8 +16,8 @@
     "x86_64": "dd4d474e830d00bf1486df9e26ce2a3c3a99d594afbcc7a05b3d76ab798fc08a"
   },
   "depot": {
-    "version": "0.4.0",
-    "x86_64": "949a9134aecfecd6e94b598f3bdc52fa4310b28060104e3478d0d7af170bf347"
+    "version": "0.4.1",
+    "x86_64": "9d28d08d3dd55d0813f04776c97c82afa4b70df460cb4ada8473b8a45c21bdd6"
   },
   "gantry": {
     "version": "0.8.0",
