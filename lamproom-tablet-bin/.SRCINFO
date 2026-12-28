@@ -1,6 +1,6 @@
 pkgbase = lamproom-tablet-bin
 	pkgdesc = A VPN lamp for waybar around openvpn3: a drawer, stale-tunnel checks and a doctor
-	pkgver = 0.4.1
+	pkgver = 0.4.2
 	pkgrel = 1
 	url = https://github.com/Lamproom/tablet
 	arch = x86_64
@@ -12,13 +12,13 @@ pkgbase = lamproom-tablet-bin
 	depends = glibc
 	optdepends = openvpn3: the VPN client it drives
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-tablet=0.4.1
+	provides = lamproom-tablet=0.4.2
 	conflicts = lamproom-tablet
 	options = !strip
 	options = !debug
 	source = lamproom-tablet.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/tablet/mark.svg
 	sha256sums = 63f470ce7b65725550f9c4b681f6bb61f5bd6e8e574ae5035f16021a31643b0f
-	source_x86_64 = tablet-0.4.1-x86_64.tar.gz::https://github.com/Lamproom/tablet/releases/download/v0.4.1/tablet-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = b1c7db18257fb79e3ffc5fcd03dba9384073b1ebc2d213c55ee56171184df674
+	source_x86_64 = tablet-0.4.2-x86_64.tar.gz::https://github.com/Lamproom/tablet/releases/download/v0.4.2/tablet-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 7080e30b3caf1ef50472c54a7b0260984607e44033be239d66fec51f9f762b3e
 
 pkgname = lamproom-tablet-bin

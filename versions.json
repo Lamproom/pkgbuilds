@@ -48,8 +48,8 @@
     "x86_64": "0decc13c61ab0e40293a75b327cf42244b5ff56939b538e916b3b221dc18c5c3"
   },
   "tablet": {
-    "version": "0.4.1",
-    "x86_64": "b1c7db18257fb79e3ffc5fcd03dba9384073b1ebc2d213c55ee56171184df674"
+    "version": "0.4.2",
+    "x86_64": "7080e30b3caf1ef50472c54a7b0260984607e44033be239d66fec51f9f762b3e"
   },
   "tannoy": {
     "version": "0.8.0",
