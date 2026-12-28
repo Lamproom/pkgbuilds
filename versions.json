@@ -56,8 +56,8 @@
     "x86_64": "5d3b1d5125ae19f7b1689b1d055462b8fc33fb4656bab0379579dc5b46a2854b"
   },
   "telegraph": {
-    "version": "0.7.0",
-    "x86_64": "2b79019fe991c3fe4407c4087d931662c331cd1977d6e84c8bedc16b5e1b5603"
+    "version": "0.7.1",
+    "x86_64": "85b7fc494d9988ed8e1c2b49629bc640c34af4f8c648f773d6c5b9bcd8e7957e"
   },
   "tender": {
     "version": "0.6.3",
