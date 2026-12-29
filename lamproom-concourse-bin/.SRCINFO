@@ -1,6 +1,6 @@
 pkgbase = lamproom-concourse-bin
 	pkgdesc = A launcher for Wayland: apps, binds, tasks, files, windows and clipboard history in one box
-	pkgver = 0.7.1
+	pkgver = 0.8.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/concourse
 	arch = x86_64
@@ -10,22 +10,21 @@ pkgbase = lamproom-concourse-bin
 	depends = glib2
 	depends = gcc-libs
 	depends = glibc
-	depends = wl-clipboard
-	depends = wtype
-	depends = fd
 	depends = libpipewire
 	optdepends = lamproom-layover: lock screen and screens off power actions
 	optdepends = hyprland: window and bind queries
 	optdepends = niri: window and bind queries
 	optdepends = sway: window and bind queries
+	optdepends = wl-clipboard: optional fallback clipboard helper
+	optdepends = wtype: optional fallback paste helper
 	optdepends = waybar: the clipboard lamp
-	provides = lamproom-concourse=0.7.1
+	provides = lamproom-concourse=0.8.0
 	conflicts = lamproom-concourse
 	options = !strip
 	options = !debug
 	source = lamproom-concourse.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/concourse/mark.svg
 	sha256sums = 5a35d428eb03b8222f3492e6e70a249db4d25d3a6df3e5eed8ca7a57826a18c1
-	source_x86_64 = concourse-0.7.1-x86_64.tar.gz::https://github.com/Lamproom/concourse/releases/download/v0.7.1/concourse-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 47117aadea0ffc99aeca9ef7b031c965ccd7ceeca8e2e5eb9e127865805c0bf2
+	source_x86_64 = concourse-0.8.0-x86_64.tar.gz::https://github.com/Lamproom/concourse/releases/download/v0.8.0/concourse-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 3362ff3e20a480ffdbce6d065113e98044307f2f634d0429f2d83f749b2aa4c0
 
 pkgname = lamproom-concourse-bin
