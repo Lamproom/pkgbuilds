@@ -2,9 +2,9 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-depot-bin
-pkgver=0.4.1
+pkgver=0.5.0
 pkgrel=1
-pkgdesc="The Lamproom suite CLI, theme switcher lamp and Polkit authentication agent"
+pkgdesc="The Lamproom suite CLI, session manager, theme switcher lamp and Polkit authentication agent"
 arch=('x86_64')
 url="https://github.com/Lamproom/depot"
 license=('MIT')
@@ -16,11 +16,12 @@ options=('!strip' '!debug')
 source=("lamproom-depot.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/depot/mark.svg")
 source_x86_64=("depot-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/depot-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('5c0fc790fd383b599f9495303139d2ed4a760ff5adf5e6f204377364f367a736')
-sha256sums_x86_64=('9d28d08d3dd55d0813f04776c97c82afa4b70df460cb4ada8473b8a45c21bdd6')
+sha256sums_x86_64=('c82bf5bb407893d778a2dee3945c5e306e1b6eb39f03d7eac44056cd87cb0e00')
 
 package() {
-  install -Dm755 lamproom lamproom-board lamproom-polkit -t "$pkgdir/usr/bin/"
-  install -Dm644 systemd/lamproom-polkit.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm755 lamproom lamproom-board lamproom-polkit lamproom-session -t "$pkgdir/usr/bin/"
+  install -Dm644 systemd/* -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 wayland-sessions/* -t "$pkgdir/usr/share/wayland-sessions/"
   install -Dm644 "$srcdir/lamproom-depot.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-depot.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
