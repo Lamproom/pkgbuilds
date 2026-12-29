@@ -1,0 +1,46 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-freight-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Lamproom file manager, transfer daemon, archive browser and FileChooser portal"
+arch=('x86_64')
+url="https://github.com/Lamproom/freight"
+license=('MIT')
+depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
+optdepends=(
+  'libarchive: bsdtar extraction for archives'
+  '7zip: 7z extraction'
+  'ffmpeg: audio waveform and media thumbnail generation'
+  'restic: read-only backup snapshot browsing'
+  'snapper: read-only btrfs snapshot browsing'
+  'lamproom-coupler: removable drive detection and safe eject'
+  'lamproom-lineside: recent screenshots strip in the FileChooser'
+  'lamproom-telegraph: transfer completion notifications'
+  'xdg-desktop-portal: XDG Desktop Portal frontend'
+)
+provides=("lamproom-freight=$pkgver")
+conflicts=('lamproom-freight')
+options=('!strip' '!debug')
+source=("lamproom-freight.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/freight/mark.svg")
+source_x86_64=("freight-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/freight-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('3981b645970f1e43b3f3de9e6c999568715eedc3c29e170876d9b7fb7209989b')
+sha256sums_x86_64=('bacb57aa152fc6e2a4c555ba403a58d3bfcf980f664fee2b913be15a3dc2b4b8')
+
+package() {
+  install -Dm755 freight freight-board -t "$pkgdir/usr/bin/"
+  install -Dm644 man/freight.1 -t "$pkgdir/usr/share/man/man1/"
+  install -Dm644 completions/freight.bash "$pkgdir/usr/share/bash-completion/completions/freight"
+  install -Dm644 completions/_freight -t "$pkgdir/usr/share/zsh/site-functions/"
+  install -Dm644 completions/freight.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
+  install -Dm644 systemd/freight.service -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 dbus/io.github.nathanielinman.Freight.FileManager1.service -t "$pkgdir/usr/share/dbus-1/services/"
+  install -Dm644 dbus/org.freedesktop.impl.portal.desktop.freight.service -t "$pkgdir/usr/share/dbus-1/services/"
+  install -Dm644 portal/freight.portal -t "$pkgdir/usr/share/xdg-desktop-portal/portals/"
+  install -Dm644 applications/freight.desktop -t "$pkgdir/usr/share/applications/"
+  install -Dm644 "$srcdir/lamproom-freight.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-freight.svg"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}
