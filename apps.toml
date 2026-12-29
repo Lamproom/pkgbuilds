@@ -91,13 +91,26 @@ optdepends = [
 layout = ["systemd", "examples"]
 
 [layover]
-pkgrel = "0.3.2-2"
-desc = "A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen and a waybar lamp"
-bins = ["layover", "layover-board", "layover-lock"]
+pkgrel = "0.8.0-1"
+desc = "A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen, a greetd greeter and a waybar lamp"
+bins = ["layover", "layover-board", "layover-lock", "layover-greeter"]
 depends = ["vulkan-icd-loader", "libpulse", "pam", "libxkbcommon"]
-optdepends = ["waybar: the bar the lamp lives in"]
+optdepends = [
+  "greetd: Wayland login manager host for layover-greeter",
+  "greetd-agreety: text VT1 fallback login when compositor fails",
+  "pam-u2f: YubiKey / FIDO2 touch login and unlock",
+  "waybar: the bar the lamp lives in",
+]
 layout = ["systemd", "examples"]
-package = ['install -Dm644 pam/layover "$pkgdir/etc/pam.d/layover"']
+package = [
+  'install -Dm644 pam/layover "$pkgdir/etc/pam.d/layover"',
+  'install -Dm644 pam/greetd pam/layover-u2f -t "$pkgdir/usr/share/doc/$pkgname/pam/"',
+  'install -Dm644 greetd/* -t "$pkgdir/usr/share/doc/$pkgname/greetd/"',
+  'install -Dm644 polkit/40-lamproom-greeter-power.rules "$pkgdir/usr/share/polkit-1/rules.d/40-lamproom-greeter-power.rules"',
+  'install -Dm644 tmpfiles/lamproom-greeter.conf -t "$pkgdir/usr/share/doc/$pkgname/tmpfiles/"',
+  'install -Dm644 sessions/lamproom-niri.desktop "$pkgdir/usr/share/wayland-sessions/lamproom-niri.desktop"',
+  'install -Dm755 sessions/lamproom-greeter-session sessions/lamproom-session sessions/lamproom-minimal-session -t "$pkgdir/usr/bin/"',
+]
 
 [lineside]
 pkgrel = "0.4.1-2"
