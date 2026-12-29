@@ -127,12 +127,13 @@ package = [
 pkgrel = "0.4.1-2"
 desc = "Screenshots for waybar: a capture overlay, a searchable shelf and the screen-share picker"
 bins = ["lineside", "lineside-board"]
-depends = ["grim", "wl-clipboard"]
 optdepends = [
   "niri: screen sharing through the built-in portal and captures",
   "hyprland: compositor captures",
   "xdg-desktop-portal-hyprland: screen sharing on Hyprland, with Lineside as the picker",
   "xdg-desktop-portal-wlr: screen sharing on wlroots compositors, with share-pick --wlr",
+  "satty: optional external annotation editor",
+  "swappy: optional external annotation editor",
   "waybar: the bar the lamp lives in",
   "tesseract: lineside text, and search by the words in shots",
   "tesseract-data-eng: English for tesseract",
