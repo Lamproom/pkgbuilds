@@ -20,7 +20,7 @@ commit = "93f23e007cb68cdfac825af54217a90ab643fd39"
 # `lamproom` depends on every app below. Raise it when an app is added or
 # removed.
 [meta]
-version = "3"
+version = "4"
 
 [concourse]
 pkgrel = "0.4.1-2"
@@ -90,6 +90,28 @@ package = [
   'install -Dm644 portal/lamproom.portal -t "$pkgdir/usr/share/xdg-desktop-portal/portals/"',
   'install -Dm644 systemd/* -t "$pkgdir/usr/lib/systemd/user/"',
   'install -Dm644 wayland-sessions/* -t "$pkgdir/usr/share/wayland-sessions/"',
+]
+
+[freight]
+desc = "Lamproom file manager, transfer daemon, archive browser and FileChooser portal"
+bins = ["freight", "freight-board"]
+optdepends = [
+  "libarchive: bsdtar extraction for archives",
+  "7zip: 7z extraction",
+  "ffmpeg: audio waveform and media thumbnail generation",
+  "restic: read-only backup snapshot browsing",
+  "snapper: read-only btrfs snapshot browsing",
+  "lamproom-coupler: removable drive detection and safe eject",
+  "lamproom-lineside: recent screenshots strip in the FileChooser",
+  "lamproom-telegraph: transfer completion notifications",
+  "xdg-desktop-portal: XDG Desktop Portal frontend",
+]
+layout = ["man", "completions", "systemd", "examples"]
+package = [
+  'install -Dm644 dbus/io.github.nathanielinman.Freight.FileManager1.service -t "$pkgdir/usr/share/dbus-1/services/"',
+  'install -Dm644 dbus/org.freedesktop.impl.portal.desktop.freight.service -t "$pkgdir/usr/share/dbus-1/services/"',
+  'install -Dm644 portal/freight.portal -t "$pkgdir/usr/share/xdg-desktop-portal/portals/"',
+  'install -Dm644 applications/freight.desktop -t "$pkgdir/usr/share/applications/"',
 ]
 
 [gantry]

@@ -1,6 +1,6 @@
 pkgbase = lamproom
 	pkgdesc = Every Lamproom app: the lamps in a waybar and the drawers behind them
-	pkgver = 3
+	pkgver = 4
 	pkgrel = 1
 	url = https://github.com/Lamproom
 	arch = any
@@ -10,6 +10,7 @@ pkgbase = lamproom
 	depends = lamproom-credential-broker
 	depends = lamproom-daypress
 	depends = lamproom-depot
+	depends = lamproom-freight
 	depends = lamproom-gantry
 	depends = lamproom-layover
 	depends = lamproom-lineside
