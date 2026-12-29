@@ -224,8 +224,12 @@ optdepends = ["lamproom-credential-broker: keep the API keys", "waybar: the bar 
 pkgrel = "0.6.2-2"
 desc = "Your calendar in the waybar clock: what's next, one-click join and three time zones"
 bins = ["timetable", "timetable-board"]
-depends = ["libnotify", "xdg-utils"]
-optdepends = ["lamproom-credential-broker: keep the calendar's address", "waybar: the bar the clock lives in"]
+depends = ["xdg-utils"]
+optdepends = [
+  "libnotify: fallback notifications via notify-send",
+  "lamproom-credential-broker: keep the calendar's address",
+  "waybar: the bar the clock lives in",
+]
 
 [waybill]
 pkgrel = "0.5.0-2"
