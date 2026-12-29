@@ -28,8 +28,8 @@
     "x86_64": "c4d88f4da0a47d681290ef73da38889cf75ae7d95925840f4cb7fa1692cf763b"
   },
   "lineside": {
-    "version": "0.8.0",
-    "x86_64": "0e38241d38d9117382f86c2f69c7e5cefeb3923e05f392c809f2cb907b161750"
+    "version": "0.9.0",
+    "x86_64": "8ad8c9e933de4154f8016c607b7c277eecf4b64e7161f0794fda563ebbf7bdf2"
   },
   "logbook": {
     "version": "0.8.0",
