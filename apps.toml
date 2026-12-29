@@ -71,13 +71,16 @@ package = ['install -Dm644 plates/* -t "$pkgdir/usr/share/daypress/plates/"']
 
 [depot]
 pkgrel = "0.3.0-2"
-desc = "The Lamproom suite CLI, theme switcher lamp and Polkit authentication agent"
-bins = ["lamproom", "lamproom-board", "lamproom-polkit"]
+desc = "The Lamproom suite CLI, session manager, theme switcher lamp and Polkit authentication agent"
+bins = ["lamproom", "lamproom-board", "lamproom-polkit", "lamproom-session"]
 optdepends = [
   "lamproom-gantry: live bar host",
   "lamproom-daypress: botanical wallpaper sync",
 ]
-package = ['install -Dm644 systemd/lamproom-polkit.service -t "$pkgdir/usr/lib/systemd/user/"']
+package = [
+  'install -Dm644 systemd/* -t "$pkgdir/usr/lib/systemd/user/"',
+  'install -Dm644 wayland-sessions/* -t "$pkgdir/usr/share/wayland-sessions/"',
+]
 
 [gantry]
 pkgrel = "0.5.1-2"
