@@ -102,11 +102,12 @@ layout = ["systemd", "examples"]
 pkgrel = "0.8.0-1"
 desc = "A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen, a greetd greeter and a waybar lamp"
 bins = ["layover", "layover-board", "layover-lock", "layover-greeter"]
-depends = ["vulkan-icd-loader", "libpulse", "pam", "libxkbcommon"]
+depends = ["vulkan-icd-loader", "libpipewire", "pam", "libxkbcommon"]
 optdepends = [
   "greetd: Wayland login manager host for layover-greeter",
   "greetd-agreety: text VT1 fallback login when compositor fails",
   "lamproom-depot: Lamproom Wayland session manager (lamproom-session)",
+  "libpulse: fallback audio and microphone holds via pactl",
   "pam-u2f: YubiKey / FIDO2 touch login and unlock",
   "waybar: the bar the lamp lives in",
 ]

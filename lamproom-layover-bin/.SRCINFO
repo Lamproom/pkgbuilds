@@ -1,6 +1,6 @@
 pkgbase = lamproom-layover-bin
 	pkgdesc = A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen, a greetd greeter and a waybar lamp
-	pkgver = 0.8.2
+	pkgver = 0.8.3
 	pkgrel = 1
 	url = https://github.com/Lamproom/layover
 	arch = x86_64
@@ -11,21 +11,22 @@ pkgbase = lamproom-layover-bin
 	depends = gcc-libs
 	depends = glibc
 	depends = vulkan-icd-loader
-	depends = libpulse
+	depends = libpipewire
 	depends = pam
 	depends = libxkbcommon
 	optdepends = greetd: Wayland login manager host for layover-greeter
 	optdepends = greetd-agreety: text VT1 fallback login when compositor fails
 	optdepends = lamproom-depot: Lamproom Wayland session manager (lamproom-session)
+	optdepends = libpulse: fallback audio and microphone holds via pactl
 	optdepends = pam-u2f: YubiKey / FIDO2 touch login and unlock
 	optdepends = waybar: the bar the lamp lives in
-	provides = lamproom-layover=0.8.2
+	provides = lamproom-layover=0.8.3
 	conflicts = lamproom-layover
 	options = !strip
 	options = !debug
 	source = lamproom-layover.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/layover/mark.svg
 	sha256sums = 2a237ff15b0d666fc6891a40ec8ac2c7ee9b0490dfd591655fb53f340c257307
-	source_x86_64 = layover-0.8.2-x86_64.tar.gz::https://github.com/Lamproom/layover/releases/download/v0.8.2/layover-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 0cde619f7ad6a66bcb602e3c55c5b1a5f804aaffe36531ccbc5557498bca7c16
+	source_x86_64 = layover-0.8.3-x86_64.tar.gz::https://github.com/Lamproom/layover/releases/download/v0.8.3/layover-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = c4d88f4da0a47d681290ef73da38889cf75ae7d95925840f4cb7fa1692cf763b
 
 pkgname = lamproom-layover-bin
