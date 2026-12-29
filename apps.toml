@@ -65,8 +65,13 @@ dirs = { x86_64 = "broker_{version}_linux_amd64" }
 pkgrel = "0.6.1-2"
 desc = "Daily vector botanical wallpapers for Wayland, with a waybar lamp and drawer"
 bins = ["daypress", "daypress-board"]
-depends = ["potrace", "awww", "ttf-liberation"]
-optdepends = ["waybar: the bar the lamp lives in"]
+depends = ["ttf-liberation"]
+optdepends = [
+  "awww: optional external wallpaper command backend",
+  "potrace: vector tracing for daypress trace",
+  "waybar: the bar the lamp lives in",
+]
+layout = ["systemd"]
 package = ['install -Dm644 plates/* -t "$pkgdir/usr/share/daypress/plates/"']
 
 [depot]

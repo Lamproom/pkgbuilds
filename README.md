@@ -50,7 +50,7 @@ The packages hold the `x86_64` binaries published with each app's release (built
 | [`lamproom-concourse-bin`](https://github.com/Lamproom/concourse) | `concourse` | `systemctl --user enable --now concourse` |
 | [`lamproom-coupler-bin`](https://github.com/Lamproom/coupler) | `coupler` | `systemctl --user enable --now coupler` |
 | [`lamproom-credential-broker-bin`](https://github.com/Lamproom/credential-broker) | `broker` | Needs [setting up](https://github.com/Lamproom/credential-broker#readme) first |
-| [`lamproom-daypress-bin`](https://github.com/Lamproom/daypress) | `daypress` | `daypress apply` |
+| [`lamproom-daypress-bin`](https://github.com/Lamproom/daypress) | `daypress` | `systemctl --user enable --now daypress` |
 | [`lamproom-depot-bin`](https://github.com/Lamproom/depot) | `lamproom` | `lamproom doctor` |
 | [`lamproom-gantry-bin`](https://github.com/Lamproom/gantry) | `gantry` | `systemctl --user enable --now gantry` |
 | [`lamproom-layover-bin`](https://github.com/Lamproom/layover) | `layover` | `systemctl --user enable --now layover` |
