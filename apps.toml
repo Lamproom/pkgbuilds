@@ -78,13 +78,16 @@ package = ['install -Dm644 plates/* -t "$pkgdir/usr/share/daypress/plates/"']
 
 [depot]
 pkgrel = "0.3.0-2"
-desc = "The Lamproom suite CLI, session manager, theme switcher lamp and Polkit authentication agent"
-bins = ["lamproom", "lamproom-board", "lamproom-polkit", "lamproom-session"]
+desc = "The Lamproom suite CLI, session manager, theme switcher lamp, Polkit agent and XDG Desktop Portal backend"
+bins = ["lamproom", "lamproom-board", "lamproom-polkit", "lamproom-portal", "lamproom-session"]
 optdepends = [
   "lamproom-gantry: live bar host",
   "lamproom-daypress: botanical wallpaper sync",
+  "xdg-desktop-portal: XDG Desktop Portal frontend",
 ]
 package = [
+  'install -Dm644 dbus/org.freedesktop.impl.portal.desktop.lamproom.service -t "$pkgdir/usr/share/dbus-1/services/"',
+  'install -Dm644 portal/lamproom.portal -t "$pkgdir/usr/share/xdg-desktop-portal/portals/"',
   'install -Dm644 systemd/* -t "$pkgdir/usr/lib/systemd/user/"',
   'install -Dm644 wayland-sessions/* -t "$pkgdir/usr/share/wayland-sessions/"',
 ]
