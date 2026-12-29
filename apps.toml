@@ -98,6 +98,7 @@ depends = ["vulkan-icd-loader", "libpulse", "pam", "libxkbcommon"]
 optdepends = [
   "greetd: Wayland login manager host for layover-greeter",
   "greetd-agreety: text VT1 fallback login when compositor fails",
+  "lamproom-depot: Lamproom Wayland session manager (lamproom-session)",
   "pam-u2f: YubiKey / FIDO2 touch login and unlock",
   "waybar: the bar the lamp lives in",
 ]
@@ -108,8 +109,7 @@ package = [
   'install -Dm644 greetd/* -t "$pkgdir/usr/share/doc/$pkgname/greetd/"',
   'install -Dm644 polkit/40-lamproom-greeter-power.rules "$pkgdir/usr/share/polkit-1/rules.d/40-lamproom-greeter-power.rules"',
   'install -Dm644 tmpfiles/lamproom-greeter.conf -t "$pkgdir/usr/share/doc/$pkgname/tmpfiles/"',
-  'install -Dm644 sessions/lamproom-niri.desktop "$pkgdir/usr/share/wayland-sessions/lamproom-niri.desktop"',
-  'install -Dm755 sessions/lamproom-greeter-session sessions/lamproom-session sessions/lamproom-minimal-session -t "$pkgdir/usr/bin/"',
+  'install -Dm755 sessions/lamproom-greeter-session sessions/lamproom-minimal-session -t "$pkgdir/usr/bin/"',
 ]
 
 [lineside]
