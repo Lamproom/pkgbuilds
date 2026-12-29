@@ -18,7 +18,7 @@ optdepends=(
 provides=("lamproom-switchyard=$pkgver")
 conflicts=('lamproom-switchyard')
 options=('!strip' '!debug')
-source=("lamproom-switchyard.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/switchyard/mark.svg")
+source=("lamproom-switchyard.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/switchyard/mark.svg")
 source_x86_64=("switchyard-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/switchyard-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('8be8462436ab1c3bcee22e2f129a1524676fae075a05f730f613798c31dfea98')
 sha256sums_x86_64=('30d181ad0bd22ccdbcd92596cfdece1495e3d9cbebf1ed19bd8725a1df448e31')

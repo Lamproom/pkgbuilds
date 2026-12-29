@@ -30,7 +30,7 @@ optdepends=(
 provides=("lamproom-layover=$pkgver")
 conflicts=('lamproom-layover')
 options=('!strip' '!debug')
-source=("lamproom-layover.svg::https://raw.githubusercontent.com/Lamproom/brand/c3f8193f3dcf7b92a48f3287b09d4d50882d36db/marks/layover/mark.svg")
+source=("lamproom-layover.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/layover/mark.svg")
 source_x86_64=("layover-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/layover-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('2a237ff15b0d666fc6891a40ec8ac2c7ee9b0490dfd591655fb53f340c257307')
 sha256sums_x86_64=('c4d88f4da0a47d681290ef73da38889cf75ae7d95925840f4cb7fa1692cf763b')

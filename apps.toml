@@ -15,7 +15,7 @@ common = ["gtk4", "gtk4-layer-shell", "glib2", "gcc-libs", "glibc"]
 # Every package installs its app's mark from Lamproom/brand at this commit
 # as the `lamproom-<app>` icon. A new commit fetches the marks again.
 [brand]
-commit = "c3f8193f3dcf7b92a48f3287b09d4d50882d36db"
+commit = "93f23e007cb68cdfac825af54217a90ab643fd39"
 
 # `lamproom` depends on every app below. Raise it when an app is added or
 # removed.
