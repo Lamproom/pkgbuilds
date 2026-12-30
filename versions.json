@@ -32,8 +32,8 @@
     "x86_64": "9d49477d892445560a27e8a2cafed457ddce29e0a7c7254dccd3e0d46612e467"
   },
   "lineside": {
-    "version": "0.10.1",
-    "x86_64": "c5628bcc1cb88406c3c461071dc9ebebfd73be9ab949905268267496a5a8524a"
+    "version": "0.11.0",
+    "x86_64": "0301ec4f5abb9aa8f892cecc56bed9c8bfa07c939884292ed46ab7feef5a0539"
   },
   "logbook": {
     "version": "0.9.0",
