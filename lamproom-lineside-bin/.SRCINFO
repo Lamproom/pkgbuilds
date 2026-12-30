@@ -1,6 +1,6 @@
 pkgbase = lamproom-lineside-bin
 	pkgdesc = Screenshots for waybar: a capture overlay, a searchable shelf and the screen-share picker
-	pkgver = 0.9.0
+	pkgver = 0.10.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/lineside
 	arch = x86_64
@@ -20,13 +20,13 @@ pkgbase = lamproom-lineside-bin
 	optdepends = waybar: another bar the lamp can live in
 	optdepends = tesseract: lineside text, and search by the words in shots
 	optdepends = tesseract-data-eng: English for tesseract
-	provides = lamproom-lineside=0.9.0
+	provides = lamproom-lineside=0.10.0
 	conflicts = lamproom-lineside
 	options = !strip
 	options = !debug
 	source = lamproom-lineside.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/lineside/mark.svg
 	sha256sums = 370aaa52ba851ec8cb573f26fc367acd9b785e0f0d88c3f1e13c05bc9d5ca9bc
-	source_x86_64 = lineside-0.9.0-x86_64.tar.gz::https://github.com/Lamproom/lineside/releases/download/v0.9.0/lineside-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 8ad8c9e933de4154f8016c607b7c277eecf4b64e7161f0794fda563ebbf7bdf2
+	source_x86_64 = lineside-0.10.0-x86_64.tar.gz::https://github.com/Lamproom/lineside/releases/download/v0.10.0/lineside-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 792fc10ffe96956d4e615425bade776afc12817d4aaaa0ca8d174bb5add9dfbc
 
 pkgname = lamproom-lineside-bin
