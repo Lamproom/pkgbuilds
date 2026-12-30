@@ -44,8 +44,8 @@
     "x86_64": "2d1cda65124afc6f42ec3acd65d22cbc6f114e4b0b2a6c286023e6092681d097"
   },
   "roundhouse": {
-    "version": "0.14.0",
-    "x86_64": "429be43ae5f0b49d18c578f7e1081e55b5cb13c196ebb54de969b4fc3055d30a"
+    "version": "0.15.1",
+    "x86_64": "53cf2dbe24537934cac03c626c267210f624e8ce6a29ba43f06ab94f74c24659"
   },
   "switchyard": {
     "version": "0.17.2",
