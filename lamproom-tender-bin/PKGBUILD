@@ -3,7 +3,7 @@
 
 pkgname=lamproom-tender-bin
 pkgver=0.8.0
-pkgrel=1
+pkgrel=2
 pkgdesc="A fuel gauge in the bar for paid generation: quotas, spend and credits"
 arch=('x86_64')
 url="https://github.com/Lamproom/tender"
@@ -24,6 +24,7 @@ sha256sums_x86_64=('6feac9cf3f725152cde47d2c249aec1c764bf795d9996c8c617491974b67
 
 package() {
   install -Dm755 tender tender-board -t "$pkgdir/usr/bin/"
+  install -Dm644 io.github.nathanielinman.Tender.desktop -t "$pkgdir/usr/share/applications/"
   install -Dm644 "$srcdir/lamproom-tender.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-tender.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"

@@ -267,7 +267,7 @@ layout = ["man", "completions", "systemd", "examples"]
 package = ['install -Dm644 dbus/org.freedesktop.Notifications.service "$pkgdir/usr/share/dbus-1/services/io.github.nathanielinman.Telegraph.service"']
 
 [tender]
-pkgrel = "0.6.1-2"
+pkgrel = "0.8.0-2"
 desc = "A fuel gauge in the bar for paid generation: quotas, spend and credits"
 bins = ["tender", "tender-board"]
 optdepends = [
@@ -275,6 +275,7 @@ optdepends = [
   "lamproom-gantry-bin: the bar the lamp lives in",
   "waybar: another bar the lamp can live in",
 ]
+package = ['install -Dm644 io.github.nathanielinman.Tender.desktop -t "$pkgdir/usr/share/applications/"']
 
 [timetable]
 pkgrel = "0.6.2-2"
