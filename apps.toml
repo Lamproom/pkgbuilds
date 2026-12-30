@@ -40,12 +40,15 @@ optdepends = [
 layout = ["systemd", "examples"]
 
 [coupler]
-pkgrel = "0.3.1-2"
-desc = "Devices for waybar: the battery that runs out first, Bluetooth and key lights"
+pkgrel = "0.6.0-2"
+desc = "Devices for the bar: the battery that runs out first, Bluetooth, USB drives and key lights"
 bins = ["coupler", "coupler-board"]
 depends = ["bluez", "upower"]
-optdepends = ["lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
+optdepends = ["udisks2: mount, unlock and eject removable drives", "lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
 layout = ["man", "completions", "systemd", "examples"]
+# Not into /usr/share/polkit-1: it lets wheel start two repair services
+# without a password, which is yours to turn on. The README says how.
+package = ['install -Dm644 polkit/50-coupler.rules -t "$pkgdir/usr/share/doc/$pkgname/polkit/"']
 
 [credential-broker]
 pkgrel = "2.13.1-2"

@@ -1,7 +1,7 @@
 pkgbase = lamproom-coupler-bin
-	pkgdesc = Devices for waybar: the battery that runs out first, Bluetooth and key lights
+	pkgdesc = Devices for the bar: the battery that runs out first, Bluetooth, USB drives and key lights
 	pkgver = 0.6.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Lamproom/coupler
 	arch = x86_64
 	license = MIT
@@ -12,6 +12,7 @@ pkgbase = lamproom-coupler-bin
 	depends = glibc
 	depends = bluez
 	depends = upower
+	optdepends = udisks2: mount, unlock and eject removable drives
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-coupler=0.6.0

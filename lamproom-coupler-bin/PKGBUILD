@@ -3,13 +3,14 @@
 
 pkgname=lamproom-coupler-bin
 pkgver=0.6.0
-pkgrel=1
-pkgdesc="Devices for waybar: the battery that runs out first, Bluetooth and key lights"
+pkgrel=2
+pkgdesc="Devices for the bar: the battery that runs out first, Bluetooth, USB drives and key lights"
 arch=('x86_64')
 url="https://github.com/Lamproom/coupler"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'bluez' 'upower')
 optdepends=(
+  'udisks2: mount, unlock and eject removable drives'
   'lamproom-gantry-bin: the bar the lamp lives in'
   'waybar: another bar the lamp can live in'
 )
@@ -29,6 +30,7 @@ package() {
   install -Dm644 completions/coupler.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
   install -Dm644 systemd/coupler.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 polkit/50-coupler.rules -t "$pkgdir/usr/share/doc/$pkgname/polkit/"
   install -Dm644 "$srcdir/lamproom-coupler.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-coupler.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
