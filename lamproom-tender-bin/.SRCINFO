@@ -1,6 +1,6 @@
 pkgbase = lamproom-tender-bin
 	pkgdesc = A fuel gauge in the bar for paid generation: quotas, spend and credits
-	pkgver = 0.7.0
+	pkgver = 0.7.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/tender
 	arch = x86_64
@@ -13,13 +13,13 @@ pkgbase = lamproom-tender-bin
 	optdepends = lamproom-credential-broker: keep the API keys
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in
-	provides = lamproom-tender=0.7.0
+	provides = lamproom-tender=0.7.1
 	conflicts = lamproom-tender
 	options = !strip
 	options = !debug
 	source = lamproom-tender.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/tender/mark.svg
 	sha256sums = 714621acbb8790f27f6ce8ba37ce3cbc0e79185effc12a18c5db1d4c0d3ba012
-	source_x86_64 = tender-0.7.0-x86_64.tar.gz::https://github.com/Lamproom/tender/releases/download/v0.7.0/tender-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = fc58dd30e52b88631141bac9e0cc54b9c38a0d6d6225d6d42614bb46012373bf
+	source_x86_64 = tender-0.7.1-x86_64.tar.gz::https://github.com/Lamproom/tender/releases/download/v0.7.1/tender-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = d48b1aecf732f643fb1f8ff8ec4d3f2a77492fc4c8f2329f03367acd71606bac
 
 pkgname = lamproom-tender-bin
