@@ -4,14 +4,15 @@
 pkgname=lamproom-tender-bin
 pkgver=0.6.3
 pkgrel=1
-pkgdesc="A fuel gauge in waybar for paid generation: quotas, spend and credits"
+pkgdesc="A fuel gauge in the bar for paid generation: quotas, spend and credits"
 arch=('x86_64')
 url="https://github.com/Lamproom/tender"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
 optdepends=(
   'lamproom-credential-broker: keep the API keys'
-  'waybar: the bar the lamp lives in'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-tender=$pkgver")
 conflicts=('lamproom-tender')

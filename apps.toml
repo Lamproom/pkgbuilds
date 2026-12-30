@@ -250,9 +250,13 @@ package = ['install -Dm644 dbus/org.freedesktop.Notifications.service "$pkgdir/u
 
 [tender]
 pkgrel = "0.6.1-2"
-desc = "A fuel gauge in waybar for paid generation: quotas, spend and credits"
+desc = "A fuel gauge in the bar for paid generation: quotas, spend and credits"
 bins = ["tender", "tender-board"]
-optdepends = ["lamproom-credential-broker: keep the API keys", "waybar: the bar the lamp lives in"]
+optdepends = [
+  "lamproom-credential-broker: keep the API keys",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
+]
 
 [timetable]
 pkgrel = "0.6.2-2"

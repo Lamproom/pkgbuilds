@@ -1,5 +1,5 @@
 pkgbase = lamproom-tender-bin
-	pkgdesc = A fuel gauge in waybar for paid generation: quotas, spend and credits
+	pkgdesc = A fuel gauge in the bar for paid generation: quotas, spend and credits
 	pkgver = 0.6.3
 	pkgrel = 1
 	url = https://github.com/Lamproom/tender
@@ -11,7 +11,8 @@ pkgbase = lamproom-tender-bin
 	depends = gcc-libs
 	depends = glibc
 	optdepends = lamproom-credential-broker: keep the API keys
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-tender=0.6.3
 	conflicts = lamproom-tender
 	options = !strip
