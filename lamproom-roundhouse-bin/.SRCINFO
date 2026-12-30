@@ -1,5 +1,5 @@
 pkgbase = lamproom-roundhouse-bin
-	pkgdesc = One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and the build queue
+	pkgdesc = One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and network
 	pkgver = 0.12.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/roundhouse

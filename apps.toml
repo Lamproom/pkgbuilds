@@ -209,7 +209,7 @@ layout = ["man", "completions", "systemd", "examples"]
 
 [roundhouse]
 pkgrel = "0.10.1-2"
-desc = "One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and the build queue"
+desc = "One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and network"
 bins = ["rh", "rh-board"]
 depends = ["hwdata"]
 optdepends = [

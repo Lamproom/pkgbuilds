@@ -4,7 +4,7 @@
 pkgname=lamproom-roundhouse-bin
 pkgver=0.12.1
 pkgrel=1
-pkgdesc="One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and the build queue"
+pkgdesc="One lamp in your bar for the whole machine: CPU, GPU, pressure, disks, shares and network"
 arch=('x86_64')
 url="https://github.com/Lamproom/roundhouse"
 license=('MIT')
