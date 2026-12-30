@@ -2,9 +2,9 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-timetable-bin
-pkgver=0.7.4
+pkgver=0.8.0
 pkgrel=1
-pkgdesc="Your calendar in the waybar clock: what's next, one-click join and three time zones"
+pkgdesc="Your calendar in the bar's clock: what's next, one-click join and three time zones"
 arch=('x86_64')
 url="https://github.com/Lamproom/timetable"
 license=('MIT')
@@ -21,10 +21,11 @@ options=('!strip' '!debug')
 source=("lamproom-timetable.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/timetable/mark.svg")
 source_x86_64=("timetable-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/timetable-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('d549f813755add70e89f251e3bdd4bbb37a153cb273b652cab2f0f12b820f0e3')
-sha256sums_x86_64=('afbfdb932ff2f11bb235279f32fcae5c10c20a3dea671e6fe233ac54f5bea1c1')
+sha256sums_x86_64=('ba136ece305596cdabc697adb0a4c9021deee09d11bfd28e05db8c4b3f444b1e')
 
 package() {
   install -Dm755 timetable timetable-board -t "$pkgdir/usr/bin/"
+  install -Dm644 systemd/timetable.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 "$srcdir/lamproom-timetable.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-timetable.svg"
   install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
   install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"

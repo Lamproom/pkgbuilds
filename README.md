@@ -64,7 +64,7 @@ The packages hold the `x86_64` binaries published with each app's release (built
 | [`lamproom-tannoy-bin`](https://github.com/Lamproom/tannoy) | `tannoy` | Its bar module starts it |
 | [`lamproom-telegraph-bin`](https://github.com/Lamproom/telegraph) | `telegraph` | [Stop your other notification daemon](https://github.com/Lamproom/telegraph#install), then `systemctl --user enable --now telegraph` |
 | [`lamproom-tender-bin`](https://github.com/Lamproom/tender) | `tender` | Its bar module starts it |
-| [`lamproom-timetable-bin`](https://github.com/Lamproom/timetable) | `timetable` | Its bar module starts it |
+| [`lamproom-timetable-bin`](https://github.com/Lamproom/timetable) | `timetable` | `systemctl --user enable --now timetable` |
 | [`lamproom-waybill-bin`](https://github.com/Lamproom/waybill) | `waybill` | `waybill-board` |
 
 Each app's README has the waybar module to add. `lamproom` is an empty package that depends on all of them.

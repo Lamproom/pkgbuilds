@@ -276,7 +276,7 @@ optdepends = [
 
 [timetable]
 pkgrel = "0.6.2-2"
-desc = "Your calendar in the waybar clock: what's next, one-click join and three time zones"
+desc = "Your calendar in the bar's clock: what's next, one-click join and three time zones"
 bins = ["timetable", "timetable-board"]
 depends = ["xdg-utils"]
 optdepends = [
@@ -285,6 +285,7 @@ optdepends = [
   "lamproom-gantry-bin: the bar the lamp lives in",
   "waybar: another bar the lamp can live in",
 ]
+layout = ["systemd"]
 
 [waybill]
 pkgrel = "0.5.0-2"
