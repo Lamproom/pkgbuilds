@@ -15,12 +15,12 @@ common = ["gtk4", "gtk4-layer-shell", "glib2", "gcc-libs", "glibc"]
 # Every package installs its app's mark from Lamproom/brand at this commit
 # as the `lamproom-<app>` icon. A new commit fetches the marks again.
 [brand]
-commit = "93f23e007cb68cdfac825af54217a90ab643fd39"
+commit = "fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d"
 
 # `lamproom` depends on every app below. Raise it when an app is added or
 # removed.
 [meta]
-version = "4"
+version = "5"
 
 [concourse]
 pkgrel = "0.4.1-2"
@@ -208,6 +208,39 @@ optdepends = [
   "waybar: another bar the lamp can live in",
 ]
 layout = ["man", "completions", "systemd", "examples"]
+
+[roadbed]
+desc = "A Lamproom-native Wayland compositor forked from Niri with siding, trust and motion"
+license = "GPL-3.0-or-later"
+bins = ["roadbed"]
+depends_all = [
+  "cairo",
+  "glib2",
+  "glibc",
+  "libdisplay-info",
+  "libgcc",
+  "libinput",
+  "libpipewire",
+  "libxkbcommon",
+  "mesa",
+  "pango",
+  "pixman",
+  "seatd",
+  "systemd-libs",
+]
+optdepends = [
+  "xwayland-satellite: run X11 applications under XWayland",
+  "lamproom-gantry-bin: native Lamproom bar host",
+  "lamproom-depot-bin: session supervisor and hardware control",
+  "niri: fallback compositor for profiles.safe",
+]
+package = [
+  'install -Dm755 roadbed-session -t "$pkgdir/usr/bin/"',
+  'install -Dm644 roadbed.desktop -t "$pkgdir/usr/share/wayland-sessions/"',
+  'install -Dm644 roadbed-portals.conf -t "$pkgdir/usr/share/xdg-desktop-portal/"',
+  'install -Dm644 roadbed.service roadbed-shutdown.target -t "$pkgdir/usr/lib/systemd/user/"',
+  'install -Dm644 roadbed.kdl -t "$pkgdir/usr/share/doc/$pkgname/examples/"',
+]
 
 [roundhouse]
 pkgrel = "0.10.1-2"

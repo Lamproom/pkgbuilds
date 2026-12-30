@@ -28,7 +28,7 @@ optdepends=(
 provides=("lamproom-points=$pkgver")
 conflicts=('lamproom-points')
 options=('!strip' '!debug')
-source=("lamproom-points.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/points/mark.svg")
+source=("lamproom-points.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/points/mark.svg")
 source_x86_64=("points-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/points-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('9457a733d3ca0698e239217b253e69819717966247df873c1769f35887892d17')
 sha256sums_x86_64=('2d1cda65124afc6f42ec3acd65d22cbc6f114e4b0b2a6c286023e6092681d097')

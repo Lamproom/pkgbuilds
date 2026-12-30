@@ -58,6 +58,7 @@ The packages hold the `x86_64` binaries published with each app's release (built
 | [`lamproom-lineside-bin`](https://github.com/Lamproom/lineside) | `lineside` | `systemctl --user enable --now lineside` |
 | [`lamproom-logbook-bin`](https://github.com/Lamproom/logbook) | `logbook` | `logbook setup --systemd` |
 | [`lamproom-points-bin`](https://github.com/Lamproom/points) | `points` | `systemctl --user enable --now points` |
+| [`lamproom-roadbed-bin`](https://github.com/Lamproom/roadbed) | `roadbed` | Pick Roadbed at login (or run `roadbed-session` from a TTY) |
 | [`lamproom-roundhouse-bin`](https://github.com/Lamproom/roundhouse) | `rh` | Its bar module starts it |
 | [`lamproom-switchyard-bin`](https://github.com/Lamproom/switchyard) | `yard` | `yard setup` |
 | [`lamproom-tablet-bin`](https://github.com/Lamproom/tablet) | `tablet` | Its bar module starts it |

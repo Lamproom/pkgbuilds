@@ -83,6 +83,7 @@ sudo pacman -U --noconfirm "$PKGDEST"/*.pkg.tar.zst
 while read -r name version; do
   [[ $name == lamproom ]] && continue
   while read -r bin; do
+    [[ $bin == *-session ]] && continue
     [[ $bin == *-board || $bin == *-dialog ]] && {
       # These open windows, so only check that their libraries are there.
       # broker-board's are optional (Signal Box).

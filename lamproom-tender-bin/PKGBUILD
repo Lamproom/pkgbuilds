@@ -17,7 +17,7 @@ optdepends=(
 provides=("lamproom-tender=$pkgver")
 conflicts=('lamproom-tender')
 options=('!strip' '!debug')
-source=("lamproom-tender.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/tender/mark.svg")
+source=("lamproom-tender.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/tender/mark.svg")
 source_x86_64=("tender-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tender-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('714621acbb8790f27f6ce8ba37ce3cbc0e79185effc12a18c5db1d4c0d3ba012')
 sha256sums_x86_64=('6feac9cf3f725152cde47d2c249aec1c764bf795d9996c8c617491974b6716d3')

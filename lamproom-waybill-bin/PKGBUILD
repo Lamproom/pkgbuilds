@@ -17,7 +17,7 @@ optdepends=(
 provides=("lamproom-waybill=$pkgver")
 conflicts=('lamproom-waybill')
 options=('!strip' '!debug')
-source=("lamproom-waybill.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/waybill/mark.svg")
+source=("lamproom-waybill.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/waybill/mark.svg")
 source_x86_64=("waybill-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/waybill-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('62f6d613b5bb39d48fedce72a1fb8401f9dd3e89369ef7b6f2bca9f527300030')
 sha256sums_x86_64=('02afd4a582b5e306a07d258a629a1ebbfee7336d6815f84edb965adfa8f843bf')

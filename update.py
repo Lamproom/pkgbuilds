@@ -128,6 +128,7 @@ def render_app(app: str, recipe: dict, at: dict, common: list[str], brand: str, 
     depends = recipe.get("depends_all") or common + recipe.get("depends", [])
     optdepends = recipe.get("optdepends", [])
     provided = f"lamproom-{app}"
+    lic = recipe.get("license", "MIT")
 
     build = f"""{MAINTAINER}
 pkgname={name}
@@ -136,13 +137,13 @@ pkgrel={rel}
 pkgdesc="{recipe['desc']}"
 arch=('x86_64')
 url="{url}"
-license=('MIT')
+license=('{lic}')
 {array('depends', depends)}{array('optdepends', optdepends)}provides=("{provided}=$pkgver")
 conflicts=('{provided}')
 options=('!strip' '!debug')
 """
     info = [f"pkgbase = {name}", f"{TAB}pkgdesc = {recipe['desc']}", f"{TAB}pkgver = {version}", f"{TAB}pkgrel = {rel}",
-            f"{TAB}url = {url}", f"{TAB}arch = x86_64", f"{TAB}license = MIT"]
+            f"{TAB}url = {url}", f"{TAB}arch = x86_64", f"{TAB}license = {lic}"]
     info += [f"{TAB}depends = {d}" for d in depends]
     info += [f"{TAB}optdepends = {d}" for d in optdepends]
     info += [f"{TAB}provides = {provided}={version}", f"{TAB}conflicts = {provided}",

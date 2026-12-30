@@ -18,7 +18,7 @@ optdepends=(
 provides=("lamproom-daypress=$pkgver")
 conflicts=('lamproom-daypress')
 options=('!strip' '!debug')
-source=("lamproom-daypress.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/daypress/mark.svg")
+source=("lamproom-daypress.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/daypress/mark.svg")
 source_x86_64=("daypress-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/daypress-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('17e5fbbc0cf9aae99b899997957b0fe4a9b27648d160d2e72aec9cb70c6d3edd')
 sha256sums_x86_64=('0a9a72d651d4ea508bd496f37a48a77fa650ae1bc08e784f343f5278b7195287')

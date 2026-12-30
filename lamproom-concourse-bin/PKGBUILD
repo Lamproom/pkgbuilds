@@ -22,7 +22,7 @@ optdepends=(
 provides=("lamproom-concourse=$pkgver")
 conflicts=('lamproom-concourse')
 options=('!strip' '!debug')
-source=("lamproom-concourse.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/concourse/mark.svg")
+source=("lamproom-concourse.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/concourse/mark.svg")
 source_x86_64=("concourse-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/concourse-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('5a35d428eb03b8222f3492e6e70a249db4d25d3a6df3e5eed8ca7a57826a18c1')
 sha256sums_x86_64=('810074abbf2c3637581312d01d4b9013277cea50444eb5dff5ab3477ed2a5e21')

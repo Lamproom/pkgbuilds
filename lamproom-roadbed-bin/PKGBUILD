@@ -1,0 +1,50 @@
+# Maintainer: Nathaniel Inman
+# Written by update.py from apps.toml; edits here are overwritten.
+
+pkgname=lamproom-roadbed-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="A Lamproom-native Wayland compositor forked from Niri with siding, trust and motion"
+arch=('x86_64')
+url="https://github.com/Lamproom/roadbed"
+license=('GPL-3.0-or-later')
+depends=(
+  'cairo'
+  'glib2'
+  'glibc'
+  'libdisplay-info'
+  'libgcc'
+  'libinput'
+  'libpipewire'
+  'libxkbcommon'
+  'mesa'
+  'pango'
+  'pixman'
+  'seatd'
+  'systemd-libs'
+)
+optdepends=(
+  'xwayland-satellite: run X11 applications under XWayland'
+  'lamproom-gantry-bin: native Lamproom bar host'
+  'lamproom-depot-bin: session supervisor and hardware control'
+  'niri: fallback compositor for profiles.safe'
+)
+provides=("lamproom-roadbed=$pkgver")
+conflicts=('lamproom-roadbed')
+options=('!strip' '!debug')
+source=("lamproom-roadbed.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/roadbed/mark.svg")
+source_x86_64=("roadbed-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/roadbed-x86_64-unknown-linux-gnu.tar.gz")
+sha256sums=('6eca8f90c4d133f476ee70d6c8efa18dceda0ddb5f74210e7811f886f32fa071')
+sha256sums_x86_64=('79fbf3f4ebc1a31f82188f64c6cbfdf3b60ace7971bd3f2cb3e6489faad4164e')
+
+package() {
+  install -Dm755 roadbed -t "$pkgdir/usr/bin/"
+  install -Dm755 roadbed-session -t "$pkgdir/usr/bin/"
+  install -Dm644 roadbed.desktop -t "$pkgdir/usr/share/wayland-sessions/"
+  install -Dm644 roadbed-portals.conf -t "$pkgdir/usr/share/xdg-desktop-portal/"
+  install -Dm644 roadbed.service roadbed-shutdown.target -t "$pkgdir/usr/lib/systemd/user/"
+  install -Dm644 roadbed.kdl -t "$pkgdir/usr/share/doc/$pkgname/examples/"
+  install -Dm644 "$srcdir/lamproom-roadbed.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/lamproom-roadbed.svg"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname/"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname/"
+}
