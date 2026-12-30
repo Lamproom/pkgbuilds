@@ -232,7 +232,7 @@ pkgrel = "0.11.2-2"
 desc = "A dispatch board for the scripts you keep writing: builds, launches and deploys"
 bins = ["yard", "yard-board"]
 optdepends = ["libnotify: failure notifications", "git: repo badges on the board", "qrencode: pair the phone app", "lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
-package = ['install -Dm644 switchyard-serve.service -t "$pkgdir/usr/lib/systemd/user/"']
+package = ['install -Dm644 switchyard.service switchyard-board.service switchyard-serve.service -t "$pkgdir/usr/lib/systemd/user/"']
 
 [tablet]
 pkgrel = "0.3.2-2"
