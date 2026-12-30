@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-telegraph-bin
-pkgver=0.8.0
+pkgver=0.8.1
 pkgrel=1
 pkgdesc="Notifications for waybar: a lamp colored by urgency, popups and 30 days of history"
 arch=('x86_64')
@@ -19,7 +19,7 @@ options=('!strip' '!debug')
 source=("lamproom-telegraph.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/telegraph/mark.svg")
 source_x86_64=("telegraph-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/telegraph-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('daff13945a64b54139bd78ccf484ca95813ef9d01daae634d29f7f5c3955e9e8')
-sha256sums_x86_64=('0e561ca70ce37052fa86eec8f946aeb6c335f08b4db75370ac9f34c0d2fc32b6')
+sha256sums_x86_64=('7f0b45c8db1a1f7aadcaacdc597e58c504ac639654bdaceecac66042e9cb36d1')
 
 package() {
   install -Dm755 telegraph telegraph-board -t "$pkgdir/usr/bin/"
