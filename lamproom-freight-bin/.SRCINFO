@@ -1,6 +1,6 @@
 pkgbase = lamproom-freight-bin
 	pkgdesc = Lamproom file manager, transfer daemon, archive browser and FileChooser portal
-	pkgver = 0.1.0
+	pkgver = 0.2.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/freight
 	arch = x86_64
@@ -19,13 +19,13 @@ pkgbase = lamproom-freight-bin
 	optdepends = lamproom-lineside: recent screenshots strip in the FileChooser
 	optdepends = lamproom-telegraph: transfer completion notifications
 	optdepends = xdg-desktop-portal: XDG Desktop Portal frontend
-	provides = lamproom-freight=0.1.0
+	provides = lamproom-freight=0.2.0
 	conflicts = lamproom-freight
 	options = !strip
 	options = !debug
 	source = lamproom-freight.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/freight/mark.svg
 	sha256sums = 3981b645970f1e43b3f3de9e6c999568715eedc3c29e170876d9b7fb7209989b
-	source_x86_64 = freight-0.1.0-x86_64.tar.gz::https://github.com/Lamproom/freight/releases/download/v0.1.0/freight-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = bacb57aa152fc6e2a4c555ba403a58d3bfcf980f664fee2b913be15a3dc2b4b8
+	source_x86_64 = freight-0.2.0-x86_64.tar.gz::https://github.com/Lamproom/freight/releases/download/v0.2.0/freight-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = ca9b9113930154cb90684049a0fa88610a018c51f02ace964f36b4e7e6b10aa9
 
 pkgname = lamproom-freight-bin

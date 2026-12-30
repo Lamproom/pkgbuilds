@@ -20,8 +20,8 @@
     "x86_64": "25f46e2ee61aa201f4ff595de17d6d5c95f75fa45327f6c9665d03f2591837d3"
   },
   "freight": {
-    "version": "0.1.0",
-    "x86_64": "bacb57aa152fc6e2a4c555ba403a58d3bfcf980f664fee2b913be15a3dc2b4b8"
+    "version": "0.2.0",
+    "x86_64": "ca9b9113930154cb90684049a0fa88610a018c51f02ace964f36b4e7e6b10aa9"
   },
   "gantry": {
     "version": "0.13.2",
