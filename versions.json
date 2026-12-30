@@ -8,8 +8,8 @@
     "x86_64": "51b0eb3b997343fa0da760f5337c5cabab1677825a1cf49fb28160be7d179f95"
   },
   "credential-broker": {
-    "version": "2.14.3",
-    "x86_64": "ad31ded0dfbfdfe616ebbc23b9cf83d6fbc08bcf59788295f264afb5e6293bf5"
+    "version": "2.14.4",
+    "x86_64": "31c22004d81f2fd16a0c43b09c37d8df37027dbf80ad26f88d2157f708d7c9f1"
   },
   "daypress": {
     "version": "0.8.0",
