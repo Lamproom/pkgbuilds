@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-layover-bin
-pkgver=0.8.3
+pkgver=0.9.0
 pkgrel=1
 pkgdesc="A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen, a greetd greeter and a waybar lamp"
 arch=('x86_64')
@@ -34,10 +34,13 @@ options=('!strip' '!debug')
 source=("lamproom-layover.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/layover/mark.svg")
 source_x86_64=("layover-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/layover-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('2a237ff15b0d666fc6891a40ec8ac2c7ee9b0490dfd591655fb53f340c257307')
-sha256sums_x86_64=('c4d88f4da0a47d681290ef73da38889cf75ae7d95925840f4cb7fa1692cf763b')
+sha256sums_x86_64=('51b7adea90a0a9f3ce4f0dc6d5e2981dbe653272396a7a4473666fe033b6cc73')
 
 package() {
   install -Dm755 layover layover-board layover-lock layover-greeter -t "$pkgdir/usr/bin/"
+  install -Dm644 completions/layover.bash "$pkgdir/usr/share/bash-completion/completions/layover"
+  install -Dm644 completions/_layover -t "$pkgdir/usr/share/zsh/site-functions/"
+  install -Dm644 completions/layover.fish -t "$pkgdir/usr/share/fish/vendor_completions.d/"
   install -Dm644 systemd/layover.service -t "$pkgdir/usr/lib/systemd/user/"
   install -Dm644 examples/* -t "$pkgdir/usr/share/doc/$pkgname/examples/"
   install -Dm644 pam/layover "$pkgdir/etc/pam.d/layover"

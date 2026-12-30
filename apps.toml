@@ -144,7 +144,7 @@ optdepends = [
   "lamproom-gantry-bin: the bar the lamp lives in",
   "waybar: another bar the lamp can live in",
 ]
-layout = ["systemd", "examples"]
+layout = ["completions", "systemd", "examples"]
 package = [
   'install -Dm644 pam/layover "$pkgdir/etc/pam.d/layover"',
   'install -Dm644 pam/greetd pam/layover-u2f -t "$pkgdir/usr/share/doc/$pkgname/pam/"',
