@@ -1,6 +1,6 @@
 pkgbase = lamproom-concourse-bin
 	pkgdesc = A launcher for Wayland: apps, binds, tasks, files, windows and clipboard history in one box
-	pkgver = 0.10.1
+	pkgver = 0.10.2
 	pkgrel = 1
 	url = https://github.com/Lamproom/concourse
 	arch = x86_64
@@ -19,13 +19,13 @@ pkgbase = lamproom-concourse-bin
 	optdepends = wtype: optional fallback paste helper
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in
-	provides = lamproom-concourse=0.10.1
+	provides = lamproom-concourse=0.10.2
 	conflicts = lamproom-concourse
 	options = !strip
 	options = !debug
 	source = lamproom-concourse.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/concourse/mark.svg
 	sha256sums = 5a35d428eb03b8222f3492e6e70a249db4d25d3a6df3e5eed8ca7a57826a18c1
-	source_x86_64 = concourse-0.10.1-x86_64.tar.gz::https://github.com/Lamproom/concourse/releases/download/v0.10.1/concourse-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 846ef9d93924ce6541dbe454826bff16d36f5dcf9b29c66403a75e7917632a76
+	source_x86_64 = concourse-0.10.2-x86_64.tar.gz::https://github.com/Lamproom/concourse/releases/download/v0.10.2/concourse-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = d515e8cc6ab8d519b2a0d0de29206049b3be74d17d500514ea09a2aa2457e91f
 
 pkgname = lamproom-concourse-bin

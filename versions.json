@@ -1,7 +1,7 @@
 {
   "concourse": {
-    "version": "0.10.1",
-    "x86_64": "846ef9d93924ce6541dbe454826bff16d36f5dcf9b29c66403a75e7917632a76"
+    "version": "0.10.2",
+    "x86_64": "d515e8cc6ab8d519b2a0d0de29206049b3be74d17d500514ea09a2aa2457e91f"
   },
   "coupler": {
     "version": "0.7.0",
