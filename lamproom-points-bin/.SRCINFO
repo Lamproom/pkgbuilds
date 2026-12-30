@@ -11,8 +11,11 @@ pkgbase = lamproom-points-bin
 	depends = gcc-libs
 	depends = glibc
 	depends = pipewire
+	depends = pipewire-audio
 	depends = wireplumber
 	optdepends = lamproom-coupler: follow the headset as it connects
+	optdepends = headsetcontrol: ask the headset itself while Coupler is away
+	optdepends = libnotify: the card that says why sound moved
 	optdepends = waybar: the bar the lamp lives in
 	provides = lamproom-points=0.4.5
 	conflicts = lamproom-points

@@ -189,8 +189,13 @@ optdepends = [
 pkgrel = "0.3.1-2"
 desc = "Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up"
 bins = ["points", "points-board"]
-depends = ["pipewire", "wireplumber"]
-optdepends = ["lamproom-coupler: follow the headset as it connects", "waybar: the bar the lamp lives in"]
+depends = ["pipewire", "pipewire-audio", "wireplumber"]
+optdepends = [
+  "lamproom-coupler: follow the headset as it connects",
+  "headsetcontrol: ask the headset itself while Coupler is away",
+  "libnotify: the card that says why sound moved",
+  "waybar: the bar the lamp lives in",
+]
 layout = ["man", "completions", "systemd", "examples"]
 
 [roundhouse]

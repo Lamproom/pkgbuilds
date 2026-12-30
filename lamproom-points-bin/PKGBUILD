@@ -8,9 +8,20 @@ pkgdesc="Audio routing for waybar: where sound goes, a per-app mixer and a volum
 arch=('x86_64')
 url="https://github.com/Lamproom/points"
 license=('MIT')
-depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'pipewire' 'wireplumber')
+depends=(
+  'gtk4'
+  'gtk4-layer-shell'
+  'glib2'
+  'gcc-libs'
+  'glibc'
+  'pipewire'
+  'pipewire-audio'
+  'wireplumber'
+)
 optdepends=(
   'lamproom-coupler: follow the headset as it connects'
+  'headsetcontrol: ask the headset itself while Coupler is away'
+  'libnotify: the card that says why sound moved'
   'waybar: the bar the lamp lives in'
 )
 provides=("lamproom-points=$pkgver")
