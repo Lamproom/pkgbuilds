@@ -68,8 +68,8 @@
     "x86_64": "d48b1aecf732f643fb1f8ff8ec4d3f2a77492fc4c8f2329f03367acd71606bac"
   },
   "timetable": {
-    "version": "0.8.1",
-    "x86_64": "a8b7e78fb775da393dcb02a92916cd94eee7578a1981f4c2a2089471f6598fa0"
+    "version": "0.9.0",
+    "x86_64": "9a62a0eda0322c601aee1e7571faf2a06b2978664e81da5feab01862f5d3e608"
   },
   "waybill": {
     "version": "0.7.2",
