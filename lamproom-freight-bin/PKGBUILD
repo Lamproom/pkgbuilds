@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-freight-bin
-pkgver=0.2.0
+pkgver=0.3.0
 pkgrel=1
 pkgdesc="Lamproom file manager, transfer daemon, archive browser and FileChooser portal"
 arch=('x86_64')
@@ -26,7 +26,7 @@ options=('!strip' '!debug')
 source=("lamproom-freight.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/freight/mark.svg")
 source_x86_64=("freight-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/freight-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('3981b645970f1e43b3f3de9e6c999568715eedc3c29e170876d9b7fb7209989b')
-sha256sums_x86_64=('ca9b9113930154cb90684049a0fa88610a018c51f02ace964f36b4e7e6b10aa9')
+sha256sums_x86_64=('b7945af6dfcdc449624513317d79bd5beacbea3571c0ef993a2adabcec5c215f')
 
 package() {
   install -Dm755 freight freight-board -t "$pkgdir/usr/bin/"
