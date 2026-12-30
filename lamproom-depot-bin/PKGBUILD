@@ -10,7 +10,7 @@ url="https://github.com/Lamproom/depot"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
 optdepends=(
-  'lamproom-gantry: live bar host'
+  'lamproom-gantry-bin: live bar host'
   'lamproom-daypress: botanical wallpaper sync'
   'xdg-desktop-portal: XDG Desktop Portal frontend'
 )

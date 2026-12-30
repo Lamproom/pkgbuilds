@@ -25,7 +25,8 @@ optdepends=(
   'lamproom-depot: Lamproom Wayland session manager (lamproom-session)'
   'libpulse: fallback audio and microphone holds via pactl'
   'pam-u2f: YubiKey / FIDO2 touch login and unlock'
-  'waybar: the bar the lamp lives in'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-layover=$pkgver")
 conflicts=('lamproom-layover')

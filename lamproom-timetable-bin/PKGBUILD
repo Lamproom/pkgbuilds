@@ -12,7 +12,8 @@ depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'xdg-utils')
 optdepends=(
   'libnotify: fallback notifications via notify-send'
   'lamproom-credential-broker: keep the calendar'\''s address'
-  'waybar: the bar the clock lives in'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-timetable=$pkgver")
 conflicts=('lamproom-timetable')

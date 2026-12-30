@@ -19,7 +19,8 @@ pkgbase = lamproom-layover-bin
 	optdepends = lamproom-depot: Lamproom Wayland session manager (lamproom-session)
 	optdepends = libpulse: fallback audio and microphone holds via pactl
 	optdepends = pam-u2f: YubiKey / FIDO2 touch login and unlock
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-layover=0.8.3
 	conflicts = lamproom-layover
 	options = !strip

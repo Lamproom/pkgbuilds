@@ -12,7 +12,8 @@ pkgbase = lamproom-waybill-bin
 	depends = glibc
 	depends = task
 	optdepends = qrencode: pair the phone app
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-waybill=0.6.4
 	conflicts = lamproom-waybill
 	options = !strip

@@ -12,7 +12,8 @@ pkgbase = lamproom-coupler-bin
 	depends = glibc
 	depends = bluez
 	depends = upower
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-coupler=0.6.0
 	conflicts = lamproom-coupler
 	options = !strip

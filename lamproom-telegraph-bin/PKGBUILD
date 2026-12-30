@@ -9,7 +9,10 @@ arch=('x86_64')
 url="https://github.com/Lamproom/telegraph"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'libpipewire')
-optdepends=('waybar: the bar the lamp lives in')
+optdepends=(
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
+)
 provides=("lamproom-telegraph=$pkgver")
 conflicts=('lamproom-telegraph')
 options=('!strip' '!debug')

@@ -11,7 +11,8 @@ pkgbase = lamproom-telegraph-bin
 	depends = gcc-libs
 	depends = glibc
 	depends = libpipewire
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-telegraph=0.7.1
 	conflicts = lamproom-telegraph
 	options = !strip

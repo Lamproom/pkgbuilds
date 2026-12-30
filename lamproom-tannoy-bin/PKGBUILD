@@ -12,7 +12,8 @@ depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'libpipewire')
 optdepends=(
   'hyprland: open the drawer from the clicked icon and catch non-PipeWire screen shares'
   'wireplumber: show the output device in the drawer (wpctl)'
-  'waybar: the bar the modules are made for'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-tannoy=$pkgver")
 conflicts=('lamproom-tannoy')

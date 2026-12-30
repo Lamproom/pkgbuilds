@@ -11,7 +11,8 @@ pkgbase = lamproom-tablet-bin
 	depends = gcc-libs
 	depends = glibc
 	optdepends = openvpn3: the VPN client it drives
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-tablet=0.6.2
 	conflicts = lamproom-tablet
 	options = !strip

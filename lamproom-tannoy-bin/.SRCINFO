@@ -13,7 +13,8 @@ pkgbase = lamproom-tannoy-bin
 	depends = libpipewire
 	optdepends = hyprland: open the drawer from the clicked icon and catch non-PipeWire screen shares
 	optdepends = wireplumber: show the output device in the drawer (wpctl)
-	optdepends = waybar: the bar the modules are made for
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-tannoy=0.8.1
 	conflicts = lamproom-tannoy
 	options = !strip

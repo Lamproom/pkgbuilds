@@ -16,7 +16,8 @@ pkgbase = lamproom-points-bin
 	optdepends = lamproom-coupler: follow the headset as it connects
 	optdepends = headsetcontrol: ask the headset itself while Coupler is away
 	optdepends = libnotify: the card that says why sound moved
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-points=0.4.5
 	conflicts = lamproom-points
 	options = !strip

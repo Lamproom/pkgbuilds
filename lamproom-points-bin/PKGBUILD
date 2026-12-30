@@ -22,7 +22,8 @@ optdepends=(
   'lamproom-coupler: follow the headset as it connects'
   'headsetcontrol: ask the headset itself while Coupler is away'
   'libnotify: the card that says why sound moved'
-  'waybar: the bar the lamp lives in'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-points=$pkgver")
 conflicts=('lamproom-points')

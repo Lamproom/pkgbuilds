@@ -16,7 +16,8 @@ optdepends=(
   'xdg-desktop-portal-wlr: screen sharing on wlroots compositors, with share-pick --wlr'
   'satty: optional external annotation editor'
   'swappy: optional external annotation editor'
-  'waybar: the bar the lamp lives in'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
   'tesseract: lineside text, and search by the words in shots'
   'tesseract-data-eng: English for tesseract'
 )

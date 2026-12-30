@@ -13,7 +13,8 @@ optdepends=(
   'libnotify: failure notifications'
   'git: repo badges on the board'
   'qrencode: pair the phone app'
-  'waybar: the bar the lamp lives in'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-switchyard=$pkgver")
 conflicts=('lamproom-switchyard')

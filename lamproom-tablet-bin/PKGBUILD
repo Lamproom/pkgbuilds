@@ -9,7 +9,11 @@ arch=('x86_64')
 url="https://github.com/Lamproom/tablet"
 license=('MIT')
 depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc')
-optdepends=('openvpn3: the VPN client it drives' 'waybar: the bar the lamp lives in')
+optdepends=(
+  'openvpn3: the VPN client it drives'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
+)
 provides=("lamproom-tablet=$pkgver")
 conflicts=('lamproom-tablet')
 options=('!strip' '!debug')

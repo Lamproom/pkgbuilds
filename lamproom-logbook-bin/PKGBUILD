@@ -17,7 +17,8 @@ optdepends=(
   'whisper-cpp: local speech-to-text dictation and transcription'
   'lamproom-lineside: pick the region to record'
   'lamproom-switchyard: queue transcripts behind your builds'
-  'waybar: the bar the lamp lives in'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-logbook=$pkgver")
 conflicts=('lamproom-logbook')

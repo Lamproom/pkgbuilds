@@ -16,7 +16,8 @@ optdepends=(
   'sway: window and bind queries'
   'wl-clipboard: optional fallback clipboard helper'
   'wtype: optional fallback paste helper'
-  'waybar: the clipboard lamp'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-concourse=$pkgver")
 conflicts=('lamproom-concourse')

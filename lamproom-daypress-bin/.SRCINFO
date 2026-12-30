@@ -1,5 +1,5 @@
 pkgbase = lamproom-daypress-bin
-	pkgdesc = Daily vector botanical wallpapers for Wayland, with a waybar lamp and drawer
+	pkgdesc = Daily vector botanical wallpapers for Wayland, with a bar lamp and drawer
 	pkgver = 0.8.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/daypress
@@ -13,7 +13,8 @@ pkgbase = lamproom-daypress-bin
 	depends = ttf-liberation
 	optdepends = awww: optional external wallpaper command backend
 	optdepends = potrace: vector tracing for daypress trace
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-daypress=0.8.0
 	conflicts = lamproom-daypress
 	options = !strip

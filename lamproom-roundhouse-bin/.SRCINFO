@@ -14,7 +14,8 @@ pkgbase = lamproom-roundhouse-bin
 	optdepends = nvidia-utils: NVIDIA GPU readings through NVML
 	optdepends = pipewire: quantum, DSP load and dropouts on the Machine tab
 	optdepends = pacman-contrib: pending updates on the Updates tab
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-roundhouse=0.12.1
 	conflicts = lamproom-roundhouse
 	options = !strip

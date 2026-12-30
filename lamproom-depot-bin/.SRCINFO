@@ -10,7 +10,7 @@ pkgbase = lamproom-depot-bin
 	depends = glib2
 	depends = gcc-libs
 	depends = glibc
-	optdepends = lamproom-gantry: live bar host
+	optdepends = lamproom-gantry-bin: live bar host
 	optdepends = lamproom-daypress: botanical wallpaper sync
 	optdepends = xdg-desktop-portal: XDG Desktop Portal frontend
 	provides = lamproom-depot=0.8.1

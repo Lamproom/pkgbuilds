@@ -13,7 +13,8 @@ pkgbase = lamproom-timetable-bin
 	depends = xdg-utils
 	optdepends = libnotify: fallback notifications via notify-send
 	optdepends = lamproom-credential-broker: keep the calendar's address
-	optdepends = waybar: the bar the clock lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	provides = lamproom-timetable=0.7.4
 	conflicts = lamproom-timetable
 	options = !strip

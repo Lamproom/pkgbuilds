@@ -34,7 +34,8 @@ optdepends = [
   "sway: window and bind queries",
   "wl-clipboard: optional fallback clipboard helper",
   "wtype: optional fallback paste helper",
-  "waybar: the clipboard lamp",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
 ]
 layout = ["systemd", "examples"]
 
@@ -43,7 +44,7 @@ pkgrel = "0.3.1-2"
 desc = "Devices for waybar: the battery that runs out first, Bluetooth and key lights"
 bins = ["coupler", "coupler-board"]
 depends = ["bluez", "upower"]
-optdepends = ["waybar: the bar the lamp lives in"]
+optdepends = ["lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
 layout = ["man", "completions", "systemd", "examples"]
 
 [credential-broker]
@@ -65,13 +66,14 @@ dirs = { x86_64 = "broker_{version}_linux_amd64" }
 
 [daypress]
 pkgrel = "0.6.1-2"
-desc = "Daily vector botanical wallpapers for Wayland, with a waybar lamp and drawer"
+desc = "Daily vector botanical wallpapers for Wayland, with a bar lamp and drawer"
 bins = ["daypress", "daypress-board"]
 depends = ["ttf-liberation"]
 optdepends = [
   "awww: optional external wallpaper command backend",
   "potrace: vector tracing for daypress trace",
-  "waybar: the bar the lamp lives in",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
 ]
 layout = ["systemd"]
 package = ['install -Dm644 plates/* -t "$pkgdir/usr/share/daypress/plates/"']
@@ -81,7 +83,7 @@ pkgrel = "0.3.0-2"
 desc = "The Lamproom suite CLI, session manager, theme switcher lamp, Polkit agent and XDG Desktop Portal backend"
 bins = ["lamproom", "lamproom-board", "lamproom-polkit", "lamproom-portal", "lamproom-session"]
 optdepends = [
-  "lamproom-gantry: live bar host",
+  "lamproom-gantry-bin: live bar host",
   "lamproom-daypress: botanical wallpaper sync",
   "xdg-desktop-portal: XDG Desktop Portal frontend",
 ]
@@ -136,7 +138,8 @@ optdepends = [
   "lamproom-depot: Lamproom Wayland session manager (lamproom-session)",
   "libpulse: fallback audio and microphone holds via pactl",
   "pam-u2f: YubiKey / FIDO2 touch login and unlock",
-  "waybar: the bar the lamp lives in",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
 ]
 layout = ["systemd", "examples"]
 package = [
@@ -159,7 +162,8 @@ optdepends = [
   "xdg-desktop-portal-wlr: screen sharing on wlroots compositors, with share-pick --wlr",
   "satty: optional external annotation editor",
   "swappy: optional external annotation editor",
-  "waybar: the bar the lamp lives in",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
   "tesseract: lineside text, and search by the words in shots",
   "tesseract-data-eng: English for tesseract",
 ]
@@ -182,7 +186,8 @@ optdepends = [
   "whisper-cpp: local speech-to-text dictation and transcription",
   "lamproom-lineside: pick the region to record",
   "lamproom-switchyard: queue transcripts behind your builds",
-  "waybar: the bar the lamp lives in",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
 ]
 
 [points]
@@ -194,7 +199,8 @@ optdepends = [
   "lamproom-coupler: follow the headset as it connects",
   "headsetcontrol: ask the headset itself while Coupler is away",
   "libnotify: the card that says why sound moved",
-  "waybar: the bar the lamp lives in",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
 ]
 layout = ["man", "completions", "systemd", "examples"]
 
@@ -207,7 +213,8 @@ optdepends = [
   "nvidia-utils: NVIDIA GPU readings through NVML",
   "pipewire: quantum, DSP load and dropouts on the Machine tab",
   "pacman-contrib: pending updates on the Updates tab",
-  "waybar: the bar the lamp lives in",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
 ]
 # The tarball's unit runs a ~/.local/bin install.
 package = [
@@ -219,14 +226,14 @@ package = [
 pkgrel = "0.11.2-2"
 desc = "A dispatch board for the scripts you keep writing: builds, launches and deploys"
 bins = ["yard", "yard-board"]
-optdepends = ["libnotify: failure notifications", "git: repo badges on the board", "qrencode: pair the phone app", "waybar: the bar the lamp lives in"]
+optdepends = ["libnotify: failure notifications", "git: repo badges on the board", "qrencode: pair the phone app", "lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
 package = ['install -Dm644 switchyard-serve.service -t "$pkgdir/usr/lib/systemd/user/"']
 
 [tablet]
 pkgrel = "0.3.2-2"
 desc = "A VPN lamp for waybar around openvpn3: a drawer, stale-tunnel checks and a doctor"
 bins = ["tablet", "tablet-board"]
-optdepends = ["openvpn3: the VPN client it drives", "waybar: the bar the lamp lives in"]
+optdepends = ["openvpn3: the VPN client it drives", "lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
 layout = ["man", "completions", "systemd", "examples"]
 # Not into /usr/share/polkit-1: it lets wheel set DNS without a password,
 # which is yours to turn on. The README says how.
@@ -240,7 +247,8 @@ depends = ["libpipewire"]
 optdepends = [
   "hyprland: open the drawer from the clicked icon and catch non-PipeWire screen shares",
   "wireplumber: show the output device in the drawer (wpctl)",
-  "waybar: the bar the modules are made for",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
 ]
 layout = ["man", "completions", "systemd", "examples"]
 
@@ -249,7 +257,7 @@ pkgrel = "0.5.2-2"
 desc = "Notifications for waybar: a lamp colored by urgency, popups and 30 days of history"
 bins = ["telegraph", "telegraph-board"]
 depends = ["libpipewire"]
-optdepends = ["waybar: the bar the lamp lives in"]
+optdepends = ["lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
 layout = ["man", "completions", "systemd", "examples"]
 package = ['install -Dm644 dbus/org.freedesktop.Notifications.service "$pkgdir/usr/share/dbus-1/services/io.github.nathanielinman.Telegraph.service"']
 
@@ -271,7 +279,8 @@ depends = ["xdg-utils"]
 optdepends = [
   "libnotify: fallback notifications via notify-send",
   "lamproom-credential-broker: keep the calendar's address",
-  "waybar: the bar the clock lives in",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
 ]
 
 [waybill]
@@ -279,7 +288,7 @@ pkgrel = "0.5.0-2"
 desc = "A board for Taskwarrior on a desk where agents do the building"
 bins = ["waybill", "waybill-board"]
 depends = ["task"]
-optdepends = ["qrencode: pair the phone app", "waybar: the bar the lamp lives in"]
+optdepends = ["qrencode: pair the phone app", "lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
 package = [
   '''sed -i 's|%h/.local/bin|/usr/bin|' waybill-serve.service''',
   'install -Dm644 waybill-serve.service -t "$pkgdir/usr/lib/systemd/user/"',

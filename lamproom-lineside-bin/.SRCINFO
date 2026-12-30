@@ -16,7 +16,8 @@ pkgbase = lamproom-lineside-bin
 	optdepends = xdg-desktop-portal-wlr: screen sharing on wlroots compositors, with share-pick --wlr
 	optdepends = satty: optional external annotation editor
 	optdepends = swappy: optional external annotation editor
-	optdepends = waybar: the bar the lamp lives in
+	optdepends = lamproom-gantry-bin: the bar the lamp lives in
+	optdepends = waybar: another bar the lamp can live in
 	optdepends = tesseract: lineside text, and search by the words in shots
 	optdepends = tesseract-data-eng: English for tesseract
 	provides = lamproom-lineside=0.9.0

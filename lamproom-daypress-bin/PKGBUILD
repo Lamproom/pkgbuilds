@@ -4,7 +4,7 @@
 pkgname=lamproom-daypress-bin
 pkgver=0.8.0
 pkgrel=1
-pkgdesc="Daily vector botanical wallpapers for Wayland, with a waybar lamp and drawer"
+pkgdesc="Daily vector botanical wallpapers for Wayland, with a bar lamp and drawer"
 arch=('x86_64')
 url="https://github.com/Lamproom/daypress"
 license=('MIT')
@@ -12,7 +12,8 @@ depends=('gtk4' 'gtk4-layer-shell' 'glib2' 'gcc-libs' 'glibc' 'ttf-liberation')
 optdepends=(
   'awww: optional external wallpaper command backend'
   'potrace: vector tracing for daypress trace'
-  'waybar: the bar the lamp lives in'
+  'lamproom-gantry-bin: the bar the lamp lives in'
+  'waybar: another bar the lamp can live in'
 )
 provides=("lamproom-daypress=$pkgver")
 conflicts=('lamproom-daypress')
