@@ -234,7 +234,7 @@ package = ['install -Dm644 switchyard-serve.service -t "$pkgdir/usr/lib/systemd/
 
 [tablet]
 pkgrel = "0.3.2-2"
-desc = "A VPN lamp for waybar around openvpn3: a drawer, stale-tunnel checks and a doctor"
+desc = "The network and VPN lamp for your bar: links, Wi-Fi, DNS and tunnels that are checked to work"
 bins = ["tablet", "tablet-board"]
 optdepends = ["openvpn3: the VPN client it drives", "lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
 layout = ["man", "completions", "systemd", "examples"]

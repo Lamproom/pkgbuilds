@@ -1,5 +1,5 @@
 pkgbase = lamproom-tablet-bin
-	pkgdesc = A VPN lamp for waybar around openvpn3: a drawer, stale-tunnel checks and a doctor
+	pkgdesc = The network and VPN lamp for your bar: links, Wi-Fi, DNS and tunnels that are checked to work
 	pkgver = 0.6.2
 	pkgrel = 1
 	url = https://github.com/Lamproom/tablet
