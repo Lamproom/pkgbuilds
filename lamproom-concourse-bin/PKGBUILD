@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-concourse-bin
-pkgver=0.11.0
+pkgver=0.12.0
 pkgrel=1
 pkgdesc="A launcher for Wayland: apps, binds, tasks, files, windows and clipboard history in one box"
 arch=('x86_64')
@@ -25,7 +25,7 @@ options=('!strip' '!debug')
 source=("lamproom-concourse.svg::https://raw.githubusercontent.com/Lamproom/brand/93f23e007cb68cdfac825af54217a90ab643fd39/marks/concourse/mark.svg")
 source_x86_64=("concourse-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/concourse-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('5a35d428eb03b8222f3492e6e70a249db4d25d3a6df3e5eed8ca7a57826a18c1')
-sha256sums_x86_64=('44db493da83959a8e9af9d9b903f87a839b3c8aba95d5db98b3b0040f5eb6893')
+sha256sums_x86_64=('45e1e476854c1d21e31652462d8920a77ed0bb7358bab48f117cbc84abd31406')
 
 package() {
   install -Dm755 concourse concourse-board -t "$pkgdir/usr/bin/"
