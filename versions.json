@@ -36,8 +36,8 @@
     "x86_64": "5b86d192dd0502f313406529cccea5ceef89700246a492189935e653f60b3cbd"
   },
   "logbook": {
-    "version": "0.10.0",
-    "x86_64": "4cf8cbb364d3f053af0abdc9b429bc3b81079f7b8a70a5a11a68b0a298277a95"
+    "version": "0.10.1",
+    "x86_64": "f2f78010a3f812c76516efcd71d3ff39cc1562c9baae9b3359ff792d7e0d904c"
   },
   "points": {
     "version": "0.6.1",

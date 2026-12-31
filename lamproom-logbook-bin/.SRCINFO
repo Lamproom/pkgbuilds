@@ -1,6 +1,6 @@
 pkgbase = lamproom-logbook-bin
-	pkgdesc = An On Air lamp for waybar: meetings, screen captures, dictation and transcripts
-	pkgver = 0.10.0
+	pkgdesc = An On Air lamp for the bar: meetings, screen captures, dictation and transcripts
+	pkgver = 0.10.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/logbook
 	arch = x86_64
@@ -13,7 +13,7 @@ pkgbase = lamproom-logbook-bin
 	depends = pipewire
 	optdepends = gpu-screen-recorder: NVENC hardware screen recording backend
 	optdepends = wf-recorder: Wayland screen recording backend
-	optdepends = ffmpeg: fallback screen recording backend and loudnorm
+	optdepends = ffmpeg: fallback screen recording, loudnorm and greenroom camera preview
 	optdepends = slurp: optional region picker fallback
 	optdepends = whisper-cpp: local speech-to-text dictation and transcription
 	optdepends = lamproom-lineside: pick the region to record
@@ -21,13 +21,13 @@ pkgbase = lamproom-logbook-bin
 	optdepends = lamproom-switchyard: queue transcripts behind your builds
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in
-	provides = lamproom-logbook=0.10.0
+	provides = lamproom-logbook=0.10.1
 	conflicts = lamproom-logbook
 	options = !strip
 	options = !debug
 	source = lamproom-logbook.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/logbook/mark.svg
 	sha256sums = f6923d18c834fd744dfbed1550cf76930d34e421438444b6b2f5ca9264933113
-	source_x86_64 = logbook-0.10.0-x86_64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.10.0/logbook-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 4cf8cbb364d3f053af0abdc9b429bc3b81079f7b8a70a5a11a68b0a298277a95
+	source_x86_64 = logbook-0.10.1-x86_64.tar.gz::https://github.com/Lamproom/logbook/releases/download/v0.10.1/logbook-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = f2f78010a3f812c76516efcd71d3ff39cc1562c9baae9b3359ff792d7e0d904c
 
 pkgname = lamproom-logbook-bin
