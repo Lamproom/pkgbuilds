@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-depot-bin
-pkgver=0.11.0
+pkgver=0.11.1
 pkgrel=1
 pkgdesc="The Lamproom suite CLI, session manager, theme switcher lamp, Polkit agent and XDG Desktop Portal backend"
 arch=('x86_64')
@@ -21,7 +21,7 @@ options=('!strip' '!debug')
 source=("lamproom-depot.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/depot/mark.svg")
 source_x86_64=("depot-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/depot-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('5c0fc790fd383b599f9495303139d2ed4a760ff5adf5e6f204377364f367a736')
-sha256sums_x86_64=('de203bb94b1b0971451b29f3330998f23402656c73814e7230f97df7103c197e')
+sha256sums_x86_64=('c38b93755eae1e27758112e6097691962010b1a9c5cb712805a0ea1d8fb29803')
 
 package() {
   install -Dm755 lamproom lamproom-board lamproom-polkit lamproom-portal lamproom-session -t "$pkgdir/usr/bin/"
