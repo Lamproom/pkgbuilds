@@ -170,7 +170,7 @@ options=('!strip' '!debug')
 
 
 def render_meta(meta: dict, apps: list[str]) -> dict[str, str]:
-    desc = "Every Lamproom app: the lamps in a waybar and the drawers behind them"
+    desc = "Every Lamproom app: the lamps in the bar and the drawers behind them"
     version, depends = meta["version"], [f"lamproom-{a}" for a in apps]
     rel = release_number(meta, version)
     build = f"""{MAINTAINER}

@@ -12,6 +12,7 @@ pkgbase = lamproom-coupler-bin
 	depends = glibc
 	depends = bluez
 	depends = upower
+	optdepends = headsetcontrol: Arctis headset sidetone and EQ controls
 	optdepends = udisks2: mount, unlock and eject removable drives
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in

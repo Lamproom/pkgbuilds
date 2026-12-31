@@ -13,6 +13,7 @@ pkgbase = lamproom-depot-bin
 	optdepends = lamproom-gantry-bin: live bar host
 	optdepends = lamproom-daypress: botanical wallpaper sync
 	optdepends = xdg-desktop-portal: XDG Desktop Portal frontend
+	optdepends = qt6ct: Qt6 theme and font sync
 	provides = lamproom-depot=0.10.1
 	conflicts = lamproom-depot
 	options = !strip

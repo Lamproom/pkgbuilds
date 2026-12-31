@@ -26,7 +26,7 @@ Then fetch it and install the whole suite, or only the apps you want:
 
 ```sh
 paru -Sy --pkgbuilds          # shows you the PKGBUILDs, once
-paru -S lamproom              # all nineteen
+paru -S lamproom              # all twenty
 paru -S lamproom-tannoy-bin   # or one
 ```
 
@@ -68,7 +68,7 @@ The packages hold the `x86_64` binaries published with each app's release (built
 | [`lamproom-timetable-bin`](https://github.com/Lamproom/timetable) | `timetable` | `systemctl --user enable --now timetable` |
 | [`lamproom-waybill-bin`](https://github.com/Lamproom/waybill) | `waybill` | `waybill-board` |
 
-Each app's README has the waybar module to add. `lamproom` is an empty package that depends on all of them.
+Gantry discovers installed apps automatically (each app's README also has a waybar module if you use waybar). `lamproom` is an empty package that depends on all of them.
 
 Installed an app by hand before? Delete its old copy from `~/.local/bin` (and any unit you copied to `~/.config/systemd/user`), or that one keeps running.
 

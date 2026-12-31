@@ -44,7 +44,12 @@ pkgrel = "0.6.0-2"
 desc = "Devices for the bar: the battery that runs out first, Bluetooth, USB drives and key lights"
 bins = ["coupler", "coupler-board"]
 depends = ["bluez", "upower"]
-optdepends = ["udisks2: mount, unlock and eject removable drives", "lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]
+optdepends = [
+  "headsetcontrol: Arctis headset sidetone and EQ controls",
+  "udisks2: mount, unlock and eject removable drives",
+  "lamproom-gantry-bin: the bar the lamp lives in",
+  "waybar: another bar the lamp can live in",
+]
 layout = ["man", "completions", "systemd", "examples"]
 # Not into /usr/share/polkit-1: it lets wheel start two repair services
 # without a password, which is yours to turn on. The README says how.
@@ -89,6 +94,7 @@ optdepends = [
   "lamproom-gantry-bin: live bar host",
   "lamproom-daypress: botanical wallpaper sync",
   "xdg-desktop-portal: XDG Desktop Portal frontend",
+  "qt6ct: Qt6 theme and font sync",
 ]
 package = [
   'install -Dm644 dbus/org.freedesktop.impl.portal.desktop.lamproom.service -t "$pkgdir/usr/share/dbus-1/services/"',
@@ -104,6 +110,7 @@ optdepends = [
   "libarchive: bsdtar extraction for archives",
   "7zip: 7z extraction",
   "ffmpeg: audio waveform and media thumbnail generation",
+  "poppler: PDF previews (pdftoppm and pdfinfo)",
   "restic: read-only backup snapshot browsing",
   "snapper: read-only btrfs snapshot browsing",
   "lamproom-coupler: removable drive detection and safe eject",
@@ -132,7 +139,7 @@ layout = ["systemd", "examples"]
 
 [layover]
 pkgrel = "0.8.0-1"
-desc = "A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen, a greetd greeter and a waybar lamp"
+desc = "A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen, a greetd greeter and a bar lamp"
 bins = ["layover", "layover-board", "layover-lock", "layover-greeter"]
 depends = ["vulkan-icd-loader", "libpipewire", "pam", "libxkbcommon"]
 optdepends = [
@@ -141,6 +148,7 @@ optdepends = [
   "lamproom-depot: Lamproom Wayland session manager (lamproom-session)",
   "libpulse: fallback audio and microphone holds via pactl",
   "pam-u2f: YubiKey / FIDO2 touch login and unlock",
+  "ddcutil: DDC/CI monitor brightness control",
   "lamproom-gantry-bin: the bar the lamp lives in",
   "waybar: another bar the lamp can live in",
 ]
@@ -156,7 +164,7 @@ package = [
 
 [lineside]
 pkgrel = "0.4.1-2"
-desc = "Screenshots for waybar: a capture overlay, a searchable shelf and the screen-share picker"
+desc = "Screenshots for the bar: a capture overlay, a searchable shelf and the screen-share picker"
 bins = ["lineside", "lineside-board"]
 optdepends = [
   "niri: screen sharing through the built-in portal and captures",
@@ -178,14 +186,14 @@ package = [
 
 [logbook]
 pkgrel = "0.6.2-2"
-desc = "An On Air lamp for waybar: meetings, screen captures, dictation and transcripts"
+desc = "An On Air lamp for the bar: meetings, screen captures, dictation and transcripts"
 bins = ["logbook", "logbook-board"]
 layout = ["man", "completions", "systemd", "examples"]
 depends = ["pipewire"]
 optdepends = [
   "gpu-screen-recorder: NVENC hardware screen recording backend",
   "wf-recorder: Wayland screen recording backend",
-  "ffmpeg: fallback screen recording backend and loudnorm",
+  "ffmpeg: fallback screen recording, loudnorm and greenroom camera preview",
   "slurp: optional region picker fallback",
   "whisper-cpp: local speech-to-text dictation and transcription",
   "lamproom-lineside: pick the region to record",
@@ -197,7 +205,7 @@ optdepends = [
 
 [points]
 pkgrel = "0.3.1-2"
-desc = "Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up"
+desc = "Audio routing for the bar: where sound goes, a per-app mixer and a volume pop-up"
 bins = ["points", "points-board"]
 depends = ["pipewire", "pipewire-audio", "wireplumber"]
 optdepends = [
@@ -251,6 +259,9 @@ optdepends = [
   "nvidia-utils: NVIDIA GPU readings through NVML",
   "pipewire: quantum, DSP load and dropouts on the Machine tab",
   "pacman-contrib: pending updates on the Updates tab",
+  "smartmontools: NVMe and SATA SMART health monitoring",
+  "fwupd: firmware update checks",
+  "snapper: snapshot counts on the Storage tab and Snapshots & Rollback management",
   "lamproom-gantry-bin: the bar the lamp lives in",
   "waybar: another bar the lamp can live in",
 ]
@@ -279,7 +290,7 @@ package = ['install -Dm644 polkit/50-tablet.rules -t "$pkgdir/usr/share/doc/$pkg
 
 [tannoy]
 pkgrel = "0.6.2-2"
-desc = "Now playing for waybar: every MPRIS player, cover art and a scrub drawer"
+desc = "Now playing for the bar: every MPRIS player, cover art and a scrub drawer"
 bins = ["tannoy", "tannoy-board"]
 depends = ["libpipewire"]
 optdepends = [
@@ -292,7 +303,7 @@ layout = ["man", "completions", "systemd", "examples"]
 
 [telegraph]
 pkgrel = "0.5.2-2"
-desc = "Notifications for waybar: a lamp colored by urgency, popups and 30 days of history"
+desc = "Notifications for the bar: a lamp colored by urgency, popups and 30 days of history"
 bins = ["telegraph", "telegraph-board"]
 depends = ["libpipewire"]
 optdepends = ["lamproom-gantry-bin: the bar the lamp lives in", "waybar: another bar the lamp can live in"]

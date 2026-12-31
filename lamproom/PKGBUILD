@@ -4,7 +4,7 @@
 pkgname=lamproom
 pkgver=5
 pkgrel=1
-pkgdesc="Every Lamproom app: the lamps in a waybar and the drawers behind them"
+pkgdesc="Every Lamproom app: the lamps in the bar and the drawers behind them"
 arch=('any')
 url="https://github.com/Lamproom"
 license=('MIT')

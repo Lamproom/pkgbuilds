@@ -4,7 +4,7 @@
 pkgname=lamproom-lineside-bin
 pkgver=0.11.1
 pkgrel=1
-pkgdesc="Screenshots for waybar: a capture overlay, a searchable shelf and the screen-share picker"
+pkgdesc="Screenshots for the bar: a capture overlay, a searchable shelf and the screen-share picker"
 arch=('x86_64')
 url="https://github.com/Lamproom/lineside"
 license=('MIT')

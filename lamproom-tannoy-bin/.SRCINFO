@@ -1,5 +1,5 @@
 pkgbase = lamproom-tannoy-bin
-	pkgdesc = Now playing for waybar: every MPRIS player, cover art and a scrub drawer
+	pkgdesc = Now playing for the bar: every MPRIS player, cover art and a scrub drawer
 	pkgver = 0.9.3
 	pkgrel = 1
 	url = https://github.com/Lamproom/tannoy

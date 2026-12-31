@@ -4,7 +4,7 @@
 pkgname=lamproom-layover-bin
 pkgver=0.10.1
 pkgrel=1
-pkgdesc="A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen, a greetd greeter and a waybar lamp"
+pkgdesc="A screensaver for Wayland that looks after your monitor: shader hacks, an idle line, a lock screen, a greetd greeter and a bar lamp"
 arch=('x86_64')
 url="https://github.com/Lamproom/layover"
 license=('MIT')
@@ -25,6 +25,7 @@ optdepends=(
   'lamproom-depot: Lamproom Wayland session manager (lamproom-session)'
   'libpulse: fallback audio and microphone holds via pactl'
   'pam-u2f: YubiKey / FIDO2 touch login and unlock'
+  'ddcutil: DDC/CI monitor brightness control'
   'lamproom-gantry-bin: the bar the lamp lives in'
   'waybar: another bar the lamp can live in'
 )

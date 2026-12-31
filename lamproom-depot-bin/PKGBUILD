@@ -13,6 +13,7 @@ optdepends=(
   'lamproom-gantry-bin: live bar host'
   'lamproom-daypress: botanical wallpaper sync'
   'xdg-desktop-portal: XDG Desktop Portal frontend'
+  'qt6ct: Qt6 theme and font sync'
 )
 provides=("lamproom-depot=$pkgver")
 conflicts=('lamproom-depot')

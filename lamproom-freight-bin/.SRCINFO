@@ -13,6 +13,7 @@ pkgbase = lamproom-freight-bin
 	optdepends = libarchive: bsdtar extraction for archives
 	optdepends = 7zip: 7z extraction
 	optdepends = ffmpeg: audio waveform and media thumbnail generation
+	optdepends = poppler: PDF previews (pdftoppm and pdfinfo)
 	optdepends = restic: read-only backup snapshot browsing
 	optdepends = snapper: read-only btrfs snapshot browsing
 	optdepends = lamproom-coupler: removable drive detection and safe eject

@@ -13,6 +13,9 @@ optdepends=(
   'nvidia-utils: NVIDIA GPU readings through NVML'
   'pipewire: quantum, DSP load and dropouts on the Machine tab'
   'pacman-contrib: pending updates on the Updates tab'
+  'smartmontools: NVMe and SATA SMART health monitoring'
+  'fwupd: firmware update checks'
+  'snapper: snapshot counts on the Storage tab and Snapshots & Rollback management'
   'lamproom-gantry-bin: the bar the lamp lives in'
   'waybar: another bar the lamp can live in'
 )

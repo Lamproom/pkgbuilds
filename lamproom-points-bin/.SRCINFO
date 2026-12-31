@@ -1,5 +1,5 @@
 pkgbase = lamproom-points-bin
-	pkgdesc = Audio routing for waybar: where sound goes, a per-app mixer and a volume pop-up
+	pkgdesc = Audio routing for the bar: where sound goes, a per-app mixer and a volume pop-up
 	pkgver = 0.6.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/points

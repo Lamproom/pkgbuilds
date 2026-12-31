@@ -13,6 +13,7 @@ optdepends=(
   'libarchive: bsdtar extraction for archives'
   '7zip: 7z extraction'
   'ffmpeg: audio waveform and media thumbnail generation'
+  'poppler: PDF previews (pdftoppm and pdfinfo)'
   'restic: read-only backup snapshot browsing'
   'snapper: read-only btrfs snapshot browsing'
   'lamproom-coupler: removable drive detection and safe eject'

@@ -1,5 +1,5 @@
 pkgbase = lamproom
-	pkgdesc = Every Lamproom app: the lamps in a waybar and the drawers behind them
+	pkgdesc = Every Lamproom app: the lamps in the bar and the drawers behind them
 	pkgver = 5
 	pkgrel = 1
 	url = https://github.com/Lamproom

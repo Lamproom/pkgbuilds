@@ -4,7 +4,7 @@
 pkgname=lamproom-telegraph-bin
 pkgver=0.8.2
 pkgrel=1
-pkgdesc="Notifications for waybar: a lamp colored by urgency, popups and 30 days of history"
+pkgdesc="Notifications for the bar: a lamp colored by urgency, popups and 30 days of history"
 arch=('x86_64')
 url="https://github.com/Lamproom/telegraph"
 license=('MIT')
