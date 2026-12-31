@@ -1,6 +1,6 @@
 pkgbase = lamproom-coupler-bin
 	pkgdesc = Devices for the bar: the battery that runs out first, Bluetooth, USB drives and key lights
-	pkgver = 0.10.2
+	pkgver = 0.11.0
 	pkgrel = 1
 	url = https://github.com/Lamproom/coupler
 	arch = x86_64
@@ -15,13 +15,13 @@ pkgbase = lamproom-coupler-bin
 	optdepends = udisks2: mount, unlock and eject removable drives
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in
-	provides = lamproom-coupler=0.10.2
+	provides = lamproom-coupler=0.11.0
 	conflicts = lamproom-coupler
 	options = !strip
 	options = !debug
 	source = lamproom-coupler.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/coupler/mark.svg
 	sha256sums = 5fee67990bbc7ceec9dde47ff07b95696d8393a575613cbf41d3d5971abb0960
-	source_x86_64 = coupler-0.10.2-x86_64.tar.gz::https://github.com/Lamproom/coupler/releases/download/v0.10.2/coupler-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = f20613c54b6c6244416516d62a354404aef1ca7ece394507bd617789de71bdf3
+	source_x86_64 = coupler-0.11.0-x86_64.tar.gz::https://github.com/Lamproom/coupler/releases/download/v0.11.0/coupler-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 191dc88074bbfb06dd2ae1b492259a4648ad9f211419be60f889a3ffd4bfc76f
 
 pkgname = lamproom-coupler-bin
