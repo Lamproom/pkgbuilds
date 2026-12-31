@@ -1,6 +1,6 @@
 pkgbase = lamproom-telegraph-bin
 	pkgdesc = Notifications for waybar: a lamp colored by urgency, popups and 30 days of history
-	pkgver = 0.8.1
+	pkgver = 0.8.2
 	pkgrel = 1
 	url = https://github.com/Lamproom/telegraph
 	arch = x86_64
@@ -13,13 +13,13 @@ pkgbase = lamproom-telegraph-bin
 	depends = libpipewire
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in
-	provides = lamproom-telegraph=0.8.1
+	provides = lamproom-telegraph=0.8.2
 	conflicts = lamproom-telegraph
 	options = !strip
 	options = !debug
 	source = lamproom-telegraph.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/telegraph/mark.svg
 	sha256sums = daff13945a64b54139bd78ccf484ca95813ef9d01daae634d29f7f5c3955e9e8
-	source_x86_64 = telegraph-0.8.1-x86_64.tar.gz::https://github.com/Lamproom/telegraph/releases/download/v0.8.1/telegraph-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 7f0b45c8db1a1f7aadcaacdc597e58c504ac639654bdaceecac66042e9cb36d1
+	source_x86_64 = telegraph-0.8.2-x86_64.tar.gz::https://github.com/Lamproom/telegraph/releases/download/v0.8.2/telegraph-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 9420e9d6119e422282e7598802abc75ac3cb9334bcbd4e8466d671dd95822e74
 
 pkgname = lamproom-telegraph-bin
