@@ -1,6 +1,6 @@
 pkgbase = lamproom-credential-broker-bin
 	pkgdesc = Local secret store for AI agents: agents run commands with secrets without seeing them
-	pkgver = 2.16.0
+	pkgver = 2.16.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/credential-broker
 	arch = x86_64
@@ -16,13 +16,13 @@ pkgbase = lamproom-credential-broker-bin
 	optdepends = yubikey-manager: set up a YubiKey
 	optdepends = gtk4-layer-shell: the Signal Box panel (broker board)
 	optdepends = webkitgtk-6.0: the Signal Box panel (broker board)
-	provides = lamproom-credential-broker=2.16.0
+	provides = lamproom-credential-broker=2.16.1
 	conflicts = lamproom-credential-broker
 	options = !strip
 	options = !debug
 	source = lamproom-credential-broker.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/credential-broker/mark.svg
 	sha256sums = e1a9285f6909e3ae9f8e0e5cea78735528735dd7c30a038fca03f031fc0276c1
-	source_x86_64 = credential-broker-2.16.0-x86_64.tar.gz::https://github.com/Lamproom/credential-broker/releases/download/v2.16.0/broker_2.16.0_linux_amd64.tar.gz
-	sha256sums_x86_64 = 3568f79b202e976c73fcce540312b7dada4c1e5de7eab71ebf0f4563bcb750c1
+	source_x86_64 = credential-broker-2.16.1-x86_64.tar.gz::https://github.com/Lamproom/credential-broker/releases/download/v2.16.1/broker_2.16.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 59cfdab8dec69864c6f22e4576b1018581f7c8db62c032abc64c1d9830128d08
 
 pkgname = lamproom-credential-broker-bin
