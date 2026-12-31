@@ -1,6 +1,6 @@
 pkgbase = lamproom-timetable-bin
 	pkgdesc = Your calendar in the bar's clock: what's next, one-click join and three time zones
-	pkgver = 0.9.0
+	pkgver = 0.9.1
 	pkgrel = 1
 	url = https://github.com/Lamproom/timetable
 	arch = x86_64
@@ -15,13 +15,13 @@ pkgbase = lamproom-timetable-bin
 	optdepends = lamproom-credential-broker: keep the calendar's address
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in
-	provides = lamproom-timetable=0.9.0
+	provides = lamproom-timetable=0.9.1
 	conflicts = lamproom-timetable
 	options = !strip
 	options = !debug
 	source = lamproom-timetable.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/timetable/mark.svg
 	sha256sums = d549f813755add70e89f251e3bdd4bbb37a153cb273b652cab2f0f12b820f0e3
-	source_x86_64 = timetable-0.9.0-x86_64.tar.gz::https://github.com/Lamproom/timetable/releases/download/v0.9.0/timetable-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 9a62a0eda0322c601aee1e7571faf2a06b2978664e81da5feab01862f5d3e608
+	source_x86_64 = timetable-0.9.1-x86_64.tar.gz::https://github.com/Lamproom/timetable/releases/download/v0.9.1/timetable-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 5480b913f198ec3412ad47d7042479d4e046bcda8c2b154980efa53ca5a15b33
 
 pkgname = lamproom-timetable-bin
