@@ -2,8 +2,8 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-tender-bin
-pkgver=0.8.0
-pkgrel=2
+pkgver=0.8.1
+pkgrel=1
 pkgdesc="A fuel gauge in the bar for paid generation: quotas, spend and credits"
 arch=('x86_64')
 url="https://github.com/Lamproom/tender"
@@ -20,7 +20,7 @@ options=('!strip' '!debug')
 source=("lamproom-tender.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/tender/mark.svg")
 source_x86_64=("tender-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tender-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('714621acbb8790f27f6ce8ba37ce3cbc0e79185effc12a18c5db1d4c0d3ba012')
-sha256sums_x86_64=('6feac9cf3f725152cde47d2c249aec1c764bf795d9996c8c617491974b6716d3')
+sha256sums_x86_64=('abf7b38ba9a2de6cc03edf2ae9f764e1fb5ad236d48a961b5d6096b54ebaeffc')
 
 package() {
   install -Dm755 tender tender-board -t "$pkgdir/usr/bin/"
