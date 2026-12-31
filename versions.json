@@ -16,8 +16,8 @@
     "x86_64": "f0056055430e2df3ed3ff8ac580e8a503bb43633f97db6fd0921c49670e0b716"
   },
   "depot": {
-    "version": "0.10.2",
-    "x86_64": "04742aff35b036cdf10a72190c0c43eafa32210be903d9a954208fef1be1fcbb"
+    "version": "0.10.3",
+    "x86_64": "9f1747c61ef552a327b767a140d04f8c8da8384de12e0f3f3cf73569ac3a85cb"
   },
   "freight": {
     "version": "0.3.1",
