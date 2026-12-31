@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-roadbed-bin
-pkgver=0.2.2
+pkgver=0.2.3
 pkgrel=1
 pkgdesc="A Lamproom-native Wayland compositor forked from Niri with siding, trust and motion"
 arch=('x86_64')
@@ -35,7 +35,7 @@ options=('!strip' '!debug')
 source=("lamproom-roadbed.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/roadbed/mark.svg")
 source_x86_64=("roadbed-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/roadbed-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('6eca8f90c4d133f476ee70d6c8efa18dceda0ddb5f74210e7811f886f32fa071')
-sha256sums_x86_64=('8ca3da73430b0072c37e3f6dae0dd2af962cb8f731a04973e48f5f45fa60d317')
+sha256sums_x86_64=('9bdc412ffab4b231f8cee2b44edc889b00b96490ab00a5c3468412dd7e776800')
 
 package() {
   install -Dm755 roadbed -t "$pkgdir/usr/bin/"
