@@ -68,8 +68,8 @@
     "x86_64": "9420e9d6119e422282e7598802abc75ac3cb9334bcbd4e8466d671dd95822e74"
   },
   "tender": {
-    "version": "0.8.1",
-    "x86_64": "abf7b38ba9a2de6cc03edf2ae9f764e1fb5ad236d48a961b5d6096b54ebaeffc"
+    "version": "0.8.2",
+    "x86_64": "952df5dd6343c5d66c1f04e321926c8fd11a6a2ba7fc1cc46010fedafdbc260a"
   },
   "timetable": {
     "version": "0.9.0",
