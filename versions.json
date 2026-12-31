@@ -40,8 +40,8 @@
     "x86_64": "4cf8cbb364d3f053af0abdc9b429bc3b81079f7b8a70a5a11a68b0a298277a95"
   },
   "points": {
-    "version": "0.6.0",
-    "x86_64": "2d1cda65124afc6f42ec3acd65d22cbc6f114e4b0b2a6c286023e6092681d097"
+    "version": "0.6.1",
+    "x86_64": "92911bf6f91f7f31d28a2059a6cd72572cf67b64ded3779a9980629c7b1fd024"
   },
   "roadbed": {
     "version": "0.2.0",
