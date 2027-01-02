@@ -24,8 +24,8 @@
     "x86_64": "f47425a19f2453876a67983fd3a8509763d27a2ea8796b333781f9966bcfb514"
   },
   "gantry": {
-    "version": "0.13.5",
-    "x86_64": "58c4c4c0cfd4b8ca8b0ececa875b8368c868b7ddb061c3649c438b9539bba0a2"
+    "version": "0.13.6",
+    "x86_64": "3b2e122cfa373bf3f282c82581020fa22d2ac8fa915ae42efaba8f141ba00039"
   },
   "layover": {
     "version": "0.10.3",
