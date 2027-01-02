@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-coupler-bin
-pkgver=0.12.0
+pkgver=0.12.1
 pkgrel=1
 pkgdesc="Devices for the bar: the battery that runs out first, Bluetooth, USB drives and key lights"
 arch=('x86_64')
@@ -21,7 +21,7 @@ options=('!strip' '!debug')
 source=("lamproom-coupler.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/coupler/mark.svg")
 source_x86_64=("coupler-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/coupler-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('5fee67990bbc7ceec9dde47ff07b95696d8393a575613cbf41d3d5971abb0960')
-sha256sums_x86_64=('7662e4f5064af05194eb4bb9812a76e624be0eaa82d7160b884e53dbe037bfa2')
+sha256sums_x86_64=('346f07192e916ed85365007def3f9b83972d7514ce45898dc44fa79aecc62b72')
 
 package() {
   install -Dm755 coupler coupler-board -t "$pkgdir/usr/bin/"
