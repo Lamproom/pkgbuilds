@@ -1,6 +1,6 @@
 pkgbase = lamproom-points-bin
 	pkgdesc = Audio routing for the bar: where sound goes, a per-app mixer and a volume pop-up
-	pkgver = 0.7.1
+	pkgver = 0.7.2
 	pkgrel = 1
 	url = https://github.com/Lamproom/points
 	arch = x86_64
@@ -18,13 +18,13 @@ pkgbase = lamproom-points-bin
 	optdepends = libnotify: the card that says why sound moved
 	optdepends = lamproom-gantry-bin: the bar the lamp lives in
 	optdepends = waybar: another bar the lamp can live in
-	provides = lamproom-points=0.7.1
+	provides = lamproom-points=0.7.2
 	conflicts = lamproom-points
 	options = !strip
 	options = !debug
 	source = lamproom-points.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/points/mark.svg
 	sha256sums = 9457a733d3ca0698e239217b253e69819717966247df873c1769f35887892d17
-	source_x86_64 = points-0.7.1-x86_64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.7.1/points-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = 8d480eafd7868679d686fa57355c8b40c80178609bdeb8dd583801aa323fc53d
+	source_x86_64 = points-0.7.2-x86_64.tar.gz::https://github.com/Lamproom/points/releases/download/v0.7.2/points-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = ed218e310ebcf58023cb877b6e2c16b10c63c23627d4637be53c8c2da087c01c
 
 pkgname = lamproom-points-bin
