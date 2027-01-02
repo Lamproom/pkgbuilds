@@ -44,8 +44,8 @@
     "x86_64": "ed218e310ebcf58023cb877b6e2c16b10c63c23627d4637be53c8c2da087c01c"
   },
   "roadbed": {
-    "version": "0.2.4",
-    "x86_64": "a9413babe9fe31c4845759a92957baea98f5e24e143465be482dcd5f6ee10fc8"
+    "version": "0.2.5",
+    "x86_64": "9d9ecacfc36f8a4acd76c2e836368d5af6cb3d161cb95b9a81faede8f229ce29"
   },
   "roundhouse": {
     "version": "0.15.4",

@@ -1,6 +1,6 @@
 pkgbase = lamproom-roadbed-bin
 	pkgdesc = A Lamproom-native Wayland compositor forked from Niri with siding, trust and motion
-	pkgver = 0.2.4
+	pkgver = 0.2.5
 	pkgrel = 1
 	url = https://github.com/Lamproom/roadbed
 	arch = x86_64
@@ -22,13 +22,13 @@ pkgbase = lamproom-roadbed-bin
 	optdepends = lamproom-gantry-bin: native Lamproom bar host
 	optdepends = lamproom-depot-bin: session supervisor and hardware control
 	optdepends = niri: fallback compositor for profiles.safe
-	provides = lamproom-roadbed=0.2.4
+	provides = lamproom-roadbed=0.2.5
 	conflicts = lamproom-roadbed
 	options = !strip
 	options = !debug
 	source = lamproom-roadbed.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/roadbed/mark.svg
 	sha256sums = 6eca8f90c4d133f476ee70d6c8efa18dceda0ddb5f74210e7811f886f32fa071
-	source_x86_64 = roadbed-0.2.4-x86_64.tar.gz::https://github.com/Lamproom/roadbed/releases/download/v0.2.4/roadbed-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums_x86_64 = a9413babe9fe31c4845759a92957baea98f5e24e143465be482dcd5f6ee10fc8
+	source_x86_64 = roadbed-0.2.5-x86_64.tar.gz::https://github.com/Lamproom/roadbed/releases/download/v0.2.5/roadbed-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 9d9ecacfc36f8a4acd76c2e836368d5af6cb3d161cb95b9a81faede8f229ce29
 
 pkgname = lamproom-roadbed-bin
