@@ -12,8 +12,8 @@
     "x86_64": "59cfdab8dec69864c6f22e4576b1018581f7c8db62c032abc64c1d9830128d08"
   },
   "daypress": {
-    "version": "0.9.1",
-    "x86_64": "f0056055430e2df3ed3ff8ac580e8a503bb43633f97db6fd0921c49670e0b716"
+    "version": "0.10.0",
+    "x86_64": "9478e315b86f7856b373a32d203cf2d9369d0213abf8580ce15c6fedef12b45a"
   },
   "depot": {
     "version": "0.11.2",
