@@ -2,7 +2,7 @@
 # Written by update.py from apps.toml; edits here are overwritten.
 
 pkgname=lamproom-tablet-bin
-pkgver=0.7.2
+pkgver=0.7.3
 pkgrel=1
 pkgdesc="The network and VPN lamp for your bar: links, Wi-Fi, DNS and tunnels that are checked to work"
 arch=('x86_64')
@@ -20,7 +20,7 @@ options=('!strip' '!debug')
 source=("lamproom-tablet.svg::https://raw.githubusercontent.com/Lamproom/brand/fb3cffc8d0a0fd86c99a5e7bffe2818d413c7e7d/marks/tablet/mark.svg")
 source_x86_64=("tablet-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/tablet-x86_64-unknown-linux-gnu.tar.gz")
 sha256sums=('63f470ce7b65725550f9c4b681f6bb61f5bd6e8e574ae5035f16021a31643b0f')
-sha256sums_x86_64=('d33692bbb111a76959f2a72d7dabe55370dd463e1f75e80e3a4055c51b64a441')
+sha256sums_x86_64=('ea94c56e8b877c21ecd490ee8c9f3b53f7a28fc63107eaf7ba9542fbd7d75246')
 
 package() {
   install -Dm755 tablet tablet-board -t "$pkgdir/usr/bin/"
